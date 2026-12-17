@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="WinTweaker.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:markup="using:WinTweaker.Markup"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Title="WinTweaker">
+
+    <Grid x:Name="RootGrid">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="40" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Grid.Resources>
+            <!-- Slow drift of the background picture and the two soft lights. Only transforms move, so it costs almost nothing. -->
+            <Storyboard x:Name="BackdropStoryboard" RepeatBehavior="Forever" AutoReverse="True">
+                <DoubleAnimation Storyboard.TargetName="BackdropTransform" Storyboard.TargetProperty="TranslateX" From="-45" To="45" Duration="0:0:26">
+                    <DoubleAnimation.EasingFunction><SineEase EasingMode="EaseInOut" /></DoubleAnimation.EasingFunction>
+                </DoubleAnimation>
+                <DoubleAnimation Storyboard.TargetName="BackdropTransform" Storyboard.TargetProperty="TranslateY" From="18" To="-18" Duration="0:0:26">
+                    <DoubleAnimation.EasingFunction><SineEase EasingMode="EaseInOut" /></DoubleAnimation.EasingFunction>
+                </DoubleAnimation>
+                <DoubleAnimation Storyboard.TargetName="GlowATransform" Storyboard.TargetProperty="X" From="0" To="220" Duration="0:0:26">
+                    <DoubleAnimation.EasingFunction><SineEase EasingMode="EaseInOut" /></DoubleAnimation.EasingFunction>
+                </DoubleAnimation>
+                <DoubleAnimation Storyboard.TargetName="GlowATransform" Storyboard.TargetProperty="Y" From="0" To="-120" Duration="0:0:26">
+                    <DoubleAnimation.EasingFunction><SineEase EasingMode="EaseInOut" /></DoubleAnimation.EasingFunction>
+                </DoubleAnimation>
+                <DoubleAnimation Storyboard.TargetName="GlowBTransform" Storyboard.TargetProperty="X" From="0" To="-200" Duration="0:0:26">
+                    <DoubleAnimation.EasingFunction><SineEase EasingMode="EaseInOut" /></DoubleAnimation.EasingFunction>
+                </DoubleAnimation>
+                <DoubleAnimation Storyboard.TargetName="GlowBTransform" Storyboard.TargetProperty="Y" From="0" To="150" Duration="0:0:26">
+                    <DoubleAnimation.EasingFunction><SineEase EasingMode="EaseInOut" /></DoubleAnimation.EasingFunction>
+                </DoubleAnimation>
+            </Storyboard>
+        </Grid.Resources>
+
+        <!-- App background: picture + two drifting lights. Never mirrored and never clickable. -->
+        <Grid x:Name="BackdropLayer" Grid.RowSpan="2" IsHitTestVisible="False" FlowDirection="LeftToRight"
+              Background="{ThemeResource SolidBackgroundFillColorBaseBrush}">
+            <Image x:Name="BackdropImage" Stretch="UniformToFill" RenderTransformOrigin="0.5,0.5">
+                <Image.RenderTransform>
+                    <CompositeTransform x:Name="BackdropTransform" ScaleX="1.14" ScaleY="1.14" />
+                </Image.RenderTransform>
+            </Image>
+            <Ellipse x:Name="GlowA" Width="560" Height="560" HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="-160,0,0,-220" Opacity="0.34">
+                <Ellipse.Fill>
+                    <RadialGradientBrush>
+                        <GradientStop Color="#FF2F8CFF" Offset="0" />
+                        <GradientStop Color="#002F8CFF" Offset="1" />
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+                <Ellipse.RenderTransform><TranslateTransform x:Name="GlowATransform" /></Ellipse.RenderTransform>
+            </Ellipse>
+            <Ellipse x:Name="GlowB" Width="620" Height="620" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,-260,-180,0" Opacity="0.30">
+                <Ellipse.Fill>
+                    <RadialGradientBrush>
+                        <GradientStop Color="#FF8B5CF6" Offset="0" />
+                        <GradientStop Color="#008B5CF6" Offset="1" />
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+                <Ellipse.RenderTransform><TranslateTransform x:Name="GlowBTransform" /></Ellipse.RenderTransform>
+            </Ellipse>
+        </Grid>
+
+        <!-- Title bar: app icon + name (the window buttons are drawn by Windows on the right) -->
+        <Grid x:Name="AppTitleBar" Grid.Row="0" FlowDirection="LeftToRight">
+            <StackPanel Orientation="Horizontal" Spacing="10" Margin="14,0,0,0" VerticalAlignment="Center">
+                <Image x:Name="TitleBarIcon" Width="20" Height="20" />
+                <TextBlock x:Name="TitleBarText" Text="WinTweaker" FontSize="12" VerticalAlignment="Center"
+                           Foreground="{ThemeResource TextFillColorPrimaryBrush}" />
+            </StackPanel>
+        </Grid>
+
+        <NavigationView
+            Grid.Row="1"
+            x:Name="RootNavigationView"
+            IsBackButtonVisible="Auto"
+            IsSettingsVisible="False"
+            PaneDisplayMode="Left">
+
+            <NavigationView.MenuItems>
+                <NavigationViewItem x:Name="HomeNavItem" Tag="Home" Content="{markup:Loc Key=Nav_Home}">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE80F;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+
+                <NavigationViewItemHeader x:Name="ImproveHeader" Content="{markup:Loc Key=Nav_Group_Improve}" />
+                <NavigationViewItem x:Name="SpeedNavItem" Tag="Speed" Content="{markup:Loc Key=Nav_Speed}">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xEC4A;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Name="PrivacyNavItem" Tag="Privacy" Content="{markup:Loc Key=Nav_Privacy}">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xEA18;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Name="LookNavItem" Tag="Look" Content="{markup:Loc Key=Nav_Look}">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE790;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Name="StartupNavItem" Tag="Startup" Content="{markup:Loc Key=Nav_Startup}">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE7E8;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+
+                <NavigationViewItemHeader x:Name="CleanHeader" Content="{markup:Loc Key=Nav_Group_Clean}" />
+                <NavigationViewItem x:Name="FreeSpaceNavItem" Tag="FreeSpace" Content="{markup:Loc Key=Nav_FreeSpace}">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE74D;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Name="RemoveAppsNavItem" Tag="RemoveApps" Content="{markup:Loc Key=Nav_RemoveApps}">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE71D;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+
+                <NavigationViewItemHeader x:Name="DeviceHeader" Content="{markup:Loc Key=Nav_Group_Device}" />
+                <NavigationViewItem x:Name="DeviceNavItem" Tag="Device" Content="{markup:Loc Key=Nav_Device}">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE7F8;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+            </NavigationView.MenuItems>
+
+            <NavigationView.FooterMenuItems>
+                <NavigationViewItem x:Name="MoreNavItem" Tag="More" Content="{markup:Loc Key=Nav_More}">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE90F;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Name="SettingsNavItem" Tag="Settings" Content="{markup:Loc Key=Nav_Settings}">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE713;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+            </NavigationView.FooterMenuItems>
+
+            <Grid x:Name="ContentHost" Padding="36,0,36,0">
+                <!-- The Canvas keeps the Frame's own size out of layout, so the host always reports the real free space. -->
+                <Canvas>
+                    <Frame x:Name="ContentFrame">
+                        <Frame.RenderTransform>
+                            <ScaleTransform x:Name="ContentScaleTransform" ScaleX="1" ScaleY="1" />
+                        </Frame.RenderTransform>
+                    </Frame>
+                </Canvas>
+            </Grid>
+        </NavigationView>
+
+        <!-- Shown while an external tool started from the app is running -->
+        <Grid
+            x:Name="ToolOverlayPanel"
+            Grid.RowSpan="2"
+            Visibility="Collapsed"
+            Background="{ThemeResource SmokeFillColorDefaultBrush}">
+            <Border
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Background="{ThemeResource SolidBackgroundFillColorBaseBrush}"
+                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                BorderThickness="1"
+                CornerRadius="8"
+                Padding="24"
+                MaxWidth="440">
+                <StackPanel Spacing="16">
+                    <TextBlock x:Name="ToolOverlayTitle" FontSize="18" FontWeight="SemiBold" TextWrapping="Wrap" />
+                    <ProgressRing IsActive="True" Width="32" Height="32" HorizontalAlignment="Left" />
+                    <TextBlock x:Name="ToolOverlayTips" TextWrapping="WrapWholeWords" Opacity="0.9" FontSize="13" />
+                    <StackPanel Orientation="Horizontal" Spacing="12">
+                        <Button x:Name="ToolOverlayHide" Click="ToolOverlayHide_Click" />
+                        <Button x:Name="ToolOverlayReturn" Click="ToolOverlayReturn_Click" />
+                        <Button x:Name="ToolOverlayStopTracking" Click="ToolOverlayStopTracking_Click" />
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>

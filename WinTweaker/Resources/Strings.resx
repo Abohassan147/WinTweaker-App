@@ -1,0 +1,1205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <!-- Nav (Sidebar) -->
+  <data name="Nav_Dashboard" xml:space="preserve"><value>Dashboard</value></data>
+  <data name="Nav_SystemInfo" xml:space="preserve"><value>System Info</value></data>
+  <data name="Nav_Compatibility" xml:space="preserve"><value>Compatibility</value></data>
+  <data name="Nav_SafeTweaks" xml:space="preserve"><value>Safe Tweaks</value></data>
+  <data name="Nav_Debloat" xml:space="preserve"><value>Debloat</value></data>
+  <data name="Nav_Performance" xml:space="preserve"><value>Performance (Profiles)</value></data>
+  <data name="Nav_Optimize" xml:space="preserve"><value>Optimize (Safe Scan)</value></data>
+  <data name="Nav_SystemControl" xml:space="preserve"><value>System Control</value></data>
+  <data name="Nav_PerformanceCenter" xml:space="preserve"><value>Performance Center (Tools)</value></data>
+  <data name="Nav_Advanced" xml:space="preserve"><value>Advanced</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>Settings</value></data>
+  <!-- Page titles + subtitles -->
+  <data name="Page_Settings_Title" xml:space="preserve"><value>Settings</value></data>
+  <data name="Page_Settings_Subtitle" xml:space="preserve"><value>Choose the language, the look and how the app behaves.</value></data>
+  <data name="Page_Dashboard_Title" xml:space="preserve"><value>Dashboard</value></data>
+  <data name="Page_Dashboard_Subtitle" xml:space="preserve"><value>Quick overview of this system and current detection results.</value></data>
+  <data name="Page_SystemInfo_Title" xml:space="preserve"><value>About this PC</value></data>
+  <data name="Page_Compatibility_Title" xml:space="preserve"><value>Compatibility</value></data>
+  <data name="Page_SafeTweaks_Title" xml:space="preserve"><value>Safe Tweaks</value></data>
+  <data name="Page_SafeTweaks_Subtitle" xml:space="preserve"><value>Safe File Explorer and Windows UI tweaks for the current user. Changes apply immediately where possible; some require restarting Explorer.</value></data>
+  <data name="Page_Debloat_Title" xml:space="preserve"><value>Remove apps you don't need</value></data>
+  <data name="Page_Debloat_Subtitle" xml:space="preserve"><value>Windows comes with apps you may never use. Tick the ones you don't want, then remove them. Nothing is removed until you press a Remove button and say yes.</value></data>
+  <data name="Page_Performance_Title" xml:space="preserve"><value>Performance</value></data>
+  <data name="Page_Performance_Subtitle" xml:space="preserve"><value>Fast toggles and profiles for power, startup, UI effects, and cleanup. Apply a profile or tweak individual options.</value></data>
+  <data name="Page_Optimize_Title" xml:space="preserve"><value>Optimize Windows Safely</value></data>
+  <data name="Page_Optimize_Subtitle" xml:space="preserve"><value>Scan your system for safe optimizations (no system app removal). Review the score and planned changes, then apply only what you want. All actions are logged and can be undone from Advanced.</value></data>
+  <data name="Page_SystemControl_Title" xml:space="preserve"><value>System Control</value></data>
+  <data name="Page_SystemControl_Subtitle" xml:space="preserve"><value>Stop Windows from showing suggestions, ads, and consumer content. All toggles use current-user registry when possible; some options may require admin.</value></data>
+  <data name="Page_PerformanceCenter_Title" xml:space="preserve"><value>Performance Center</value></data>
+  <data name="Page_PerformanceCenter_Subtitle" xml:space="preserve"><value>Quick actions, analysis tools, advanced control, and external tuning helpers. Each tool appears once.</value></data>
+  <data name="Page_Advanced_Title" xml:space="preserve"><value>More options</value></data>
+  <data name="Page_Advanced_Subtitle" xml:space="preserve"><value>Undo a change, save or load your app settings, and open Windows tools that help find problems.</value></data>
+  <!-- Settings -->
+  <data name="Settings_Appearance" xml:space="preserve"><value>Language and look</value></data>
+  <data name="Settings_Appearance_Desc" xml:space="preserve"><value>Changes apply right away.</value></data>
+  <data name="Settings_Behavior" xml:space="preserve"><value>How the app behaves</value></data>
+  <data name="Settings_Behavior_Desc" xml:space="preserve"><value>What the app does when it starts and before it changes something.</value></data>
+  <data name="Settings_RememberLastPage" xml:space="preserve"><value>Open the page I used last</value></data>
+  <data name="Settings_RememberLastPage_Desc" xml:space="preserve"><value>When the app starts, it opens the page you were on last time.</value></data>
+  <data name="Settings_RequireConfirmation" xml:space="preserve"><value>Ask me before making changes</value></data>
+  <data name="Settings_RequireConfirmation_Desc" xml:space="preserve"><value>The app asks “Are you sure?” before turning something off or switching a mode. Removing apps and deleting files always ask first.</value></data>
+  <data name="Settings_ShowSuccessToasts" xml:space="preserve"><value>Tell me when something is finished</value></data>
+  <data name="Settings_ShowSuccessToasts_Desc" xml:space="preserve"><value>Shows a short message after an action is done.</value></data>
+  <data name="Settings_PrivacyLogging" xml:space="preserve"><value>Record of changes</value></data>
+  <data name="Settings_PrivacyLogging_Desc" xml:space="preserve"><value>The app can keep a simple list of what it changed, so you can check it later. The list stays on this PC and is never sent anywhere.</value></data>
+  <data name="Settings_EnableActivityLog" xml:space="preserve"><value>Keep a record of the changes the app makes</value></data>
+  <data name="Settings_EnableActivityLog_Desc" xml:space="preserve"><value>Record tweak actions (Debloat, Performance, System Control, Optimize) to a log file.</value></data>
+  <data name="Settings_LogRetention" xml:space="preserve"><value>Keep the record for</value></data>
+  <data name="Settings_LogRetention_7" xml:space="preserve"><value>7 days</value></data>
+  <data name="Settings_LogRetention_30" xml:space="preserve"><value>30 days</value></data>
+  <data name="Settings_LogRetention_Forever" xml:space="preserve"><value>Forever</value></data>
+  <data name="Btn_OpenLogsFolder" xml:space="preserve"><value>Open the record folder</value></data>
+  <data name="Settings_Safety" xml:space="preserve"><value>Safety</value></data>
+  <data name="Settings_Safety_Desc" xml:space="preserve"><value>Before risky changes the app asks Windows to save a restore point, so you can go back if something goes wrong. You can also create one yourself now.</value></data>
+  <data name="Btn_CreateRestorePointNow" xml:space="preserve"><value>Create a restore point now</value></data>
+  <data name="Msg_RestorePointCreated" xml:space="preserve"><value>Restore point created</value></data>
+  <data name="Msg_RestorePointFailed" xml:space="preserve"><value>Start the app as administrator and make sure “System Protection” is turned on for drive C: in Windows, then try again.</value></data>
+  <data name="Settings_About" xml:space="preserve"><value>About</value></data>
+  <data name="Settings_About_Desc" xml:space="preserve"><value>The app version, and a short summary of this PC that you can paste into a message when asking for help.</value></data>
+  <data name="Settings_AppVersion_Format" xml:space="preserve"><value>Version: {0}</value></data>
+  <data name="Btn_CopyDiagnostics" xml:space="preserve"><value>Copy PC summary</value></data>
+  <data name="Settings_FontSize" xml:space="preserve"><value>Text size</value></data>
+  <data name="Settings_FontSize_Description" xml:space="preserve"><value>Make the text in the app smaller or bigger.</value></data>
+  <data name="Settings_FontSize_Small" xml:space="preserve"><value>Small</value></data>
+  <data name="Settings_FontSize_Normal" xml:space="preserve"><value>Normal</value></data>
+  <data name="Settings_FontSize_Large" xml:space="preserve"><value>Large</value></data>
+  <data name="Settings_Theme" xml:space="preserve"><value>Light or dark</value></data>
+  <data name="Settings_Theme_Description" xml:space="preserve"><value>Choose a light or a dark look for the app.</value></data>
+  <data name="Settings_Theme_UseSystem" xml:space="preserve"><value>Same as Windows</value></data>
+  <data name="Settings_Theme_Light" xml:space="preserve"><value>Light</value></data>
+  <data name="Settings_Theme_Dark" xml:space="preserve"><value>Dark</value></data>
+  <data name="Settings_Theme_Note" xml:space="preserve"><value>Theme changes should apply immediately, and will also be used on the next launch.</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>Language</value></data>
+  <data name="Settings_Language_Description" xml:space="preserve"><value>The language the app is shown in.</value></data>
+  <data name="Settings_Language_English" xml:space="preserve"><value>English</value></data>
+  <data name="Settings_Language_Arabic" xml:space="preserve"><value>العربية</value></data>
+  <data name="Settings_Language_Hebrew" xml:space="preserve"><value>עברית</value></data>
+  <data name="Settings_AppStatus" xml:space="preserve"><value>App status</value></data>
+  <data name="Status_SystemDetection" xml:space="preserve"><value>System detection: Active</value></data>
+  <data name="Status_CompatibilityChecks" xml:space="preserve"><value>Compatibility checks: Active</value></data>
+  <data name="Status_SafeTweaksPreview" xml:space="preserve"><value>Safe Tweaks: Preview only in packaged build</value></data>
+  <data name="Settings_AppInfo" xml:space="preserve"><value>App info</value></data>
+  <data name="Settings_AppName" xml:space="preserve"><value>App name: WinTweaker</value></data>
+  <data name="Settings_BuildType" xml:space="preserve"><value>Build type: Packaged</value></data>
+  <data name="Settings_TargetPurpose" xml:space="preserve"><value>Target purpose: System inspection and safe utility dashboard</value></data>
+  <!-- Dashboard cards -->
+  <data name="Card_LivePerformanceMonitor" xml:space="preserve"><value>Live Performance Monitor</value></data>
+  <data name="Card_LivePerformanceMonitor_Desc" xml:space="preserve"><value>Live view of CPU, GPU, memory, network, and storage usage. Updates every second.</value></data>
+  <data name="Card_Load" xml:space="preserve"><value>Load</value></data>
+  <data name="Card_CPU" xml:space="preserve"><value>CPU</value></data>
+  <data name="Card_GPU" xml:space="preserve"><value>GPU</value></data>
+  <data name="Card_RAM" xml:space="preserve"><value>RAM</value></data>
+  <data name="Card_Network" xml:space="preserve"><value>Network</value></data>
+  <data name="Card_Storage" xml:space="preserve"><value>Storage</value></data>
+  <data name="Card_Temperature" xml:space="preserve"><value>Temperature</value></data>
+  <data name="Card_Clock" xml:space="preserve"><value>Clock</value></data>
+  <data name="Card_Fan" xml:space="preserve"><value>Fan</value></data>
+  <data name="Status_Unavailable" xml:space="preserve"><value>Not available on this PC</value></data>
+  <data name="Card_RamUsed" xml:space="preserve"><value>Used: - / -</value></data>
+  <data name="Msg_UsedFormat" xml:space="preserve"><value>Used: {0} of {1}</value></data>
+  <data name="Msg_UsedUnavailable" xml:space="preserve"><value>Used: Unavailable</value></data>
+  <data name="Msg_TopAppFormat" xml:space="preserve"><value>Top app: {0}</value></data>
+  <data name="Card_NetworkDown" xml:space="preserve"><value>↓ -</value></data>
+  <data name="Card_NetworkUp" xml:space="preserve"><value>↑ -</value></data>
+  <data name="Card_TopApp" xml:space="preserve"><value>Top app: -</value></data>
+  <data name="Msg_NoStorageInfo" xml:space="preserve"><value>No storage information available.</value></data>
+  <data name="Card_SystemSummary" xml:space="preserve"><value>System summary</value></data>
+  <data name="Card_CompatibilitySummary" xml:space="preserve"><value>Compatibility summary</value></data>
+  <data name="Card_FeatureState" xml:space="preserve"><value>Current feature state</value></data>
+  <data name="Status_OS" xml:space="preserve"><value>OS: Unknown</value></data>
+  <data name="Status_CPU" xml:space="preserve"><value>CPU: Unknown</value></data>
+  <data name="Status_Memory" xml:space="preserve"><value>Memory: Unknown</value></data>
+  <data name="Status_Cores" xml:space="preserve"><value>Cores: Unknown</value></data>
+  <data name="Status_Drives" xml:space="preserve"><value>Drives: Unknown</value></data>
+  <data name="Status_TPM" xml:space="preserve"><value>TPM: Unknown</value></data>
+  <data name="Status_SecureBoot" xml:space="preserve"><value>Secure Boot: Unknown</value></data>
+  <data name="Status_UefiBoot" xml:space="preserve"><value>UEFI boot: Unknown</value></data>
+  <data name="Status_TotalChecks" xml:space="preserve"><value>Total checks: Unknown</value></data>
+  <data name="Status_Passed" xml:space="preserve"><value>Passed: Unknown</value></data>
+  <data name="Status_Warning" xml:space="preserve"><value>Warning: Unknown</value></data>
+  <data name="Status_Failed" xml:space="preserve"><value>Failed: Unknown</value></data>
+  <data name="Msg_OSFormat" xml:space="preserve"><value>OS: {0}</value></data>
+  <data name="Msg_CPUFormat" xml:space="preserve"><value>CPU: {0}</value></data>
+  <data name="Msg_MemoryFormat" xml:space="preserve"><value>Memory: {0}</value></data>
+  <data name="Msg_CoresFormat" xml:space="preserve"><value>Cores: {0}</value></data>
+  <data name="Msg_DrivesFormat" xml:space="preserve"><value>Drives: {0}</value></data>
+  <data name="Msg_DrivesDetectedFormat" xml:space="preserve"><value>Drives: {0} detected</value></data>
+  <data name="Msg_TPMFormat" xml:space="preserve"><value>TPM: {0}</value></data>
+  <data name="Msg_SecureBootFormat" xml:space="preserve"><value>Secure Boot: {0}</value></data>
+  <data name="Msg_UefiFormat" xml:space="preserve"><value>UEFI boot: {0}</value></data>
+  <data name="Msg_TotalChecksFormat" xml:space="preserve"><value>Total checks: {0}</value></data>
+  <data name="Msg_PassedFormat" xml:space="preserve"><value>Passed: {0}</value></data>
+  <data name="Msg_WarningFormat" xml:space="preserve"><value>Warning: {0}</value></data>
+  <data name="Msg_FailedFormat" xml:space="preserve"><value>Failed: {0}</value></data>
+  <data name="Status_Unknown" xml:space="preserve"><value>Unknown</value></data>
+  <!-- System Info -->
+  <data name="Page_SystemInfo_OSName" xml:space="preserve"><value>Windows version</value></data>
+  <data name="Page_SystemInfo_OSVersion" xml:space="preserve"><value>Update level</value></data>
+  <data name="Page_SystemInfo_OSProductName" xml:space="preserve"><value>Edition</value></data>
+  <data name="Page_SystemInfo_CPUName" xml:space="preserve"><value>Processor</value></data>
+  <data name="Page_SystemInfo_CPUVendor" xml:space="preserve"><value>Processor maker</value></data>
+  <data name="Page_SystemInfo_LogicalCores" xml:space="preserve"><value>Threads</value></data>
+  <data name="Page_SystemInfo_PhysicalCores" xml:space="preserve"><value>Cores</value></data>
+  <data name="Page_SystemInfo_TotalMemory" xml:space="preserve"><value>Memory (RAM)</value></data>
+  <data name="Page_SystemInfo_SystemDriveTotal" xml:space="preserve"><value>Windows drive size</value></data>
+  <data name="Page_SystemInfo_SystemDriveFree" xml:space="preserve"><value>Windows drive free space</value></data>
+  <data name="Page_SystemInfo_TPMPresent" xml:space="preserve"><value>Security chip (TPM)</value></data>
+  <data name="Page_SystemInfo_TPMVersion" xml:space="preserve"><value>TPM version:</value></data>
+  <data name="Page_SystemInfo_SecureBoot" xml:space="preserve"><value>Secure Boot</value></data>
+  <data name="Page_SystemInfo_UefiBoot" xml:space="preserve"><value>Start-up system</value></data>
+  <data name="Page_SystemInfo_Drives" xml:space="preserve"><value>Drives</value></data>
+  <data name="Msg_NoDrivesDetected" xml:space="preserve"><value>No drives were found.</value></data>
+  <!-- Safe Tweaks -->
+  <data name="Msg_LimitedAccess" xml:space="preserve"><value>Limited access</value></data>
+  <data name="Msg_LimitedAccess_Detail" xml:space="preserve"><value>Registry changes could not be applied. Run the app with normal permissions or check your environment.</value></data>
+  <data name="Card_ExplorerVisibility" xml:space="preserve"><value>Explorer Visibility</value></data>
+  <data name="Card_ExplorerVisibility_Desc" xml:space="preserve"><value>Control what File Explorer shows: file extensions, hidden items, and protected system files.</value></data>
+  <data name="Card_ShowFileExtensions" xml:space="preserve"><value>Show file extensions</value></data>
+  <data name="Card_ShowFileExtensions_Desc" xml:space="preserve"><value>Display the extension (e.g. .txt, .pdf) in file names.</value></data>
+  <data name="Card_ShowHiddenFiles" xml:space="preserve"><value>Show hidden files and folders</value></data>
+  <data name="Card_ShowHiddenFiles_Desc" xml:space="preserve"><value>Show files and folders marked as hidden (not protected OS files).</value></data>
+  <data name="Card_ShowProtectedOs" xml:space="preserve"><value>Show protected OS files</value></data>
+  <data name="Card_ShowProtectedOs_Desc" xml:space="preserve"><value>Show critical system files (use with care).</value></data>
+  <data name="Card_ExplorerBehavior" xml:space="preserve"><value>Explorer Behavior</value></data>
+  <data name="Card_ExplorerBehavior_Desc" xml:space="preserve"><value>How File Explorer opens and displays: default folder, title bar, checkboxes, and Quick Access.</value></data>
+  <data name="Card_OpenToThisPc" xml:space="preserve"><value>Open File Explorer to This PC</value></data>
+  <data name="Card_OpenToThisPc_Desc" xml:space="preserve"><value>Start File Explorer in This PC instead of Quick Access.</value></data>
+  <data name="Card_FullPathTitleBar" xml:space="preserve"><value>Show full path in title bar</value></data>
+  <data name="Card_FullPathTitleBar_Desc" xml:space="preserve"><value>Display the full folder path in the Explorer title bar.</value></data>
+  <data name="Card_ItemCheckBoxes" xml:space="preserve"><value>Show item check boxes</value></data>
+  <data name="Card_ItemCheckBoxes_Desc" xml:space="preserve"><value>Show check boxes next to items for multi-select.</value></data>
+  <data name="Card_CompactMode" xml:space="preserve"><value>Use compact mode (Windows 11)</value></data>
+  <data name="Card_CompactMode_Desc" xml:space="preserve"><value>Shows more items per row in File Explorer with less spacing. Only available in Windows 11. This does not delete or move any files. The change may apply after you reopen File Explorer.</value></data>
+  <data name="Card_ShowRecentQuickAccess" xml:space="preserve"><value>Show recently used files in Quick Access</value></data>
+  <data name="Card_ShowRecentQuickAccess_Desc" xml:space="preserve"><value>Show recently opened files in Quick Access.</value></data>
+  <data name="Card_ShowFrequentQuickAccess" xml:space="preserve"><value>Show frequently used folders in Quick Access</value></data>
+  <data name="Card_ShowFrequentQuickAccess_Desc" xml:space="preserve"><value>Show frequently opened folders in Quick Access.</value></data>
+  <data name="Card_AdvancedSafe" xml:space="preserve"><value>Advanced but Safe</value></data>
+  <data name="Card_AdvancedSafe_Desc" xml:space="preserve"><value>Context menu, shortcut appearance, and Explorer restart. Some options require restarting Explorer to take effect.</value></data>
+  <data name="Card_ClassicContextMenu" xml:space="preserve"><value>Classic right-click menu (Windows 11)</value></data>
+  <data name="Card_ClassicContextMenu_Desc" xml:space="preserve"><value>Shows the full right-click menu like in Windows 10 (Copy, Paste, Rename, and more in one list). This only affects the menu when you right-click in File Explorer or on the desktop. It does not remove or install apps. You may need to restart File Explorer for the change to take effect.</value></data>
+  <data name="Card_DisableShortcutArrow" xml:space="preserve"><value>Shortcut arrow (remove or show)</value></data>
+  <data name="Card_DisableShortcutArrow_Desc" xml:space="preserve"><value>Choose whether shortcut icons show a small arrow badge. Removing it makes shortcuts look like normal icons. This does not affect your files or folders, only how icons look. Restart File Explorer or sign out to see the change.</value></data>
+  <data name="Card_DisableShortcutSuffix" xml:space="preserve"><value>"- Shortcut" on new shortcuts</value></data>
+  <data name="Card_DisableShortcutSuffix_Desc" xml:space="preserve"><value>When turned on (no suffix), new shortcuts you create will not have " - Shortcut" added to their name. Existing shortcuts are not renamed. This only affects new shortcuts from now on.</value></data>
+  <data name="Card_RestartExplorer" xml:space="preserve"><value>Restart File Explorer</value></data>
+  <data name="Card_RestartExplorer_Desc" xml:space="preserve"><value>Restarts File Explorer so that changes to the right-click menu, shortcut icons, or other options on this page take effect. Your desktop and taskbar will refresh briefly. Open files and folders are not closed.</value></data>
+  <data name="Btn_Enable" xml:space="preserve"><value>Enable</value></data>
+  <data name="Btn_Disable" xml:space="preserve"><value>Disable</value></data>
+  <data name="Btn_EnableNoSuffix" xml:space="preserve"><value>Don't add " - Shortcut"</value></data>
+  <data name="Btn_DisableAddSuffix" xml:space="preserve"><value>Add " - Shortcut" again</value></data>
+  <data name="Btn_EnableRemoveArrow" xml:space="preserve"><value>Remove arrow</value></data>
+  <data name="Btn_DisableShowArrow" xml:space="preserve"><value>Show arrow</value></data>
+  <data name="Btn_RestartExplorer" xml:space="preserve"><value>Restart Explorer</value></data>
+  <data name="Btn_RefreshStates" xml:space="preserve"><value>Refresh states</value></data>
+  <data name="Status_Loading" xml:space="preserve"><value>Loading...</value></data>
+  <data name="Msg_SomeChangesApply" xml:space="preserve"><value>Some changes apply after you reopen File Explorer or use the "Restart File Explorer" button below.</value></data>
+  <data name="Msg_FailedToApply" xml:space="preserve"><value>Could not apply the change.</value></data>
+  <data name="Msg_FailedRestartExplorerFormat" xml:space="preserve"><value>Could not restart File Explorer: {0}</value></data>
+  <data name="Status_ClassicMenuOn" xml:space="preserve"><value>Classic menu is on. Restart File Explorer for it to take effect.</value></data>
+  <data name="Status_ClassicMenuOff" xml:space="preserve"><value>Windows 11 simplified menu is on.</value></data>
+  <data name="Status_ShortcutArrowRemoved" xml:space="preserve"><value>Arrow is removed. Restart File Explorer or sign out to see the change.</value></data>
+  <data name="Status_ShortcutArrowShown" xml:space="preserve"><value>Arrow is shown on shortcut icons.</value></data>
+  <data name="Status_ShortcutSuffixOff" xml:space="preserve"><value>New shortcuts will not get " - Shortcut" in the name.</value></data>
+  <data name="Status_ShortcutSuffixOn" xml:space="preserve"><value>New shortcuts will get " - Shortcut" in the name.</value></data>
+  <data name="Status_CompactModeOn" xml:space="preserve"><value>Compact mode is on.</value></data>
+  <data name="Status_CompactModeOff" xml:space="preserve"><value>Compact mode is off.</value></data>
+  <data name="Status_CompactModeNotSet" xml:space="preserve"><value>Not set (Windows 11 only).</value></data>
+  <data name="Msg_ClassicMenuEnabledRestart" xml:space="preserve"><value>Classic menu is on. Restart File Explorer for the change to take effect.</value></data>
+  <data name="Msg_ClassicMenuDisabledRestart" xml:space="preserve"><value>Simplified menu is on. Restart File Explorer for the change to take effect.</value></data>
+  <data name="Msg_ArrowRemovedRestart" xml:space="preserve"><value>Arrow removed. Restart File Explorer or sign out to see the change.</value></data>
+  <data name="Msg_ArrowRestoredRestart" xml:space="preserve"><value>Arrow restored. Restart File Explorer or sign out to see the change.</value></data>
+  <data name="Msg_ShortcutArrowAlreadyShown" xml:space="preserve"><value>Arrow is already shown.</value></data>
+  <data name="Msg_ShortcutArrowRestoreFail" xml:space="preserve"><value>Arrow is already shown or could not be restored.</value></data>
+  <data name="Msg_SuffixDisabledDone" xml:space="preserve"><value>New shortcuts will no longer get " - Shortcut" in the name.</value></data>
+  <data name="Msg_SuffixEnabledDone" xml:space="preserve"><value>New shortcuts will get " - Shortcut" in the name again.</value></data>
+  <data name="Msg_SuffixAlreadyEnabled" xml:space="preserve"><value>" - Shortcut" is already added to new shortcuts.</value></data>
+  <data name="Msg_SuffixRestoreFail" xml:space="preserve"><value>Already default or could not restore.</value></data>
+  <data name="Msg_RestartingExplorer" xml:space="preserve"><value>Restarting File Explorer…</value></data>
+  <data name="Msg_ExplorerRestarted" xml:space="preserve"><value>File Explorer has been restarted.</value></data>
+  <!-- Debloat -->
+  <data name="Card_QuickProfiles" xml:space="preserve"><value>Quick choices</value></data>
+  <data name="Card_QuickProfiles_Desc" xml:space="preserve"><value>Let the app tick a group of apps for you. This only ticks them — you can still look through the list before removing anything.</value></data>
+  <data name="Btn_OneClickSafeDebloat" xml:space="preserve"><value>Tick the safe ones</value></data>
+  <data name="Btn_GamingProfile" xml:space="preserve"><value>Tick the safe ones + Xbox and Teams</value></data>
+  <data name="Btn_MinimalProfile" xml:space="preserve"><value>Tick everything that can be removed</value></data>
+  <data name="Card_AppList" xml:space="preserve"><value>Apps on this PC</value></data>
+  <data name="Card_AppList_Desc" xml:space="preserve"><value>Tick the apps you want to remove. Hold the mouse over a name to see its technical name.</value></data>
+  <data name="Btn_RefreshList" xml:space="preserve"><value>Refresh the list</value></data>
+  <data name="Placeholder_SearchApp" xml:space="preserve"><value>Search for an app...</value></data>
+  <data name="Filter_StoreAppsOnly" xml:space="preserve"><value>Normal apps</value></data>
+  <data name="Filter_SystemComponents" xml:space="preserve"><value>Parts of Windows</value></data>
+  <data name="Filter_HiddenPackages" xml:space="preserve"><value>Hidden items</value></data>
+  <data name="Filter_ShowOnlySelected" xml:space="preserve"><value>Apps I ticked</value></data>
+  <data name="Col_AppName" xml:space="preserve"><value>App</value></data>
+  <data name="Col_PackageFamilyName" xml:space="preserve"><value>Package family name</value></data>
+  <data name="Col_Publisher" xml:space="preserve"><value>Made by</value></data>
+  <data name="Col_Size" xml:space="preserve"><value>Size</value></data>
+  <data name="Col_Category" xml:space="preserve"><value>Advice</value></data>
+  <data name="Btn_RemoveCurrentUser" xml:space="preserve"><value>Remove for me</value></data>
+  <data name="Btn_RemoveAllUsers" xml:space="preserve"><value>Remove for everyone on this PC</value></data>
+  <data name="Btn_PreventReinstall" xml:space="preserve"><value>Don't give these apps to new accounts</value></data>
+  <data name="Btn_ExportSelection" xml:space="preserve"><value>Save the ticked list to a file</value></data>
+  <data name="Btn_RestoreRemoved" xml:space="preserve"><value>Bring back removed apps</value></data>
+  <data name="Msg_SafetyNeverRemove" xml:space="preserve"><value>Apps you should keep</value></data>
+  <data name="Msg_DoNotRemove" xml:space="preserve"><value>Do not remove: </value></data>
+  <data name="Msg_DoNotRemove_Detail" xml:space="preserve"><value>Keep Microsoft Edge, WebView2, Microsoft Store and Windows Security. Without them Windows may stop updating and other apps may stop working. This page never removes them.</value></data>
+  <!-- Performance -->
+  <data name="Card_RecommendedProfiles" xml:space="preserve"><value>Recommended profiles</value></data>
+  <data name="Card_RecommendedProfiles_Desc" xml:space="preserve"><value>One-click presets for balanced, max performance, or battery saving. Restore defaults to revert to Windows defaults.</value></data>
+  <data name="Btn_Recommended" xml:space="preserve"><value>Recommended</value></data>
+  <data name="Btn_MaxPerformance" xml:space="preserve"><value>Max Performance</value></data>
+  <data name="Btn_LaptopBatterySaver" xml:space="preserve"><value>Laptop Battery Saver</value></data>
+  <data name="Btn_RestoreDefaults" xml:space="preserve"><value>Restore defaults</value></data>
+  <data name="Card_StartupBackground" xml:space="preserve"><value>Startup &amp; background</value></data>
+  <data name="Card_StartupBackground_Desc" xml:space="preserve"><value>Manage apps that run at startup and limit background activity.</value></data>
+  <data name="Card_StartupApps" xml:space="preserve"><value>Startup apps</value></data>
+  <data name="Card_StartupApps_Desc" xml:space="preserve"><value>View and disable apps that run at sign-in.</value></data>
+  <data name="Btn_OpenStartupAppsManager" xml:space="preserve"><value>Open startup apps manager</value></data>
+  <data name="Card_DisableBackgroundApps" xml:space="preserve"><value>Disable background apps</value></data>
+  <data name="Card_DisableBackgroundApps_Desc" xml:space="preserve"><value>Limit apps from running in the background (policy or per-app).</value></data>
+  <data name="Toggle_On" xml:space="preserve"><value>On</value></data>
+  <data name="Toggle_Off" xml:space="preserve"><value>Off</value></data>
+  <data name="Card_UIPerformance" xml:space="preserve"><value>UI performance</value></data>
+  <data name="Card_UIPerformance_Desc" xml:space="preserve"><value>Reduce transparency, animations, and visual effects for a snappier feel.</value></data>
+  <data name="Card_DisableTransparency" xml:space="preserve"><value>Disable transparency</value></data>
+  <data name="Card_DisableTransparency_Desc" xml:space="preserve"><value>Turn off acrylic and transparency in title bars and menus.</value></data>
+  <data name="Card_DisableAnimations" xml:space="preserve"><value>Disable animations</value></data>
+  <data name="Card_DisableAnimations_Desc" xml:space="preserve"><value>Turn off window and menu animations.</value></data>
+  <data name="Card_ReduceVisualEffects" xml:space="preserve"><value>Reduce visual effects</value></data>
+  <data name="Card_ReduceVisualEffects_Desc" xml:space="preserve"><value>Use best performance: minimize shadows, animations, and other effects.</value></data>
+  <data name="Card_SystemPerformance" xml:space="preserve"><value>System performance</value></data>
+  <data name="Card_SystemPerformance_Desc" xml:space="preserve"><value>Delivery optimization, search indexing, hibernate, and fast startup.</value></data>
+  <data name="Card_DeliveryOptimization" xml:space="preserve"><value>Delivery Optimization</value></data>
+  <data name="Card_DeliveryOptimization_Desc" xml:space="preserve"><value>Allow Windows Update to download from other PCs (off = local only).</value></data>
+  <data name="Card_SearchIndexing" xml:space="preserve"><value>Search indexing (reduced)</value></data>
+  <data name="Card_SearchIndexing_Desc" xml:space="preserve"><value>Use reduced/basic indexing to lower CPU and disk usage.</value></data>
+  <data name="Toggle_Reduced" xml:space="preserve"><value>Reduced</value></data>
+  <data name="Toggle_Normal" xml:space="preserve"><value>Normal</value></data>
+  <data name="Card_Hibernate" xml:space="preserve"><value>Hibernate</value></data>
+  <data name="Card_Hibernate_Desc" xml:space="preserve"><value>Enable or disable hibernate (saves RAM to disk when sleeping).</value></data>
+  <data name="Card_FastStartup" xml:space="preserve"><value>Fast startup</value></data>
+  <data name="Card_FastStartup_Desc" xml:space="preserve"><value>Hybrid shutdown for faster boot (keeps kernel in hibernate).</value></data>
+  <data name="Card_Cleanup" xml:space="preserve"><value>Cleanup</value></data>
+  <data name="Card_Cleanup_Desc" xml:space="preserve"><value>Clear temporary files and caches to free disk space.</value></data>
+  <data name="Card_TempFiles" xml:space="preserve"><value>Temp files</value></data>
+  <data name="Card_TempFiles_Desc" xml:space="preserve"><value>Delete user and system temp folders (safe).</value></data>
+  <data name="Btn_CleanTempFiles" xml:space="preserve"><value>Clean temp files</value></data>
+  <data name="Card_Caches" xml:space="preserve"><value>Caches</value></data>
+  <data name="Card_Caches_Desc" xml:space="preserve"><value>Clear thumbnail, delivery optimization, and other caches.</value></data>
+  <data name="Btn_ClearCaches" xml:space="preserve"><value>Clear caches</value></data>
+  <data name="Status_SpaceFreed" xml:space="preserve"><value>Space freed: —</value></data>
+  <data name="Msg_SpaceFreedTempCachesFormat" xml:space="preserve"><value>Space freed: {0} (temp + caches)</value></data>
+  <data name="Msg_SpaceFreedCachesFormat" xml:space="preserve"><value>Space freed: {0} (caches)</value></data>
+  <data name="Msg_SpaceFreedError" xml:space="preserve"><value>Space freed: error.</value></data>
+  <!-- Optimize -->
+  <data name="Btn_ScanNow" xml:space="preserve"><value>Scan now</value></data>
+  <data name="Card_Score" xml:space="preserve"><value>Score</value></data>
+  <data name="Card_ScoreHint" xml:space="preserve"><value>Run a scan to see how optimized your system is (0–100).</value></data>
+  <data name="Card_Reasons" xml:space="preserve"><value>Reasons</value></data>
+  <data name="Msg_NoIssuesFound" xml:space="preserve"><value>No issues found — your system is already well optimized.</value></data>
+  <data name="Card_PlannedChanges" xml:space="preserve"><value>Planned changes</value></data>
+  <data name="Card_PlannedChanges_Desc" xml:space="preserve"><value>Uncheck any action you do not want. Only safe, current-user changes are listed. Then click Apply selected.</value></data>
+  <data name="Msg_NoOptimizationsSuggested" xml:space="preserve"><value>No safe optimizations suggested. Your settings are already optimized.</value></data>
+  <data name="Btn_ApplySelected" xml:space="preserve"><value>Apply selected</value></data>
+  <data name="Msg_ScanComplete" xml:space="preserve"><value>Scan complete.</value></data>
+  <data name="Score_GoodShape_Message" xml:space="preserve"><value>Your system is in good shape. You can still apply optional tweaks below if you want.</value></data>
+  <data name="Score_SomeOptimizations_Message" xml:space="preserve"><value>Some safe optimizations are available below.</value></data>
+  <data name="Score_SeveralOptimizations_Message" xml:space="preserve"><value>Several optimizations are recommended for better performance and privacy.</value></data>
+  <data name="Reason_TransparencyEnabled" xml:space="preserve"><value>Transparency effects are enabled.</value></data>
+  <data name="Reason_AnimationsEnabled" xml:space="preserve"><value>Animations are enabled.</value></data>
+  <data name="Reason_VisualEffectsNotReduced" xml:space="preserve"><value>Visual effects are not reduced.</value></data>
+  <data name="Reason_AppSuggestionsEnabled" xml:space="preserve"><value>App suggestions / sponsored content are enabled.</value></data>
+  <data name="Reason_ConsumerExperienceEnabled" xml:space="preserve"><value>Consumer experience features are enabled.</value></data>
+  <data name="Reason_StartRecommendationsEnabled" xml:space="preserve"><value>Start menu recommendations are enabled.</value></data>
+  <data name="Reason_SettingsSuggestionsEnabled" xml:space="preserve"><value>Settings suggestions are enabled.</value></data>
+  <data name="Reason_LockScreenTipsEnabled" xml:space="preserve"><value>Lock screen tips are enabled.</value></data>
+  <data name="Reason_ReopenAppsEnabled" xml:space="preserve"><value>Reopen apps on sign-in is enabled.</value></data>
+  <data name="Reason_WidgetsEnabled" xml:space="preserve"><value>Widgets are enabled.</value></data>
+  <data name="Reason_SuggestedContentEnabled" xml:space="preserve"><value>Suggested content in Settings is enabled.</value></data>
+  <data name="Reason_CopilotEnabled" xml:space="preserve"><value>Copilot / AI suggestions are enabled.</value></data>
+  <data name="Reason_StartupMany_Format" xml:space="preserve"><value>Many startup entries ({0}) — consider reviewing in Performance or Startup pages.</value></data>
+  <data name="Reason_StartupSeveral_Format" xml:space="preserve"><value>Several startup entries ({0}) — optional to review.</value></data>
+  <data name="Planned_DisableTransparency" xml:space="preserve"><value>Disable transparency effects</value></data>
+  <data name="Planned_DisableAnimations" xml:space="preserve"><value>Disable animations</value></data>
+  <data name="Planned_ReduceVisualEffects" xml:space="preserve"><value>Reduce visual effects</value></data>
+  <data name="Planned_DisableAppSuggestions" xml:space="preserve"><value>Disable app suggestions</value></data>
+  <data name="Planned_DisableConsumerExperience" xml:space="preserve"><value>Disable consumer experience</value></data>
+  <data name="Planned_DisableStartRecommendations" xml:space="preserve"><value>Disable Start menu recommendations</value></data>
+  <data name="Planned_DisableSettingsSuggestions" xml:space="preserve"><value>Disable Settings suggestions</value></data>
+  <data name="Planned_DisableLockScreenTips" xml:space="preserve"><value>Disable lock screen tips</value></data>
+  <data name="Planned_DisableReopenApps" xml:space="preserve"><value>Disable reopen apps at sign-in</value></data>
+  <data name="Planned_DisableWidgets" xml:space="preserve"><value>Disable Widgets</value></data>
+  <data name="Planned_DisableSuggestedContent" xml:space="preserve"><value>Disable suggested content</value></data>
+  <data name="Planned_DisableCopilot" xml:space="preserve"><value>Disable Copilot in taskbar</value></data>
+  <data name="Msg_NothingSelected" xml:space="preserve"><value>Nothing selected</value></data>
+  <data name="Msg_CheckOneAction" xml:space="preserve"><value>Check at least one safe action to apply.</value></data>
+  <data name="Msg_ApplySelectedConfirm_Title" xml:space="preserve"><value>Apply selected optimizations?</value></data>
+  <data name="Msg_ApplySelectedConfirm_Content_Format" xml:space="preserve"><value>About to apply {0} change(s). This will backup current state and you can undo from Advanced.</value></data>
+  <data name="Btn_Apply" xml:space="preserve"><value>Apply</value></data>
+  <data name="Msg_Applied_Title" xml:space="preserve"><value>Applied</value></data>
+  <data name="Msg_Applied_Content_Format" xml:space="preserve"><value>{0} optimization(s) applied. You can undo from Advanced. Log: {1}</value></data>
+  <data name="Msg_Error_Title" xml:space="preserve"><value>Error</value></data>
+  <data name="Msg_ApplyError_Format" xml:space="preserve"><value>Could not apply some changes: {0}</value></data>
+  <data name="Btn_OK" xml:space="preserve"><value>OK</value></data>
+  <!-- System Control -->
+  <data name="Btn_ApplyRecommended" xml:space="preserve"><value>Apply recommended</value></data>
+  <data name="Card_SuggestionsContent" xml:space="preserve"><value>Suggestions &amp; content</value></data>
+  <data name="Card_SuggestionsContent_Desc" xml:space="preserve"><value>Reduce app suggestions, sponsored content, and recommendations in Start and Settings.</value></data>
+  <data name="Card_DisableAppSuggestions" xml:space="preserve"><value>Disable app suggestions / sponsored content</value></data>
+  <data name="Card_DisableAppSuggestions_Desc" xml:space="preserve"><value>Stop suggested and sponsored apps from appearing.</value></data>
+  <data name="Card_DisableConsumerExperience" xml:space="preserve"><value>Disable consumer experience features</value></data>
+  <data name="Card_DisableConsumerExperience_Desc" xml:space="preserve"><value>Reduce promotional and onboarding content.</value></data>
+  <data name="Card_DisableStartRecommendations" xml:space="preserve"><value>Disable Start menu recommendations</value></data>
+  <data name="Card_DisableStartRecommendations_Desc" xml:space="preserve"><value>Hide recommended section and suggestions in Start.</value></data>
+  <data name="Card_DisableSettingsSuggestions" xml:space="preserve"><value>Disable Settings suggestions</value></data>
+  <data name="Card_DisableSettingsSuggestions_Desc" xml:space="preserve"><value>Reduce suggested settings and tips in Settings.</value></data>
+  <data name="Card_DisableLockScreenTips" xml:space="preserve"><value>Disable lock screen tips/ads</value></data>
+  <data name="Card_DisableLockScreenTips_Desc" xml:space="preserve"><value>Turn off tips and promotional content on the lock screen.</value></data>
+  <data name="Card_DisableSuggestedContent" xml:space="preserve"><value>Disable suggested content in Explorer/Start</value></data>
+  <data name="Card_DisableSuggestedContent_Desc" xml:space="preserve"><value>Hide sync provider and suggested content in Explorer and Start.</value></data>
+  <data name="Card_Behavior" xml:space="preserve"><value>Behavior</value></data>
+  <data name="Card_Behavior_Desc" xml:space="preserve"><value>Reopen apps after restart and taskbar Widgets.</value></data>
+  <data name="Card_DisableReopenApps" xml:space="preserve"><value>Disable "reopen apps after restart"</value></data>
+  <data name="Card_DisableReopenApps_Desc" xml:space="preserve"><value>Stop Windows from reopening apps when you sign back in.</value></data>
+  <data name="Card_DisableWidgets" xml:space="preserve"><value>Disable Widgets</value></data>
+  <data name="Card_DisableWidgets_Desc" xml:space="preserve"><value>Hide the Widgets button and panel (Windows 11).</value></data>
+  <data name="Card_Copilot" xml:space="preserve"><value>Copilot</value></data>
+  <data name="Card_Copilot_Note" xml:space="preserve"><value>Optional. Available on Windows 11 (23H2+). Disabling uses current-user policy; sign out or restart may be needed.</value></data>
+  <data name="Card_DisableCopilot" xml:space="preserve"><value>Disable Copilot</value></data>
+  <data name="Card_DisableCopilot_Desc" xml:space="preserve"><value>Turn off Windows Copilot via policy (HKCU). May require sign out.</value></data>
+  <!-- Performance Center -->
+  <data name="Card_QuickActions" xml:space="preserve"><value>Quick Actions</value></data>
+  <data name="Card_QuickActions_Desc" xml:space="preserve"><value>One-click performance actions with safe defaults and confirmations.</value></data>
+  <data name="Card_PerformanceActions" xml:space="preserve"><value>Performance Actions</value></data>
+  <data name="Card_PerformanceActions_Desc" xml:space="preserve"><value>Set power plans, clean temp files, trim startup entries, and end safe background processes from a single place.</value></data>
+  <data name="Btn_OpenPerformanceActions" xml:space="preserve"><value>Open Performance Actions</value></data>
+  <data name="Card_AnalysisTools" xml:space="preserve"><value>Analysis Tools</value></data>
+  <data name="Card_AnalysisTools_Desc" xml:space="preserve"><value>Read-only tools that help you understand where resources are going.</value></data>
+  <data name="Card_TempCleanup" xml:space="preserve"><value>Temp Cleanup</value></data>
+  <data name="Card_TempCleanup_Desc" xml:space="preserve"><value>Scan and clean safe temporary files for the current user.</value></data>
+  <data name="Btn_OpenTempCleanup" xml:space="preserve"><value>Open Temp Cleanup</value></data>
+  <data name="Card_StartupAppsAnalyzer" xml:space="preserve"><value>Startup Apps Analyzer</value></data>
+  <data name="Card_StartupAppsAnalyzer_Desc" xml:space="preserve"><value>Scan and review startup entries with clear categories and recommendations.</value></data>
+  <data name="Btn_OpenStartupAppsAnalyzer" xml:space="preserve"><value>Open Startup Apps Analyzer</value></data>
+  <data name="Card_BackgroundProcessViewer" xml:space="preserve"><value>Background Process Viewer</value></data>
+  <data name="Card_BackgroundProcessViewer_Desc" xml:space="preserve"><value>View running background processes with human-friendly categories and recommendations.</value></data>
+  <data name="Btn_OpenBackgroundProcessViewer" xml:space="preserve"><value>Open Background Process Viewer</value></data>
+  <data name="Card_PowerPlanManager" xml:space="preserve"><value>Power Plan Manager</value></data>
+  <data name="Card_PowerPlanManager_Desc" xml:space="preserve"><value>Inspect Windows power plans and safely switch the active plan.</value></data>
+  <data name="Btn_OpenPowerPlanManager" xml:space="preserve"><value>Open Power Plan Manager</value></data>
+  <data name="Card_AdvancedControl" xml:space="preserve"><value>Advanced Control</value></data>
+  <data name="Card_AdvancedControl_Desc" xml:space="preserve"><value>Deeper control over startup behavior, background processes, and installed apps.</value></data>
+  <data name="Card_StartupControl" xml:space="preserve"><value>Startup Control</value></data>
+  <data name="Card_StartupControl_Desc" xml:space="preserve"><value>Advanced view to enable, disable, and restore startup entries with safety guidance.</value></data>
+  <data name="Btn_OpenStartupControl" xml:space="preserve"><value>Open Startup Control</value></data>
+  <data name="Card_BackgroundProcessActions" xml:space="preserve"><value>Background Process Actions</value></data>
+  <data name="Card_BackgroundProcessActions_Desc" xml:space="preserve"><value>Review and safely end optional background processes while protecting system, driver, and security tasks.</value></data>
+  <data name="Btn_OpenBackgroundProcessActions" xml:space="preserve"><value>Open Background Process Actions</value></data>
+  <data name="Card_DebloatManager" xml:space="preserve"><value>Debloat Manager</value></data>
+  <data name="Card_DebloatManager_Desc" xml:space="preserve"><value>Manage UWP/Store and installed apps: scan, classify, and open uninstallers or install folders when you decide to remove them.</value></data>
+  <data name="Btn_OpenDebloatManager" xml:space="preserve"><value>Open Debloat Manager</value></data>
+  <data name="Card_ExternalTuningHelp" xml:space="preserve"><value>External Tuning Help</value></data>
+  <data name="Card_ExternalTuningHelp_Desc" xml:space="preserve"><value>Use vendor tools for CPU/GPU tuning. WinTweaker never applies overclocks directly.</value></data>
+  <data name="Card_OverclockingHelper" xml:space="preserve"><value>Overclocking Helper</value></data>
+  <data name="Card_OverclockingHelper_Desc" xml:space="preserve"><value>See recommended external tools based on your CPU, GPU, and system vendor.</value></data>
+  <data name="Btn_OpenOverclockingHelper" xml:space="preserve"><value>Open Overclocking Helper</value></data>
+  <!-- Advanced -->
+  <data name="Card_SafetyRecovery" xml:space="preserve"><value>Undo and backup</value></data>
+  <data name="Card_SafetyRecovery_Desc" xml:space="preserve"><value>Go back on the last change the app made, see what was changed, or keep a copy of your app settings.</value></data>
+  <data name="Card_TweakSafety" xml:space="preserve"><value>Tweak safety</value></data>
+  <data name="Card_TweakSafety_Desc" xml:space="preserve"><value>Undo the last change made from Debloat, Performance, or System Control. Logs and backups are stored under %LocalAppData%\WinTweaker.</value></data>
+  <data name="Btn_UndoLastChange" xml:space="preserve"><value>Undo the last change</value></data>
+  <data name="Msg_NoUndoAvailable" xml:space="preserve"><value>Nothing to undo yet.</value></data>
+  <data name="Msg_LastUndoInfo_Format" xml:space="preserve"><value>Last change — {0}: {1}</value></data>
+  <data name="Msg_Undoing" xml:space="preserve"><value>Undoing...</value></data>
+  <data name="Msg_UndoCompleted" xml:space="preserve"><value>Done. The last change was undone.</value></data>
+  <data name="Msg_UndoNothing" xml:space="preserve"><value>There was nothing to undo, or it could not be undone.</value></data>
+  <data name="Msg_UndoFailed" xml:space="preserve"><value>The change could not be undone.</value></data>
+  <data name="Btn_ViewChangeHistory" xml:space="preserve"><value>See what was changed</value></data>
+  <data name="Card_ChangeHistory" xml:space="preserve"><value>Latest changes made by the app</value></data>
+  <data name="Msg_NoChangeHistory" xml:space="preserve"><value>The app has not changed anything yet.</value></data>
+  <data name="Btn_OpenBackupsFolder" xml:space="preserve"><value>Open the backups folder</value></data>
+  <data name="Btn_ExportSettings" xml:space="preserve"><value>Save app settings to a file</value></data>
+  <data name="Btn_ImportSettings" xml:space="preserve"><value>Load app settings from a file</value></data>
+  <data name="Card_Diagnostics" xml:space="preserve"><value>Windows tools that help find problems</value></data>
+  <data name="Card_Diagnostics_Desc" xml:space="preserve"><value>These tools are part of Windows. They only show information; opening them is safe.</value></data>
+  <data name="Btn_OpenEventViewer" xml:space="preserve"><value>Open the list of Windows errors</value></data>
+  <data name="Btn_OpenReliabilityMonitor" xml:space="preserve"><value>Open the PC stability history</value></data>
+  <data name="Btn_OpenSystemInfo" xml:space="preserve"><value>Open full PC details</value></data>
+  <data name="Btn_CopyDiagnosticReport" xml:space="preserve"><value>Copy PC summary</value></data>
+  <data name="Card_Maintenance" xml:space="preserve"><value>Clean up and reset</value></data>
+  <data name="Card_Maintenance_Desc" xml:space="preserve"><value>Delete the app's own record files, or put all app settings back to how they were at the start.</value></data>
+  <data name="Btn_ClearAppCache" xml:space="preserve"><value>Delete the app's record files</value></data>
+  <data name="Btn_ResetToDefaults" xml:space="preserve"><value>Reset app settings</value></data>
+  <data name="Msg_ClearCache_Title" xml:space="preserve"><value>Delete the app's record files</value></data>
+  <data name="Msg_ClearCache_Content" xml:space="preserve"><value>Deletes the text files in which the app wrote down what it changed. Your backups and your own files are not touched. This cannot be undone.</value></data>
+  <data name="Msg_ResetDefaults_Title" xml:space="preserve"><value>Reset app settings</value></data>
+  <data name="Msg_ResetDefaults_Content" xml:space="preserve"><value>Puts the app's own settings back to how they were at the start: English, look same as Windows, normal text size. Windows itself is not changed.</value></data>
+  <data name="Msg_ImportSettings_Title" xml:space="preserve"><value>Settings loaded</value></data>
+  <data name="Msg_ImportSettings_Content" xml:space="preserve"><value>The settings from the file are now in use: language, look and text size.</value></data>
+  <data name="Btn_Reset" xml:space="preserve"><value>Reset</value></data>
+  <data name="Btn_Clear" xml:space="preserve"><value>Delete</value></data>
+  <!-- Tool pages: common -->
+  <data name="Btn_Back" xml:space="preserve"><value>Back</value></data>
+  <data name="Tip_Back" xml:space="preserve"><value>Go back to previous page</value></data>
+  <data name="Status_Idle" xml:space="preserve"><value>Status: idle.</value></data>
+  <data name="Section_Filter" xml:space="preserve"><value>Show:</value></data>
+  <!-- Performance Actions page -->
+  <data name="Page_PerformanceActions_Title" xml:space="preserve"><value>Performance Actions</value></data>
+  <data name="Page_PerformanceActions_Subtitle" xml:space="preserve"><value>Run a small set of safe, focused actions to improve responsiveness without touching deep system components.</value></data>
+  <data name="Page_PerformanceActions_Note" xml:space="preserve"><value>Each action asks for confirmation and uses conservative rules. Critical Windows, security, and driver processes are always protected.</value></data>
+  <data name="Card_SafePerformanceProfile" xml:space="preserve"><value>Safe Performance Profile</value></data>
+  <data name="Card_SafePerformanceProfile_Desc" xml:space="preserve"><value>Save or apply a safe profile that remembers your preferred power plan, WinTweaker-managed startup state, and optional Explorer tweaks.</value></data>
+  <data name="Btn_SaveCurrentSafeProfile" xml:space="preserve"><value>Save Current Safe Profile</value></data>
+  <data name="Btn_ApplySavedSafeProfile" xml:space="preserve"><value>Apply Saved Safe Profile</value></data>
+  <data name="Card_AutoApplyProfile" xml:space="preserve"><value>Auto-apply profile on WinTweaker startup</value></data>
+  <data name="Status_ProfileNoneSaved" xml:space="preserve"><value>Profile status: none saved.</value></data>
+  <data name="Card_QuickSystemShortcuts" xml:space="preserve"><value>Quick System Shortcuts</value></data>
+  <data name="Card_QuickSystemShortcuts_Desc" xml:space="preserve"><value>Open built-in Windows locations that help you manage startup and installed apps.</value></data>
+  <data name="Btn_OpenStartupFolder" xml:space="preserve"><value>Open Startup Folder</value></data>
+  <data name="Btn_OpenAppsAndFeatures" xml:space="preserve"><value>Open Apps &amp; Features</value></data>
+  <!-- Temp Cleanup page -->
+  <data name="Page_TempCleanup_Title" xml:space="preserve"><value>Free up space</value></data>
+  <data name="Page_TempCleanup_Subtitle" xml:space="preserve"><value>Find and delete leftover files that Windows and your programs no longer need.</value></data>
+  <data name="Page_TempCleanup_Note" xml:space="preserve"><value>Only leftover files of your own account are checked. Files that were created very recently are skipped, so programs that are running are not disturbed. Your documents, photos and downloads are never touched.</value></data>
+  <data name="Btn_ScanTempFiles" xml:space="preserve"><value>Check now</value></data>
+  <data name="Btn_CleanTempFilesPage" xml:space="preserve"><value>Delete the leftover files</value></data>
+  <data name="Btn_OpenTempFolder" xml:space="preserve"><value>Show me the temporary files folder</value></data>
+  <data name="Dialog_OpenTempFolder_Title" xml:space="preserve"><value>Which folder do you want to open?</value></data>
+  <data name="TempFolder_UserTemp_Title" xml:space="preserve"><value>User Temp</value></data>
+  <data name="TempFolder_UserTemp_Desc" xml:space="preserve"><value>%TEMP% (current user)</value></data>
+  <data name="TempFolder_LocalAppTemp_Title" xml:space="preserve"><value>Local AppData Temp</value></data>
+  <data name="TempFolder_LocalAppTemp_Desc" xml:space="preserve"><value>%LOCALAPPDATA%\Temp</value></data>
+  <data name="TempFolder_SystemTemp_Title" xml:space="preserve"><value>System Temp</value></data>
+  <data name="TempFolder_SystemTemp_Desc" xml:space="preserve"><value>C:\Windows\Temp</value></data>
+  <data name="TempFolder_Prefetch_Title" xml:space="preserve"><value>Prefetch</value></data>
+  <data name="TempFolder_Prefetch_Desc" xml:space="preserve"><value>C:\Windows\Prefetch</value></data>
+  <data name="TempFolder_INetCache_Title" xml:space="preserve"><value>Temporary Internet Files</value></data>
+  <data name="TempFolder_INetCache_Desc" xml:space="preserve"><value>INetCache</value></data>
+  <data name="Msg_OpenFolderFailed" xml:space="preserve"><value>The folder could not be opened</value></data>
+  <data name="Msg_OpenFolderFailed_Detail" xml:space="preserve"><value>Folder: {0}
+
+Details: {1}</value></data>
+  <data name="Msg_NoTempFoldersFound" xml:space="preserve"><value>No temporary files folder was found.</value></data>
+  <data name="Btn_Open" xml:space="preserve"><value>Open</value></data>
+  <data name="Status_FilesFoldersSize" xml:space="preserve"><value>Press “Check now” to see how much space can be freed.</value></data>
+  <data name="Status_LastScan" xml:space="preserve"><value>Last scan: -</value></data>
+  <data name="Status_LastClean" xml:space="preserve"><value>Last clean: -</value></data>
+  <data name="Status_CleanDetails" xml:space="preserve"><value>Clean details: -</value></data>
+  <!-- Startup Control page -->
+  <data name="Page_StartupControl_Title" xml:space="preserve"><value>Apps that start with Windows</value></data>
+  <data name="Page_StartupControl_Subtitle" xml:space="preserve"><value>The fewer apps start by themselves, the faster your PC is ready. Turn off the ones you don't need — you can turn them back on at any time.</value></data>
+  <data name="Page_StartupControl_Note" xml:space="preserve"><value>Only apps that start for your own account can be changed here. The others are shown for your information.</value></data>
+  <data name="Btn_RefreshStartupItems" xml:space="preserve"><value>Refresh the list</value></data>
+  <data name="Btn_DisableSelected" xml:space="preserve"><value>Turn off the ticked apps</value></data>
+  <data name="Btn_RestoreSelected" xml:space="preserve"><value>Turn the ticked apps back on</value></data>
+  <data name="Btn_SelectRecommendedOptional" xml:space="preserve"><value>Tick the ones that are fine to turn off</value></data>
+  <data name="Btn_ClearSelection" xml:space="preserve"><value>Untick all</value></data>
+  <data name="Status_StartupSummary" xml:space="preserve"><value>Total items: -, Enabled: -, Disabled by WinTweaker: -, Modifiable: -, Read-only: -</value></data>
+  <data name="Status_LastRefresh" xml:space="preserve"><value>Last refresh: -</value></data>
+  <data name="Status_LastAction" xml:space="preserve"><value>Last action: -</value></data>
+  <data name="Filter_All" xml:space="preserve"><value>All</value></data>
+  <data name="Filter_Enabled" xml:space="preserve"><value>On</value></data>
+  <data name="Filter_DisabledByWinTweaker" xml:space="preserve"><value>Turned off by this app</value></data>
+  <data name="Filter_CanDisable" xml:space="preserve"><value>Can be changed</value></data>
+  <data name="Filter_ReadOnly" xml:space="preserve"><value>View only</value></data>
+  <data name="Filter_KeepEnabled" xml:space="preserve"><value>Better to keep on</value></data>
+  <data name="Filter_Optional" xml:space="preserve"><value>Your choice</value></data>
+  <data name="Filter_SafeToDisable" xml:space="preserve"><value>Fine to turn off</value></data>
+  <data name="Filter_ReviewCarefully" xml:space="preserve"><value>Check before changing</value></data>
+  <!-- Background Process Viewer page -->
+  <data name="Page_BackgroundProcessViewer_Title" xml:space="preserve"><value>Background Process Viewer</value></data>
+  <data name="Page_BackgroundProcessViewer_Subtitle" xml:space="preserve"><value>Scan running processes and see human-friendly categories, recommendations, and memory usage.</value></data>
+  <data name="Page_BackgroundProcessViewer_Note" xml:space="preserve"><value>This view is read-only. To end optional processes with extra safeguards, use the Background Process Actions tool.</value></data>
+  <data name="Btn_ScanRunningProcesses" xml:space="preserve"><value>Scan Running Processes</value></data>
+  <data name="Status_ProcessesSummary" xml:space="preserve"><value>Processes: -</value></data>
+  <data name="Status_LastProcessScan" xml:space="preserve"><value>Last process scan: -</value></data>
+  <!-- Background Process Actions page -->
+  <data name="Page_BackgroundProcessActions_Title" xml:space="preserve"><value>Background Process Actions</value></data>
+  <data name="Page_BackgroundProcessActions_Subtitle" xml:space="preserve"><value>Review background processes and safely end optional ones. Windows, security, and driver processes are always protected.</value></data>
+  <data name="Page_BackgroundProcessActions_Note" xml:space="preserve"><value>Each action uses extra safeguards: protected processes are never terminated, and WinTweaker first asks apps with windows to close gracefully before falling back to Kill.</value></data>
+  <data name="Filter_SafeToEnd" xml:space="preserve"><value>Safe To End</value></data>
+  <data name="Filter_Protected" xml:space="preserve"><value>Protected</value></data>
+  <data name="Btn_RefreshProcesses" xml:space="preserve"><value>Refresh Processes</value></data>
+  <data name="Btn_EndSelected" xml:space="preserve"><value>End Selected</value></data>
+  <data name="Btn_SelectSafeOptional" xml:space="preserve"><value>Select Safe/Optional</value></data>
+  <data name="Status_BackgroundSummary" xml:space="preserve"><value>Total: -, Safe to end: -, Protected: -, Review carefully: -, Selected: -</value></data>
+  <!-- Power Plan Manager page -->
+  <data name="Page_PowerPlanManager_Title" xml:space="preserve"><value>Power mode</value></data>
+  <data name="Page_PowerPlanManager_Subtitle" xml:space="preserve"><value>Choose whether your PC should favour speed or saving energy.</value></data>
+  <data name="Page_PowerPlanManager_Note" xml:space="preserve"><value>Changing the mode is safe, works right away and can be changed back at any time.</value></data>
+  <data name="Btn_RefreshPowerPlans" xml:space="preserve"><value>Refresh the list</value></data>
+  <data name="Status_PowerPlans" xml:space="preserve"><value>Power plans: -</value></data>
+  <data name="Status_LastRefreshTime" xml:space="preserve"><value>Last refresh: -</value></data>
+  <data name="Status_ActivePlan" xml:space="preserve"><value>Active plan: -</value></data>
+  <data name="PowerPlan_WhatIs_Title" xml:space="preserve"><value>What is a power plan?</value></data>
+  <data name="PowerPlan_WhatIs_Body" xml:space="preserve"><value>A power plan controls how Windows manages processor speed, screen timeout, sleep, and other power-related policies. Choosing a different plan can improve performance, reduce heat and fan noise, or extend battery life.</value></data>
+  <data name="PowerPlan_HowToChoose_Title" xml:space="preserve"><value>How do I choose?</value></data>
+  <data name="PowerPlan_HowToChoose_Body" xml:space="preserve"><value>For most desktops and laptops, Balanced is recommended. Use High performance for gaming or heavy workloads when plugged in. Use Power saver to extend battery or reduce heat and noise.</value></data>
+  <data name="PowerPlan_Desc_HighPerformance" xml:space="preserve"><value>High performance — faster response, higher power use and heat.</value></data>
+  <data name="PowerPlan_Desc_Balanced" xml:space="preserve"><value>Balanced — mix of performance and power saving. Recommended for most users.</value></data>
+  <data name="PowerPlan_Desc_PowerSaver" xml:space="preserve"><value>Power saver — lower power use and heat, may reduce responsiveness.</value></data>
+  <data name="PowerPlan_Desc_Custom" xml:space="preserve"><value>Custom plan — tuned for specific preferences.</value></data>
+  <data name="PowerPlan_Impact_HighPerformance" xml:space="preserve"><value>This plan keeps the processor at higher frequencies longer, which improves responsiveness but increases power draw, heat, and fan noise.</value></data>
+  <data name="PowerPlan_Impact_Balanced" xml:space="preserve"><value>This plan balances performance and power: the CPU can ramp up when needed and throttle when idle to save power and reduce heat.</value></data>
+  <data name="PowerPlan_Impact_PowerSaver" xml:space="preserve"><value>This plan limits processor speed and aggressive features to save power and reduce heat and noise; responsiveness may be lower.</value></data>
+  <data name="PowerPlan_Impact_Custom" xml:space="preserve"><value>This is a custom plan; impact depends on its specific settings.</value></data>
+  <data name="PowerPlan_Label_Performance" xml:space="preserve"><value>Performance</value></data>
+  <data name="PowerPlan_Label_Battery" xml:space="preserve"><value>Battery</value></data>
+  <data name="PowerPlan_Label_Heat" xml:space="preserve"><value>Heat</value></data>
+  <data name="PowerPlan_Label_Noise" xml:space="preserve"><value>Noise</value></data>
+  <data name="PowerPlan_Level_High" xml:space="preserve"><value>High</value></data>
+  <data name="PowerPlan_Level_Medium" xml:space="preserve"><value>Medium</value></data>
+  <data name="PowerPlan_Level_Low" xml:space="preserve"><value>Low</value></data>
+  <data name="PowerPlan_Btn_SetActive" xml:space="preserve"><value>Set Active</value></data>
+  <data name="PowerPlan_Btn_Active" xml:space="preserve"><value>Active</value></data>
+  <data name="PowerPlan_Btn_Details" xml:space="preserve"><value>Details</value></data>
+  <data name="PowerPlan_Btn_ViewDetails" xml:space="preserve"><value>View details</value></data>
+  <data name="Page_PowerPlanDetails_TitleFormat" xml:space="preserve"><value>Plan details: {0}</value></data>
+  <data name="PowerPlan_Btn_SetAsActive" xml:space="preserve"><value>Set as active plan</value></data>
+  <data name="PowerPlan_Section_QuickSummary" xml:space="preserve"><value>Quick summary</value></data>
+  <data name="PowerPlan_Status_Active" xml:space="preserve"><value>Active</value></data>
+  <data name="PowerPlan_Status_Available" xml:space="preserve"><value>Available</value></data>
+  <data name="PowerPlan_Label_Guid" xml:space="preserve"><value>GUID</value></data>
+  <data name="PowerPlan_Section_ExpectedImpact" xml:space="preserve"><value>Expected impact</value></data>
+  <data name="PowerPlan_Section_SystemSettings" xml:space="preserve"><value>Related system settings</value></data>
+  <data name="PowerPlan_Setting_QueryFailed" xml:space="preserve"><value>Query failed</value></data>
+  <data name="PowerPlan_Tip_QueryFailed" xml:space="preserve"><value>powercfg could not return details for this plan.</value></data>
+  <data name="PowerPlan_Tip_ParseLimited" xml:space="preserve"><value>Some values could not be parsed from powercfg output.</value></data>
+  <data name="PowerPlan_Value_Never" xml:space="preserve"><value>Never</value></data>
+  <data name="PowerPlan_Value_CoolingActive" xml:space="preserve"><value>Active</value></data>
+  <data name="PowerPlan_Value_CoolingPassive" xml:space="preserve"><value>Passive</value></data>
+  <data name="PowerPlan_Btn_ExportDetails" xml:space="preserve"><value>Copy details to clipboard</value></data>
+  <data name="PowerPlan_Btn_OpenPowerSettings" xml:space="preserve"><value>Open Windows power settings</value></data>
+  <data name="Msg_RefreshingPowerPlans" xml:space="preserve"><value>Refreshing power plans...</value></data>
+  <data name="Msg_PowerPlansNone" xml:space="preserve"><value>Power plans: none detected.</value></data>
+  <data name="Msg_PowerPlansFailed" xml:space="preserve"><value>Power plans: scan failed.</value></data>
+  <data name="Msg_SwitchingPlan" xml:space="preserve"><value>Switching active power plan...</value></data>
+  <data name="Msg_SetActiveFailed" xml:space="preserve"><value>Failed to set active power plan.</value></data>
+  <data name="Msg_PowerPlansCount" xml:space="preserve"><value>Power plans: {0} detected.</value></data>
+  <data name="Msg_ActivePlanName" xml:space="preserve"><value>Active plan: {0}</value></data>
+  <data name="Msg_LastRefreshFormat" xml:space="preserve"><value>List updated at {0}</value></data>
+  <!-- Overclocking Helper page -->
+  <data name="Page_OverclockingHelper_Title" xml:space="preserve"><value>Hardware tuning tools</value></data>
+  <data name="Page_OverclockingHelper_Subtitle" xml:space="preserve"><value>Official tools from the makers of your processor and graphics card. This app does not change your hardware itself.</value></data>
+  <data name="Page_OverclockingHelper_Note" xml:space="preserve"><value>The buttons below only open the maker's web page in your browser. Nothing is installed or changed by pressing them.</value></data>
+  <data name="Overclock_NoHardwareDetected" xml:space="preserve"><value>WinTweaker could not confidently detect a hardware profile that benefits from vendor-specific tuning helpers. You can still use vendor tools directly from their official websites.</value></data>
+  <data name="Overclock_CPU_Intel_Title" xml:space="preserve"><value>CPU Tuning (Intel XTU)</value></data>
+  <data name="Overclock_CPU_Intel_Desc" xml:space="preserve"><value>Detected an unlocked Intel CPU. Use Intel Extreme Tuning Utility (XTU) for monitoring, tuning, and stress testing.</value></data>
+  <data name="Overclock_CPU_Intel_DescWithModel" xml:space="preserve"><value>Detected CPU: {0}. Use Intel Extreme Tuning Utility (XTU) for monitoring, tuning, and stress testing.</value></data>
+  <data name="Overclock_CPU_Intel_Disclaimer" xml:space="preserve"><value>WinTweaker never applies CPU overclocks directly. All tuning happens inside Intel's own tool.</value></data>
+  <data name="Overclock_CPU_AMD_Title" xml:space="preserve"><value>CPU Tuning (AMD Ryzen Master)</value></data>
+  <data name="Overclock_CPU_AMD_Desc" xml:space="preserve"><value>Detected an AMD Ryzen CPU. Use AMD Ryzen Master for monitoring, tuning, and stress testing.</value></data>
+  <data name="Overclock_CPU_AMD_DescWithModel" xml:space="preserve"><value>Detected CPU: {0}. Use AMD Ryzen Master for monitoring, tuning, and stress testing.</value></data>
+  <data name="Overclock_CPU_AMD_Disclaimer" xml:space="preserve"><value>WinTweaker never applies overclocks directly. All tuning happens inside AMD Ryzen Master.</value></data>
+  <data name="Overclock_GPU_Nvidia_Title" xml:space="preserve"><value>NVIDIA App (Driver + GPU Tools)</value></data>
+  <data name="Overclock_GPU_Nvidia_Desc" xml:space="preserve"><value>Detected an NVIDIA GPU. The NVIDIA App is NVIDIA's primary experience for driver updates, performance monitoring, and GPU features.</value></data>
+  <data name="Overclock_GPU_Nvidia_DescWithModel" xml:space="preserve"><value>Detected GPU: {0}. The NVIDIA App is NVIDIA's primary experience for driver updates, performance monitoring, and GPU features.</value></data>
+  <data name="Overclock_GPU_Nvidia_Disclaimer" xml:space="preserve"><value>Use the NVIDIA App for official driver updates and supported GPU features. WinTweaker only opens NVIDIA's official page and never applies GPU overclocks directly.</value></data>
+  <data name="Overclock_GPU_MSI_Title" xml:space="preserve"><value>MSI Afterburner (Manual GPU Tuning)</value></data>
+  <data name="Overclock_GPU_MSI_Desc" xml:space="preserve"><value>MSI Afterburner is a widely used tool for manual GPU tuning, including overclocking, fan curves, and power limit adjustments.</value></data>
+  <data name="Overclock_GPU_MSI_Disclaimer" xml:space="preserve"><value>Use MSI Afterburner only if you understand manual tuning. WinTweaker never changes these settings directly and only opens the official MSI page.</value></data>
+  <data name="Overclock_GPU_ASUS_Title" xml:space="preserve"><value>ASUS GPU Tweak</value></data>
+  <data name="Overclock_GPU_ASUS_Desc" xml:space="preserve"><value>ASUS GPU Tweak (or Tweak III) allows monitoring and tuning of ASUS and other GPUs: clocks, fan, power.</value></data>
+  <data name="Overclock_GPU_ASUS_Disclaimer" xml:space="preserve"><value>Use only if you understand manual GPU tuning. WinTweaker only opens the official ASUS download page.</value></data>
+  <data name="Overclock_StressTest_Title" xml:space="preserve"><value>Stress Tests (MemTest86+)</value></data>
+  <data name="Overclock_StressTest_Desc" xml:space="preserve"><value>MemTest86+ checks RAM for errors. Run it from a bootable USB before or after tuning to verify stability.</value></data>
+  <data name="Overclock_StressTest_Warning" xml:space="preserve"><value>Warning: Stress tests can load the system heavily. Ensure cooling is adequate and you understand the risks.</value></data>
+  <data name="Overclock_Checklist_Title" xml:space="preserve"><value>Before you change anything</value></data>
+  <data name="Overclock_Checklist_MonitorTemp" xml:space="preserve"><value>• Keep an eye on the temperature while you test.</value></data>
+  <data name="Overclock_Checklist_StabilityTest" xml:space="preserve"><value>• After each change, run a stress test to make sure the PC stays stable.</value></data>
+  <data name="Overclock_Checklist_Undo" xml:space="preserve"><value>• Know how to go back: every maker's tool has a “Reset to default” button.</value></data>
+  <data name="Btn_OpenIntelXTU" xml:space="preserve"><value>Open Intel XTU page</value></data>
+  <data name="Btn_OpenNvidiaApp" xml:space="preserve"><value>Open NVIDIA App page</value></data>
+  <data name="Btn_OpenMSIAfterburner" xml:space="preserve"><value>Open MSI Afterburner page</value></data>
+  <data name="Btn_OpenASUSGPUTweak" xml:space="preserve"><value>Open ASUS GPU Tweak page</value></data>
+  <data name="Btn_OpenMemTest86" xml:space="preserve"><value>Open MemTest86+ download / guide</value></data>
+  <data name="Btn_OpenAmdRyzenMaster" xml:space="preserve"><value>Open AMD Ryzen Master page</value></data>
+  <!-- Overclock helper tools (dynamic catalog) -->
+  <data name="Overclock_Tool_GPUZ_Title" xml:space="preserve"><value>GPU-Z</value></data>
+  <data name="Overclock_Tool_GPUZ_Desc" xml:space="preserve"><value>GPU information and monitoring. Use to verify clocks and sensors.</value></data>
+  <data name="Btn_OpenGPUZ" xml:space="preserve"><value>Open GPU-Z</value></data>
+  <data name="Overclock_Tool_AMD_Adrenalin_Title" xml:space="preserve"><value>AMD Software: Adrenalin Edition</value></data>
+  <data name="Overclock_Tool_AMD_Adrenalin_Desc" xml:space="preserve"><value>Official AMD driver and tuning suite for Radeon GPUs.</value></data>
+  <data name="Btn_OpenAMDAdrenalin" xml:space="preserve"><value>Open AMD Adrenalin / Support</value></data>
+  <data name="Overclock_Tool_Intel_Arc_Title" xml:space="preserve"><value>Intel Arc Control / Graphics</value></data>
+  <data name="Overclock_Tool_Intel_Arc_Desc" xml:space="preserve"><value>Official Intel graphics driver and Arc Control for Intel Arc / Iris Xe.</value></data>
+  <data name="Btn_OpenIntelArcControl" xml:space="preserve"><value>Open Intel Arc / Graphics</value></data>
+  <data name="Overclock_Tool_MSI_Center_Title" xml:space="preserve"><value>MSI Center</value></data>
+  <data name="Overclock_Tool_MSI_Center_Desc" xml:space="preserve"><value>MSI system and GPU tuning (optional alternative to Afterburner).</value></data>
+  <data name="Btn_OpenMSICenter" xml:space="preserve"><value>Open MSI Center</value></data>
+  <data name="Overclock_Tool_AORUS_Engine_Title" xml:space="preserve"><value>GIGABYTE AORUS Engine</value></data>
+  <data name="Overclock_Tool_AORUS_Engine_Desc" xml:space="preserve"><value>GIGABYTE GPU tuning and RGB control.</value></data>
+  <data name="Btn_OpenAORUSEngine" xml:space="preserve"><value>Open AORUS Engine / GIGABYTE</value></data>
+  <data name="Overclock_Tool_Sapphire_TriXX_Title" xml:space="preserve"><value>Sapphire TriXX</value></data>
+  <data name="Overclock_Tool_Sapphire_TriXX_Desc" xml:space="preserve"><value>Sapphire GPU monitoring and tuning for Radeon cards.</value></data>
+  <data name="Btn_OpenSapphireTriXX" xml:space="preserve"><value>Open Sapphire TriXX</value></data>
+  <data name="Overclock_Tool_EVGA_Precision_Title" xml:space="preserve"><value>EVGA Precision X1</value></data>
+  <data name="Overclock_Tool_EVGA_Precision_Desc" xml:space="preserve"><value>EVGA GPU tuning and monitoring for NVIDIA cards.</value></data>
+  <data name="Btn_OpenEVGAPrecision" xml:space="preserve"><value>Open EVGA Precision X1</value></data>
+  <data name="Overclock_Tool_Zotac_Firestorm_Title" xml:space="preserve"><value>ZOTAC FireStorm</value></data>
+  <data name="Overclock_Tool_Zotac_Firestorm_Desc" xml:space="preserve"><value>ZOTAC GPU tuning utility.</value></data>
+  <data name="Btn_OpenZotacFirestorm" xml:space="preserve"><value>Open ZOTAC FireStorm</value></data>
+  <data name="Overclock_Tool_XFX_Title" xml:space="preserve"><value>XFX Support / Drivers</value></data>
+  <data name="Overclock_Tool_XFX_Desc" xml:space="preserve"><value>XFX driver and support page for Radeon cards.</value></data>
+  <data name="Btn_OpenXFX" xml:space="preserve"><value>Open XFX Support</value></data>
+  <data name="Overclock_Tool_HWiNFO_Title" xml:space="preserve"><value>HWiNFO</value></data>
+  <data name="Overclock_Tool_HWiNFO_Desc" xml:space="preserve"><value>System and sensor monitoring (CPU, GPU, temps, power).</value></data>
+  <data name="Btn_OpenHWiNFO" xml:space="preserve"><value>Open HWiNFO</value></data>
+  <data name="Overclock_Tool_CPUZ_Title" xml:space="preserve"><value>CPU-Z</value></data>
+  <data name="Overclock_Tool_CPUZ_Desc" xml:space="preserve"><value>CPU, memory, and system information.</value></data>
+  <data name="Btn_OpenCPUZ" xml:space="preserve"><value>Open CPU-Z</value></data>
+  <data name="Overclock_Category_CPU" xml:space="preserve"><value>CPU</value></data>
+  <data name="Overclock_Category_GPU" xml:space="preserve"><value>GPU</value></data>
+  <data name="Overclock_Category_Monitoring" xml:space="preserve"><value>Monitoring</value></data>
+  <data name="Overclock_Category_StressTest" xml:space="preserve"><value>Stress Test</value></data>
+  <!-- Windows Update Helper page -->
+  <data name="Page_WindowsUpdateHelper_Title" xml:space="preserve"><value>Windows Update Helper</value></data>
+  <data name="Page_WindowsUpdateHelper_Subtitle" xml:space="preserve"><value>WinTweaker opens the built-in Windows Update pages and does not force unsupported update hacks or registry tricks.</value></data>
+  <data name="Page_WindowsUpdateHelper_Note" xml:space="preserve"><value>Use these shortcuts to jump directly into the official Settings experiences for updates, advanced options, history, and optional updates.</value></data>
+  <data name="Btn_OpenWindowsUpdate" xml:space="preserve"><value>Open Windows Update</value></data>
+  <data name="Btn_OpenAdvancedOptions" xml:space="preserve"><value>Open Advanced Options</value></data>
+  <data name="Btn_OpenUpdateHistory" xml:space="preserve"><value>Open Update History</value></data>
+  <data name="Btn_OpenOptionalUpdates" xml:space="preserve"><value>Open Optional Updates</value></data>
+  <!-- Startup Apps Analyzer page -->
+  <data name="Page_StartupAppsAnalyzer_Title" xml:space="preserve"><value>Startup Apps Analyzer</value></data>
+  <data name="Page_StartupAppsAnalyzer_Subtitle" xml:space="preserve"><value>Scan and review startup entries with clear categories, recommendations, and reasons.</value></data>
+  <data name="Page_StartupAppsAnalyzer_Note" xml:space="preserve"><value>This view reads startup items from common registry and Startup folder locations. Changes to startup configuration are available from the advanced Startup Control tool.</value></data>
+  <data name="Btn_ScanStartupApps" xml:space="preserve"><value>Scan Startup Apps</value></data>
+  <data name="Status_TotalStartupItems" xml:space="preserve"><value>Total startup items: -</value></data>
+  <data name="Status_SafeOptional" xml:space="preserve"><value>Safe / Optional: -</value></data>
+  <data name="Status_KeepEnabled" xml:space="preserve"><value>Keep Enabled: -</value></data>
+  <data name="Status_ReadOnly" xml:space="preserve"><value>Read-only: -</value></data>
+  <data name="Status_LastStartupScan" xml:space="preserve"><value>Last startup scan: -</value></data>
+  <data name="Section_QuickFilter" xml:space="preserve"><value>Quick filter:</value></data>
+  <data name="Filter_SafeOptional" xml:space="preserve"><value>Safe / Optional</value></data>
+  <!-- Msg for code-behind (status/errors) -->
+  <data name="Msg_Scanning" xml:space="preserve"><value>Scanning…</value></data>
+  <data name="Msg_ScanningTemp" xml:space="preserve"><value>Checking...</value></data>
+  <data name="Msg_ScanningProcesses" xml:space="preserve"><value>Scanning running processes...</value></data>
+  <data name="Msg_RefreshingStartup" xml:space="preserve"><value>Last action: refreshing startup items...</value></data>
+  <data name="Msg_ProcessesRefreshing" xml:space="preserve"><value>Processes: refreshing...</value></data>
+  <data name="Msg_LastActionCancelled" xml:space="preserve"><value>Last action: cancelled by user.</value></data>
+  <data name="Msg_LastCleanNothing" xml:space="preserve"><value>There is nothing to delete. Press “Check now” first.</value></data>
+  <data name="Msg_LastCleanRunning" xml:space="preserve"><value>Deleting the leftover files...</value></data>
+  <data name="Msg_LastScanError" xml:space="preserve"><value></value></data>
+  <data name="Msg_ScanFailed" xml:space="preserve"><value>The check did not work. Please try again.</value></data>
+  <data name="Msg_ProcessesNone" xml:space="preserve"><value>Processes: none detected.</value></data>
+  <data name="Msg_ProcessesScanFailed" xml:space="preserve"><value>Processes: scan failed.</value></data>
+  <data name="Msg_LastProcessScanError" xml:space="preserve"><value>Last process scan: error.</value></data>
+  <data name="Msg_RefreshFailed" xml:space="preserve"><value>Refresh failed.</value></data>
+  <data name="Msg_CleanDetailsFailed" xml:space="preserve"><value>No files were deleted. Please try again.</value></data>
+  <data name="Msg_ProfileStatusSaved" xml:space="preserve"><value>Profile status: saved. Use Apply to re-apply it or Save to overwrite.</value></data>
+  <data name="Msg_StatusOpenedStartupFolder" xml:space="preserve"><value>Status: opened Startup folder in File Explorer.</value></data>
+  <data name="Msg_StatusOpenedAppsFeatures" xml:space="preserve"><value>Status: opened Apps &amp; Features.</value></data>
+  <data name="Msg_StatusCouldNotLocateStartup" xml:space="preserve"><value>Status: could not locate the Startup folder.</value></data>
+  <data name="Msg_StatusFailedOpenStartup" xml:space="preserve"><value>Status: failed to open Startup folder.</value></data>
+  <data name="Msg_StatusFailedOpenAppsFeatures" xml:space="preserve"><value>Status: failed to open Apps &amp; Features.</value></data>
+  <data name="Msg_ProfileStatusSaving" xml:space="preserve"><value>Profile status: saving current safe profile...</value></data>
+  <data name="Msg_ProfileStatusSavedWithPlan" xml:space="preserve"><value>Profile status: saved (including preferred power plan).</value></data>
+  <data name="Msg_ProfileStatusSavedNoPlan" xml:space="preserve"><value>Profile status: saved (no preferred power plan detected).</value></data>
+  <data name="Msg_ProfileStatusSaveFailed" xml:space="preserve"><value>Profile status: failed to save profile.</value></data>
+  <data name="Msg_ProfileStatusApplying" xml:space="preserve"><value>Profile status: applying saved profile...</value></data>
+  <data name="Msg_ProfileStatusApplied" xml:space="preserve"><value>Profile status: applied saved profile (where possible).</value></data>
+  <data name="Msg_ProfileStatusApplyFailed" xml:space="preserve"><value>Profile status: failed to apply profile.</value></data>
+  <data name="Msg_LastCleanError" xml:space="preserve"><value>The clean-up did not work.</value></data>
+  <data name="Msg_FilesFoldersSizeFormat" xml:space="preserve"><value>Found {0} leftover files and {1} folders. About {2} can be freed.</value></data>
+  <data name="Msg_LastScanFormat" xml:space="preserve"><value>Checked at {0}</value></data>
+  <data name="Msg_LastCleanCompletedFormat" xml:space="preserve"><value>Clean-up finished at {0}</value></data>
+  <data name="Msg_CleanDetailsFormat" xml:space="preserve"><value>{0} files deleted, {1} files left alone because they are in use. About {2} freed.</value></data>
+  <data name="Msg_ProcessesSummaryFormat" xml:space="preserve"><value>Processes: {0}, System/critical: {1}, Optional user apps: {2}, Review needed: {3}</value></data>
+  <data name="Msg_LastProcessScanFormat" xml:space="preserve"><value>Last process scan: {0}</value></data>
+  <data name="Msg_StartupRefreshing" xml:space="preserve"><value>Reading the list...</value></data>
+  <data name="Msg_StartupRefreshed" xml:space="preserve"><value>The list is up to date.</value></data>
+  <data name="Msg_StartupRefreshFailed" xml:space="preserve"><value>The list could not be read. Please press “Refresh the list”.</value></data>
+  <data name="Msg_StartupClearedSelection" xml:space="preserve"><value>Nothing is ticked now.</value></data>
+  <data name="Msg_StartupSelectedRecommended" xml:space="preserve"><value>{0} apps are ticked. Look through them, then press “Turn off the ticked apps”.</value></data>
+  <data name="Msg_StartupNoItemsSelected" xml:space="preserve"><value>Tick at least one app in the list first.</value></data>
+  <data name="Msg_ProcessesRefreshFailed" xml:space="preserve"><value>Processes: refresh failed.</value></data>
+  <data name="Msg_ProcessesClearedSelection" xml:space="preserve"><value>Last action: cleared selection.</value></data>
+  <data name="Msg_ProcessesSelectedSafeOptional" xml:space="preserve"><value>Last action: selected safe/optional processes.</value></data>
+  <data name="Msg_ProcessesNoSelected" xml:space="preserve"><value>Last action: no processes selected.</value></data>
+  <data name="Msg_StartupSummaryFormat" xml:space="preserve"><value>{0} apps in total: {1} on, {2} turned off by this app. You can change {3} of them; {4} are view only.</value></data>
+  <data name="Msg_StartupDisabledFormat" xml:space="preserve"><value>Done: {0} turned off, {1} skipped (already off or view only), {2} failed.</value></data>
+  <data name="Msg_StartupRestoredFormat" xml:space="preserve"><value>Done: {0} turned back on, {1} skipped (not turned off by this app), {2} failed.</value></data>
+  <data name="Msg_StartupRefreshFailedAfterDisable" xml:space="preserve"><value>The list could not be updated; press “Refresh the list”.</value></data>
+  <data name="Msg_StartupRefreshFailedAfterRestore" xml:space="preserve"><value>The list could not be updated; press “Refresh the list”.</value></data>
+  <data name="Msg_BackgroundLastActionRefreshedFormat" xml:space="preserve"><value>Last action: refreshed processes at {0}</value></data>
+  <data name="Msg_BackgroundLastActionEndedFormat" xml:space="preserve"><value>Last action: Ended {0}, skipped protected {1}, failed {2}.</value></data>
+  <data name="Msg_BackgroundLastActionAllProtected" xml:space="preserve"><value>Last action: all selected processes are protected and cannot be ended.</value></data>
+  <data name="Msg_ConfirmEndProcesses_Title" xml:space="preserve"><value>Confirm ending processes</value></data>
+  <data name="Msg_ConfirmEndProcesses_Content" xml:space="preserve"><value>WinTweaker will attempt to end {0} selected optional/user processes.\n\nWindows, security, and driver-like processes are always protected and will be skipped.\n\nDo you want to continue?</value></data>
+  <data name="Btn_EndProcesses" xml:space="preserve"><value>End processes</value></data>
+  <data name="Btn_Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Msg_LastActionRefreshFailed" xml:space="preserve"><value>Last action: refresh failed.</value></data>
+  <data name="Msg_BackgroundSummaryFormat" xml:space="preserve"><value>Total: {0}, Safe to end: {1}, Protected: {2}, Review carefully: {3}, Selected: {4}</value></data>
+  <data name="Msg_StartupItemsScanning" xml:space="preserve"><value>Total startup items: scanning...</value></data>
+  <data name="Msg_StartupItemsScanFailed" xml:space="preserve"><value>Startup items: scan failed.</value></data>
+  <data name="Msg_StartupLastScanError" xml:space="preserve"><value>Last startup scan: error.</value></data>
+  <data name="Msg_TotalStartupItemsFormat" xml:space="preserve"><value>Total startup items: {0}</value></data>
+  <data name="Msg_SafeOptionalCountFormat" xml:space="preserve"><value>Safe / Optional: {0}</value></data>
+  <data name="Msg_KeepEnabledCountFormat" xml:space="preserve"><value>Keep Enabled: {0}</value></data>
+  <data name="Msg_ReadOnlyCountFormat" xml:space="preserve"><value>Read-only: {0}</value></data>
+  <data name="Msg_LastStartupScanFormat" xml:space="preserve"><value>Last startup scan: {0}</value></data>
+  <!-- Dashboard / Live Monitor / Charts: metrics, units, stats -->
+  <data name="Gauge_Placeholder" xml:space="preserve"><value>--%</value></data>
+  <data name="Unit_Celsius" xml:space="preserve"><value>°C</value></data>
+  <data name="Unit_MHz" xml:space="preserve"><value>MHz</value></data>
+  <data name="Unit_RPM" xml:space="preserve"><value>RPM</value></data>
+  <data name="Unit_Percent" xml:space="preserve"><value>%</value></data>
+  <data name="Stat_Min" xml:space="preserve"><value>Min</value></data>
+  <data name="Stat_Max" xml:space="preserve"><value>Max</value></data>
+  <data name="Stat_Avg" xml:space="preserve"><value>Avg</value></data>
+  <data name="Stat_Current" xml:space="preserve"><value>Current</value></data>
+  <data name="Metric_Load" xml:space="preserve"><value>Usage</value></data>
+  <data name="Metric_Temperature" xml:space="preserve"><value>Temperature</value></data>
+  <data name="Metric_ClockSpeed" xml:space="preserve"><value>Speed (MHz)</value></data>
+  <data name="Metric_Clock" xml:space="preserve"><value>Speed (MHz)</value></data>
+  <data name="Metric_FanSpeed" xml:space="preserve"><value>Fan speed (RPM)</value></data>
+  <data name="Msg_DriveUsedPercentFormat" xml:space="preserve"><value>{0}  {1}% used</value></data>
+  <data name="Msg_DriveUsedTotalFormat" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Msg_TpmPresent" xml:space="preserve"><value>Present</value></data>
+  <data name="Msg_TpmPresentVersion" xml:space="preserve"><value>Present (version {0})</value></data>
+  <data name="Msg_TpmNotPresent" xml:space="preserve"><value>Not present</value></data>
+  <data name="Msg_SecureBootEnabled" xml:space="preserve"><value>Enabled</value></data>
+  <data name="Msg_SecureBootDisabled" xml:space="preserve"><value>Disabled</value></data>
+  <data name="Msg_Uefi" xml:space="preserve"><value>UEFI</value></data>
+  <data name="Msg_LegacyBios" xml:space="preserve"><value>Legacy BIOS</value></data>
+  <data name="Msg_CoresLogicalPhysicalFormat" xml:space="preserve"><value>{0} logical, {1} physical</value></data>
+  <data name="Msg_CoresLogicalFormat" xml:space="preserve"><value>{0} logical</value></data>
+  <data name="Msg_MetricValueFormat" xml:space="preserve"><value>{0}{1}</value></data>
+  <!-- Detail pages: CPU -->
+  <data name="Page_CPUDetails_Title" xml:space="preserve"><value>Processor (CPU)</value></data>
+  <data name="Page_CPUDetails_Subtitle" xml:space="preserve"><value>How busy and how warm the processor is right now. The graphs show the last minute.</value></data>
+  <data name="Label_Model" xml:space="preserve"><value>Model</value></data>
+  <data name="Label_CodeName" xml:space="preserve"><value>Code Name</value></data>
+  <data name="Label_CurrentFrequency" xml:space="preserve"><value>Speed right now</value></data>
+  <data name="Label_StockFrequency" xml:space="preserve"><value>Stock Frequency</value></data>
+  <data name="Label_Power" xml:space="preserve"><value>Power</value></data>
+  <data name="Label_TDP" xml:space="preserve"><value>TDP</value></data>
+  <data name="Label_Socket" xml:space="preserve"><value>Socket</value></data>
+  <data name="Msg_StatsCurrentMinMaxAvgFormat" xml:space="preserve"><value>Now: {0}  Lowest: {1}  Highest: {2}  Average: {3}</value></data>
+  <data name="Msg_StatsPlaceholder" xml:space="preserve"><value>Now: --  Lowest: --  Highest: --  Average: --</value></data>
+  <!-- Detail pages: GPU -->
+  <data name="Page_GPUDetails_Title" xml:space="preserve"><value>Graphics card (GPU)</value></data>
+  <data name="Page_GPUDetails_Subtitle" xml:space="preserve"><value>How busy and how warm the graphics card is right now. The graphs show the last minute.</value></data>
+  <data name="Label_GPU" xml:space="preserve"><value>Graphics card</value></data>
+  <data name="Label_Vendor" xml:space="preserve"><value>Made by</value></data>
+  <data name="Label_CurrentClock" xml:space="preserve"><value>Speed right now</value></data>
+  <data name="Label_VramUsage" xml:space="preserve"><value>VRAM Usage</value></data>
+  <data name="Label_GpuLoad" xml:space="preserve"><value>Usage</value></data>
+  <data name="Label_FanSpeed" xml:space="preserve"><value>Fan speed</value></data>
+  <data name="Msg_MinFormat" xml:space="preserve"><value>Lowest: {0}</value></data>
+  <data name="Msg_MaxFormat" xml:space="preserve"><value>Highest: {0}</value></data>
+  <data name="Msg_AvgFormat" xml:space="preserve"><value>Average: {0}</value></data>
+  <data name="Msg_MinPlaceholder" xml:space="preserve"><value>Lowest: -</value></data>
+  <data name="Msg_MaxPlaceholder" xml:space="preserve"><value>Highest: -</value></data>
+  <data name="Msg_AvgPlaceholder" xml:space="preserve"><value>Average: -</value></data>
+  <!-- Detail pages: RAM -->
+  <data name="Page_RamDetails_Title" xml:space="preserve"><value>Memory (RAM)</value></data>
+  <data name="Page_RamDetails_Subtitle" xml:space="preserve"><value>How much memory is in use right now. The graph shows the last minute.</value></data>
+  <data name="Label_Capacity" xml:space="preserve"><value>Installed memory</value></data>
+  <data name="Label_Type" xml:space="preserve"><value>Type</value></data>
+  <data name="Label_DefaultClock" xml:space="preserve"><value>Speed</value></data>
+  <data name="Label_CurrentClockRam" xml:space="preserve"><value>Current Clock</value></data>
+  <data name="Label_Timings" xml:space="preserve"><value>Timings</value></data>
+  <data name="Label_SlotsUsedTotal" xml:space="preserve"><value>Memory slots in use</value></data>
+  <data name="Label_MemoryComposition" xml:space="preserve"><value>Used and free</value></data>
+  <data name="Label_Used" xml:space="preserve"><value>In use</value></data>
+  <data name="Label_Available" xml:space="preserve"><value>Free</value></data>
+  <data name="Status_NotAvailable" xml:space="preserve"><value>Not available</value></data>
+  <data name="Status_NotAvailable_Wmi" xml:space="preserve"><value>Not exposed via WMI on this device</value></data>
+  <data name="Status_PermissionRequired" xml:space="preserve"><value>Requires elevated permissions</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>Read failed</value></data>
+  <data name="Msg_MemoryDetails_PartialData" xml:space="preserve"><value>This PC does not report some of the details.</value></data>
+  <data name="Msg_DataLoadFailed" xml:space="preserve"><value>Some details could not be read.</value></data>
+  <data name="Label_RamLoad" xml:space="preserve"><value>Memory in use</value></data>
+  <!-- Detail pages: Network -->
+  <data name="Page_NetworkDetails_Title" xml:space="preserve"><value>Internet and network</value></data>
+  <data name="Page_NetworkDetails_Subtitle" xml:space="preserve"><value>How fast data is coming in and going out right now.</value></data>
+  <data name="Label_Adapter" xml:space="preserve"><value>Adapter</value></data>
+  <data name="Label_IP" xml:space="preserve"><value>IP</value></data>
+  <data name="Label_Connection" xml:space="preserve"><value>Connection</value></data>
+  <data name="Label_Download" xml:space="preserve"><value>Download</value></data>
+  <data name="Label_Upload" xml:space="preserve"><value>Upload</value></data>
+  <data name="Label_Peak" xml:space="preserve"><value>Peak</value></data>
+  <data name="Label_TopApp" xml:space="preserve"><value>Top app</value></data>
+  <data name="Label_NetworkTraffic" xml:space="preserve"><value>Speed right now</value></data>
+  <data name="Axis_Max" xml:space="preserve"><value>Max</value></data>
+  <data name="Axis_Mid" xml:space="preserve"><value>Mid</value></data>
+  <data name="Axis_Min" xml:space="preserve"><value>0</value></data>
+  <!-- Detail pages: Storage -->
+  <data name="Page_StorageDetails_Title" xml:space="preserve"><value>Disk space</value></data>
+  <data name="Page_StorageDetails_Subtitle" xml:space="preserve"><value>See how full your drives are and what is taking up the space.</value></data>
+  <!-- Tools Hub -->
+  <data name="Nav_ToolsHub" xml:space="preserve"><value>Professional Tools</value></data>
+  <data name="Page_ToolsHub_Title" xml:space="preserve"><value>Helper tools</value></data>
+  <data name="Page_ToolsHub_Subtitle" xml:space="preserve"><value>Free, well-known tools made by other people that can do more than this app. Install one with a click and open it from here.</value></data>
+  <data name="Tool_SystemInformer_Name" xml:space="preserve"><value>System Informer</value></data>
+  <data name="Tool_SystemInformer_Desc" xml:space="preserve"><value>Shows everything that is running on your PC and how much each program uses. A stronger version of Windows Task Manager.</value></data>
+  <data name="Tool_SystemInformer_Tips" xml:space="preserve"><value>Use the Services tab to manage Windows services. Run as administrator for full functionality.</value></data>
+  <data name="Tool_BCUninstaller_Name" xml:space="preserve"><value>Bulk Crap Uninstaller</value></data>
+  <data name="Tool_BCUninstaller_Desc" xml:space="preserve"><value>Removes many programs at once and cleans up the files they leave behind.</value></data>
+  <data name="Tool_BCUninstaller_Tips" xml:space="preserve"><value>Scan for leftovers after uninstalling to free more space. Export the app list for backup.</value></data>
+  <data name="Tool_BleachBit_Name" xml:space="preserve"><value>BleachBit</value></data>
+  <data name="Tool_BleachBit_Desc" xml:space="preserve"><value>Frees disk space by cleaning leftovers from browsers and other programs.</value></data>
+  <data name="Tool_BleachBit_Tips" xml:space="preserve"><value>Preview before cleaning. Use the shredder for secure file deletion.</value></data>
+  <data name="Status_Installed" xml:space="preserve"><value>Installed</value></data>
+  <data name="Status_NotInstalled" xml:space="preserve"><value>Not installed yet</value></data>
+  <data name="Btn_Install" xml:space="preserve"><value>Install</value></data>
+  <data name="Btn_Update" xml:space="preserve"><value>Update</value></data>
+  <data name="Btn_OpenLogs" xml:space="preserve"><value>Open the install records folder</value></data>
+  <data name="Msg_NoLogsYet" xml:space="preserve"><value>Nothing here yet. Records appear after you install or update a tool.</value></data>
+  <data name="Tool_Risk_Safe" xml:space="preserve"><value>Safe for everyone</value></data>
+  <data name="Tool_Risk_Advanced" xml:space="preserve"><value>For experienced users — can change Windows deeply</value></data>
+  <data name="Tool_VersionFormat" xml:space="preserve"><value>Version: {0}</value></data>
+  <data name="Tool_WinUtil_Name" xml:space="preserve"><value>WinUtil</value></data>
+  <data name="Tool_WinUtil_Desc" xml:space="preserve"><value>A powerful all-in-one tool for changing many Windows settings and installing apps. It can change a lot at once — only for people who know what they are doing.</value></data>
+  <data name="Tool_WinUtil_Tips" xml:space="preserve"><value>Read the docs before applying risky tweaks. WinTweaker redirects here for deep/debloat actions.</value></data>
+  <data name="Tool_Autoruns_Name" xml:space="preserve"><value>Sysinternals Autoruns</value></data>
+  <data name="Tool_Autoruns_Desc" xml:space="preserve"><value>Shows every single thing that starts with Windows, including hidden ones. Made by Microsoft.</value></data>
+  <data name="Tool_Autoruns_Tips" xml:space="preserve"><value>Disable only entries you understand. Use Hide Signed Microsoft Entries to focus on third-party.</value></data>
+  <data name="Btn_WhyExternalTool" xml:space="preserve"><value>Why other tools?</value></data>
+  <data name="Page_WhyExternal_Title" xml:space="preserve"><value>Why does this app suggest other tools?</value></data>
+  <data name="Page_WhyExternal_Subtitle" xml:space="preserve"><value>This app stays simple and safe. For bigger jobs it points you to trusted tools.</value></data>
+  <data name="Page_WhyExternal_Body1" xml:space="preserve"><value>WinTweaker is made for simple, safe actions with clear explanations. Jobs that are more powerful — and more risky — are left to tools that specialise in them.</value></data>
+  <data name="Page_WhyExternal_Body2" xml:space="preserve"><value>Those tools are free, used by many people and updated often. You can install and open them from the Helper tools page. Here is which tool to use for what:</value></data>
+  <data name="Page_WhyExternal_Redirect_Processes" xml:space="preserve"><value>• See everything that is running right now → System Informer</value></data>
+  <data name="Page_WhyExternal_Redirect_Uninstall" xml:space="preserve"><value>• Remove programs completely, with their leftover files → BCUninstaller</value></data>
+  <data name="Page_WhyExternal_Redirect_Cleaning" xml:space="preserve"><value>• A deeper clean-up of leftover files → BleachBit</value></data>
+  <data name="Page_WhyExternal_Redirect_Startup" xml:space="preserve"><value>• See everything that starts with Windows → Sysinternals Autoruns</value></data>
+  <data name="Page_WhyExternal_Redirect_Debloat" xml:space="preserve"><value>• Change many Windows settings at once (experienced users only) → WinUtil</value></data>
+  <data name="Btn_OpenWebsite" xml:space="preserve"><value>Visit the website</value></data>
+  <data name="Btn_SelectLaunchFile" xml:space="preserve"><value>Find the program file...</value></data>
+  <data name="Btn_Hide" xml:space="preserve"><value>Hide</value></data>
+  <data name="Btn_StopTracking" xml:space="preserve"><value>Stop tracking</value></data>
+  <data name="Btn_ReturnToTools" xml:space="preserve"><value>Return to Tools</value></data>
+  <data name="Btn_Refresh" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Btn_Close" xml:space="preserve"><value>Close</value></data>
+  <data name="Msg_InstallStarted" xml:space="preserve"><value>Installing...</value></data>
+  <data name="Msg_InstallProgress" xml:space="preserve"><value>Downloading and installing...</value></data>
+  <data name="Msg_InstallSucceeded" xml:space="preserve"><value>The tool is installed.</value></data>
+  <data name="Msg_InstallFailed" xml:space="preserve"><value>The install did not work.</value></data>
+  <data name="Msg_ToolRunning" xml:space="preserve"><value>Tool running: {0}</value></data>
+  <data name="Msg_ToolExited" xml:space="preserve"><value>{0} has been closed.</value></data>
+  <data name="Msg_ToolExitedToastTitle" xml:space="preserve"><value>Tool closed</value></data>
+  <data name="Msg_ToolLaunchFailed" xml:space="preserve"><value>The tool could not be opened</value></data>
+  <data name="Msg_ToolLaunchFailed_Detail" xml:space="preserve"><value>It may not be installed yet, or its program file was not found. Try “Install”, or “Find the program file”.</value></data>
+  <data name="Setting_AutoReturnAfterToolExit" xml:space="preserve"><value>Come back to the app after closing a tool</value></data>
+  <data name="Setting_AutoReturnAfterToolExit_Desc" xml:space="preserve"><value>When you close a helper tool that was opened from this app, the Tools page is shown again.</value></data>
+  <!-- Process/Service helper (redirect to System Informer) -->
+  <data name="Card_ProcessServiceSystemInformer" xml:space="preserve"><value>Processes &amp; services (System Informer)</value></data>
+  <data name="Card_ProcessServiceSystemInformer_Desc" xml:space="preserve"><value>Advanced process and service inspection is available via System Informer. Install or open it from Professional Tools.</value></data>
+  <data name="Btn_OpenProcessServiceHelper" xml:space="preserve"><value>Open processes &amp; services</value></data>
+  <data name="Page_ProcessServiceHelper_Title" xml:space="preserve"><value>Processes &amp; services</value></data>
+  <data name="Page_ProcessServiceHelper_Subtitle" xml:space="preserve"><value>Advanced view available via System Informer (Professional Tools).</value></data>
+  <data name="Msg_ProcessServiceViaSystemInformer" xml:space="preserve"><value>WinTweaker does not duplicate deep process or service management. Use System Informer for full process tree, services, and debugging.</value></data>
+  <data name="Btn_OpenSystemInformer" xml:space="preserve"><value>Open System Informer</value></data>
+  <data name="Btn_OpenProfessionalTools" xml:space="preserve"><value>Open the Tools page</value></data>
+  <data name="Msg_ProcessServiceReadyToOpen" xml:space="preserve"><value>System Informer is installed. Click to open.</value></data>
+  <data name="Msg_ProcessServiceInstallFromTools" xml:space="preserve"><value>Install System Informer from Professional Tools, then open it from here.</value></data>
+  <!-- Debloat / BCUninstaller shortcut -->
+  <data name="Card_DeepUninstallBCU" xml:space="preserve"><value>Want to remove other programs?</value></data>
+  <data name="Card_DeepUninstallBCU_Desc" xml:space="preserve"><value>This page only handles apps that came with Windows or from the Microsoft Store. For other programs and the files they leave behind, use the BCUninstaller tool on the Tools page.</value></data>
+  <!-- Temp cleanup / BleachBit note -->
+  <data name="Msg_DeepCleanBleachBit" xml:space="preserve"><value>Want a deeper clean-up (browser leftovers and more)? Use the BleachBit tool on the Tools page.</value></data>
+  <!-- Storage Analyzer (Storage Details) -->
+  <data name="Card_StorageAnalyzer" xml:space="preserve"><value>What is taking up the space?</value></data>
+  <data name="Card_StorageAnalyzer_Desc" xml:space="preserve"><value>Choose a drive and press “Check this drive”. Double-click a folder to look inside it. Big folders take a moment to add up. Right-click an item to open it in File Explorer.</value></data>
+  <data name="StorageAnalyzer_SelectDrive" xml:space="preserve"><value>Select drive</value></data>
+  <data name="Btn_Analyze" xml:space="preserve"><value>Check this drive</value></data>
+  <data name="Placeholder_SearchStorage" xml:space="preserve"><value>Search by name...</value></data>
+  <data name="Btn_OpenInExplorer" xml:space="preserve"><value>Open in File Explorer</value></data>
+  <data name="Btn_CopyPath" xml:space="preserve"><value>Copy path</value></data>
+  <data name="Col_Name" xml:space="preserve"><value>Name</value></data>
+  <data name="Col_Type" xml:space="preserve"><value>Type</value></data>
+  <data name="Col_PercentOfParent" xml:space="preserve"><value>Share</value></data>
+  <data name="Col_Items" xml:space="preserve"><value>Items</value></data>
+  <data name="Col_Modified" xml:space="preserve"><value>Last changed</value></data>
+  <data name="Type_Folder" xml:space="preserve"><value>Folder</value></data>
+  <data name="Type_File" xml:space="preserve"><value>File</value></data>
+  <data name="StorageAnalyzer_TopLargest" xml:space="preserve"><value>Biggest items here</value></data>
+  <data name="Status_Calculating" xml:space="preserve"><value>Adding up...</value></data>
+  <data name="Status_AccessDenied" xml:space="preserve"><value>Not allowed to look</value></data>
+  <data name="Status_UnknownSize" xml:space="preserve"><value>Size unknown</value></data>
+  <data name="Status_Scanning" xml:space="preserve"><value>Scanning…</value></data>
+  <data name="Option_IncludeHiddenSystem" xml:space="preserve"><value>Also show hidden files</value></data>
+  <data name="Option_SkipProtectedFolders" xml:space="preserve"><value>Skip Windows and program folders</value></data>
+  <data name="StorageAnalyzer_NoDriveSelected" xml:space="preserve"><value>Choose a drive and press “Check this drive”.</value></data>
+  <data name="StorageAnalyzer_NoItems" xml:space="preserve"><value>This folder is empty.</value></data>
+  <data name="Menu_Open" xml:space="preserve"><value>Open</value></data>
+  <data name="Btn_Yes" xml:space="preserve"><value>Yes</value></data>
+  <data name="Msg_NoChangesApplied" xml:space="preserve"><value>Nothing was changed.</value></data>
+  <data name="Msg_RestorePointRequired_Title" xml:space="preserve"><value>The safety backup could not be made</value></data>
+  <data name="Msg_RestorePointCreated_Detail" xml:space="preserve"><value>Windows saved a snapshot of its settings. If something goes wrong later, you can go back to it: open the Start menu, type “Create a restore point”, then choose “System Restore”.</value></data>
+  <data name="Msg_RestorePointFailed_Title" xml:space="preserve"><value>The restore point was not created</value></data>
+  <data name="Msg_CopiedToClipboard" xml:space="preserve"><value>Copied. You can now paste it anywhere.</value></data>
+  <data name="Msg_CopyFailed" xml:space="preserve"><value>Could not copy. Please try again.</value></data>
+  <data name="Title_SomethingWentWrong" xml:space="preserve"><value>Something went wrong</value></data>
+  <data name="Msg_ErrorDetailsFormat" xml:space="preserve"><value>Details: {0}</value></data>
+  <data name="Msg_NeedsAdmin_Title" xml:space="preserve"><value>Administrator rights needed</value></data>
+  <data name="Msg_NeedsAdmin_Restart" xml:space="preserve"><value>This action changes things for the whole PC, so the app must be started as administrator. Restart the app as administrator now?</value></data>
+  <data name="Btn_RestartAsAdmin" xml:space="preserve"><value>Restart as administrator</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Yes</value></data>
+  <data name="Common_No" xml:space="preserve"><value>No</value></data>
+  <data name="Common_On" xml:space="preserve"><value>On</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Off</value></data>
+  <data name="Info_RestorePoint_Title" xml:space="preserve"><value>What is a restore point?</value></data>
+  <data name="Info_RestorePoint" xml:space="preserve"><value>A restore point is a snapshot of Windows settings and system files (not your photos or documents). If a change causes trouble, Windows can go back to the snapshot. It is safe to create one and it uses a little disk space.</value></data>
+  <data name="Info_Settings_Page" xml:space="preserve"><value>These settings only change this app, not Windows. They are saved automatically as soon as you change them.</value></data>
+  <data name="Info_Settings_ActivityLog" xml:space="preserve"><value>The record (also called a “log”) is a small text file. Each line says what the app changed and when. It helps you, or someone helping you, to see what happened. Turning it off is safe.</value></data>
+  <data name="Info_Advanced_Page" xml:space="preserve"><value>Nothing on this page changes Windows by itself. It helps you go back on changes made by this app and gives quick access to helpful Windows tools.</value></data>
+  <data name="Info_Advanced_Undo" xml:space="preserve"><value>Puts back the most recent change this app made (for example, apps you just removed). It only remembers the last change, and only until you close the app. For older changes, use a Windows restore point.</value></data>
+  <data name="Info_Advanced_Backups" xml:space="preserve"><value>Before some changes the app saves a small file that describes what it is about to change. Those files are kept in this folder. You normally don't need to open them.</value></data>
+  <data name="Info_Advanced_ExportImport" xml:space="preserve"><value>Saves this app's own settings (language, look, choices) to a small file, a so-called JSON file. Load that file later, or on another PC, to get the same settings back. It does not contain Windows settings.</value></data>
+  <data name="Msg_ExportSettings_Title" xml:space="preserve"><value>Settings saved</value></data>
+  <data name="Msg_ExportSettings_DoneFormat" xml:space="preserve"><value>Your app settings were saved to:
+{0}</value></data>
+  <data name="Msg_ExportSettings_Failed" xml:space="preserve"><value>The settings could not be saved</value></data>
+  <data name="Msg_ImportSettings_Failed" xml:space="preserve"><value>The settings could not be loaded</value></data>
+  <data name="Msg_ImportSettings_NotValid" xml:space="preserve"><value>This file is not a WinTweaker settings file. Choose a file that was saved with “Save app settings to a file”.</value></data>
+  <data name="Info_Advanced_EventViewer" xml:space="preserve"><value>Opens “Event Viewer”, a Windows tool that lists errors and warnings from Windows and your programs. Useful when someone helping you asks what went wrong.</value></data>
+  <data name="Info_Advanced_Reliability" xml:space="preserve"><value>Opens “Reliability Monitor”, a Windows tool with a day-by-day chart of crashes, failed updates and installed programs.</value></data>
+  <data name="Info_Advanced_SystemInfo" xml:space="preserve"><value>Opens “System Information”, a Windows tool with a complete list of the hardware and software in this PC.</value></data>
+  <data name="Msg_WindowsToolFailed" xml:space="preserve"><value>The Windows tool could not be opened</value></data>
+  <data name="Msg_ClearCache_DoneFormat" xml:space="preserve"><value>{0} record files were deleted.</value></data>
+  <data name="Msg_ResetDefaults_Done" xml:space="preserve"><value>The app settings are back to how they were at the start.</value></data>
+  <data name="Info_Debloat_Page" xml:space="preserve"><value>This page lists the apps that came with Windows or from the Microsoft Store (technically: “AppX packages”). Each app has an advice label: safe to remove, your choice, or keep. Apps marked “Keep” are needed by Windows and are never removed here. Removed apps can usually be installed again from the Microsoft Store.</value></data>
+  <data name="Info_Debloat_QuickChoices" xml:space="preserve"><value>“Safe ones” ticks only apps that Windows does not need, such as games, trials and promotions. “Safe ones + Xbox and Teams” also ticks the Xbox and Teams apps — choose it only if you don't use them. “Everything that can be removed” ticks all apps except the ones Windows needs; check the list carefully after using it.</value></data>
+  <data name="Debloat_Filters_Title" xml:space="preserve"><value>Show only</value></data>
+  <data name="Info_Debloat_Filters" xml:space="preserve"><value>Use these to make the list shorter. “Parts of Windows” are built-in pieces that Windows needs — it is best to leave them. “Hidden items” are helper pieces that normally don't appear in the Start menu.</value></data>
+  <data name="Debloat_Category_Safe" xml:space="preserve"><value>Safe to remove</value></data>
+  <data name="Debloat_Category_Optional" xml:space="preserve"><value>Your choice</value></data>
+  <data name="Debloat_Category_Keep" xml:space="preserve"><value>Keep</value></data>
+  <data name="Info_Debloat_RemoveForMe" xml:space="preserve"><value>Removes the ticked apps from your own account only. Other people who use this PC keep them. It is the gentlest option. To get an app back, press Undo on the “More options” page right away, or install it again from the Microsoft Store.</value></data>
+  <data name="Info_Debloat_RemoveForAll" xml:space="preserve"><value>Removes the ticked apps from this account and from the copy Windows keeps for new accounts (a “provisioned package”). Needs administrator rights. To get an app back, install it again from the Microsoft Store.</value></data>
+  <data name="Info_Debloat_PreventReinstall" xml:space="preserve"><value>Windows keeps a copy of some apps and installs it for every new account (a “provisioned package”). This removes that copy, so new accounts start without the app. Accounts that already have the app keep it. Needs administrator rights.</value></data>
+  <data name="Info_Debloat_SaveList" xml:space="preserve"><value>Writes the names of the ticked apps to a small file. Nothing is removed. You can use the file later with “Bring back removed apps”.</value></data>
+  <data name="Info_Debloat_BringBack" xml:space="preserve"><value>Choose a list file (one you saved, or one from the backups folder) and the app tries to put those apps back. Apps whose files are no longer on the PC must be installed again from the Microsoft Store.</value></data>
+  <data name="Debloat_Status_Scanning" xml:space="preserve"><value>Looking for installed apps...</value></data>
+  <data name="Debloat_Status_LoadedFormat" xml:space="preserve"><value>{0} apps found.</value></data>
+  <data name="Debloat_Status_ScanFailedFormat" xml:space="preserve"><value>The list of apps could not be read. Details: {0}</value></data>
+  <data name="Debloat_Status_ProfileSafe" xml:space="preserve"><value>{0} safe apps are ticked. Look through the list, then press a Remove button.</value></data>
+  <data name="Debloat_Status_ProfileXboxTeams" xml:space="preserve"><value>{0} apps are ticked (safe ones, Xbox and Teams). Look through the list before removing.</value></data>
+  <data name="Debloat_Status_ProfileAll" xml:space="preserve"><value>{0} apps are ticked — everything except what Windows needs. Check the list carefully before removing.</value></data>
+  <data name="Debloat_Status_Unticked" xml:space="preserve"><value>Nothing is ticked now.</value></data>
+  <data name="Debloat_NothingTicked_Title" xml:space="preserve"><value>No apps are ticked</value></data>
+  <data name="Debloat_NothingTicked" xml:space="preserve"><value>Tick at least one app in the list first. Apps marked “Keep” cannot be removed here.</value></data>
+  <data name="Debloat_Export_NothingTicked" xml:space="preserve"><value>Tick the apps you want in the list first.</value></data>
+  <data name="Debloat_Confirm_CurrentUser_Title" xml:space="preserve"><value>Remove these apps from your account?</value></data>
+  <data name="Debloat_Confirm_CurrentUser_Format" xml:space="preserve"><value>{0} apps will be removed from your account. You can get them back with Undo (More options page) or from the Microsoft Store.</value></data>
+  <data name="Debloat_Confirm_AllUsers_Title" xml:space="preserve"><value>Remove these apps for everyone on this PC?</value></data>
+  <data name="Debloat_Confirm_AllUsers_Format" xml:space="preserve"><value>{0} apps will be removed for everyone, including future accounts. To get them back you will need to install them again from the Microsoft Store.</value></data>
+  <data name="Debloat_Confirm_Prevent_Title" xml:space="preserve"><value>Stop giving these apps to new accounts?</value></data>
+  <data name="Debloat_Confirm_Prevent_Format" xml:space="preserve"><value>New accounts on this PC will start without these {0} apps. Existing accounts keep them.</value></data>
+  <data name="Debloat_Confirm_RemoveButton" xml:space="preserve"><value>Remove</value></data>
+  <data name="Debloat_Confirm_PreventButton" xml:space="preserve"><value>Yes, stop adding them</value></data>
+  <data name="Debloat_Status_SafetyBackup" xml:space="preserve"><value>Making a safety backup first (Windows restore point)...</value></data>
+  <data name="Debloat_Status_Removing" xml:space="preserve"><value>Removing the apps. This can take a minute...</value></data>
+  <data name="Debloat_Status_Preventing" xml:space="preserve"><value>Working...</value></data>
+  <data name="Debloat_Status_DoneFormat" xml:space="preserve"><value>Done: {0} removed, {1} could not be removed.</value></data>
+  <data name="Debloat_Status_PreventDoneFormat" xml:space="preserve"><value>Done: {0} apps handled, {1} failed.</value></data>
+  <data name="Debloat_Status_FailedHint" xml:space="preserve"><value>Some apps are protected by Windows or are in use; close them and try again.</value></data>
+  <data name="Debloat_Status_ErrorFormat" xml:space="preserve"><value>Something went wrong. Details: {0}</value></data>
+  <data name="Debloat_Status_ExportedFormat" xml:space="preserve"><value>The list of {0} apps was saved to {1}</value></data>
+  <data name="Debloat_Status_Restoring" xml:space="preserve"><value>Bringing the apps back...</value></data>
+  <data name="Debloat_Restore_Title" xml:space="preserve"><value>Bring back removed apps</value></data>
+  <data name="Debloat_Restore_ResultFormat" xml:space="preserve"><value>{0} apps were brought back. {1} could not be brought back.</value></data>
+  <data name="Debloat_Restore_StoreHint" xml:space="preserve"><value>For the ones that could not be brought back, open the Microsoft Store, search for the app and install it again.</value></data>
+  <data name="Debloat_Undo_ActionName" xml:space="preserve"><value>apps were removed (Undo brings them back)</value></data>
+  <data name="Info_TempClean_Title" xml:space="preserve"><value>What are temporary files?</value></data>
+  <data name="Info_TempClean_Page" xml:space="preserve"><value>While they work, programs write helper files into a special “Temp” folder and often forget to delete them. These “temporary files” pile up and waste disk space. Deleting them is safe: programs create new ones when they need them.</value></data>
+  <data name="TempClean_Step1" xml:space="preserve"><value>Step 1 — See how much space you can get back</value></data>
+  <data name="TempClean_Step2" xml:space="preserve"><value>Step 2 — Delete the leftover files</value></data>
+  <data name="TempClean_More_Title" xml:space="preserve"><value>More</value></data>
+  <data name="Info_TempClean_Delete" xml:space="preserve"><value>Deletes the temporary files that were found in step 1. Files that a program is still using are skipped automatically. The files are deleted for good (they do not go to the Recycle Bin), but nothing important is lost.</value></data>
+  <data name="Info_TempClean_OpenFolder" xml:space="preserve"><value>Opens the folder in File Explorer so you can look at the files yourself. Nothing is deleted.</value></data>
+  <data name="TempClean_NothingFound" xml:space="preserve"><value>Nothing to clean — there are no leftover files right now.</value></data>
+  <data name="TempClean_Confirm_Title" xml:space="preserve"><value>Delete the leftover files?</value></data>
+  <data name="TempClean_Confirm_Format" xml:space="preserve"><value>{0} temporary files (about {1}) will be deleted for good. They are leftovers and safe to delete. Your documents and photos are not touched.</value></data>
+  <data name="TempClean_Confirm_Button" xml:space="preserve"><value>Delete</value></data>
+  <data name="Info_Storage_Page" xml:space="preserve"><value>A “drive” (C:, D: ...) is where your files and programs are kept. This page only looks and measures — it never deletes or moves anything.</value></data>
+  <data name="Storage_UsedLabel" xml:space="preserve"><value>used</value></data>
+  <data name="Storage_FreeFormat" xml:space="preserve"><value>Free: {0}</value></data>
+  <data name="Storage_DriveNameFormat" xml:space="preserve"><value>Name: {0}</value></data>
+  <data name="Btn_StorageUp" xml:space="preserve"><value>Up one folder</value></data>
+  <data name="Info_Storage_Hidden" xml:space="preserve"><value>Windows hides some files and folders it needs for itself (“hidden” and “system” files). Tick this to count them too. It is only for looking — do not delete such files.</value></data>
+  <data name="Info_Storage_Protected" xml:space="preserve"><value>Leaves out the folders “Windows”, “Program Files” and “ProgramData”. They belong to Windows and your programs, so you cannot free space there by hand. Skipping them also makes the check faster.</value></data>
+  <data name="Info_Startup_Page" xml:space="preserve"><value>Some programs ask Windows to open them every time you turn the PC on (“startup apps”). Turning one off here does not remove the program — it just won't open by itself, and you can still open it whenever you want. The app keeps a note so you can turn it back on.</value></data>
+  <data name="Info_Startup_TickSafe" xml:space="preserve"><value>Ticks the apps that are not needed for Windows to work, such as chat apps, game launchers and updaters. Nothing is turned off until you press “Turn off the ticked apps”.</value></data>
+  <data name="Info_Startup_TurnOff" xml:space="preserve"><value>The ticked apps will no longer open by themselves when Windows starts. They stay installed and you can open them yourself. Safe and easy to undo with “Turn the ticked apps back on”.</value></data>
+  <data name="Info_Startup_TurnOn" xml:space="preserve"><value>Makes the ticked apps start with Windows again. Works for apps that were turned off with this app.</value></data>
+  <data name="Startup_State_On" xml:space="preserve"><value>On — starts with Windows</value></data>
+  <data name="Startup_State_Off" xml:space="preserve"><value>Off</value></data>
+  <data name="Startup_State_OffByApp" xml:space="preserve"><value>Off — turned off by this app</value></data>
+  <data name="Startup_State_ViewOnly" xml:space="preserve"><value>View only — cannot be changed here</value></data>
+  <data name="Startup_Advice_Keep" xml:space="preserve"><value>Advice: better to keep it on.</value></data>
+  <data name="Startup_Advice_Safe" xml:space="preserve"><value>Advice: fine to turn off.</value></data>
+  <data name="Startup_Advice_Optional" xml:space="preserve"><value>Advice: your choice.</value></data>
+  <data name="Startup_Advice_Review" xml:space="preserve"><value>Advice: find out what it is before turning it off.</value></data>
+  <data name="Startup_Reason_Unknown" xml:space="preserve"><value>The app does not recognise this program.</value></data>
+  <data name="Startup_Reason_Security" xml:space="preserve"><value>Protects the PC (antivirus or security). Important.</value></data>
+  <data name="Startup_Reason_Audio" xml:space="preserve"><value>Belongs to the sound system. Turning it off may affect sound features.</value></data>
+  <data name="Startup_Reason_Driver" xml:space="preserve"><value>Belongs to the graphics card. Turning it off may affect the display tools.</value></data>
+  <data name="Startup_Reason_Peripheral" xml:space="preserve"><value>Belongs to your mouse, keyboard or another device. Extra buttons or features may stop working without it.</value></data>
+  <data name="Startup_Reason_Rgb" xml:space="preserve"><value>Controls lights or looks. Turning it off only changes the appearance.</value></data>
+  <data name="Startup_Reason_Chat" xml:space="preserve"><value>A chat or calling app. You can open it yourself when you need it.</value></data>
+  <data name="Startup_Reason_GameLauncher" xml:space="preserve"><value>A game launcher. It does not need to start with Windows.</value></data>
+  <data name="Startup_Reason_CloudSync" xml:space="preserve"><value>Keeps files in step with online storage. If turned off, files sync only after you open it.</value></data>
+  <data name="Startup_Reason_Updater" xml:space="preserve"><value>Checks for updates of a program. If turned off, updates may arrive later.</value></data>
+  <data name="Startup_Reason_Productivity" xml:space="preserve"><value>An everyday program. You can open it yourself when you need it.</value></data>
+  <data name="Startup_TechInfo_Format" xml:space="preserve"><value>Technical details
+Registered in: {0}
+Program file: {1}</value></data>
+  <data name="Startup_EmptyList" xml:space="preserve"><value>No apps to show here.</value></data>
+  <data name="Startup_Confirm_Off_Title" xml:space="preserve"><value>Turn off these startup apps?</value></data>
+  <data name="Startup_Confirm_Off_Format" xml:space="preserve"><value>{0} apps will no longer open by themselves when Windows starts. They stay installed, and you can turn them back on here at any time.</value></data>
+  <data name="Info_Power_Page" xml:space="preserve"><value>A power mode (Windows calls it a “power plan”) is a set of rules for how much energy the PC may use: more energy means more speed, less energy means a cooler, quieter PC and a longer battery life. For most people “Balanced” is the best choice.</value></data>
+  <data name="Power_Loading" xml:space="preserve"><value>Reading the power modes...</value></data>
+  <data name="Power_NoneFound" xml:space="preserve"><value>No power modes were found on this PC.</value></data>
+  <data name="Power_LoadFailed" xml:space="preserve"><value>The power modes could not be read. Press “Refresh the list”.</value></data>
+  <data name="Power_CountFormat" xml:space="preserve"><value>Power modes on this PC: {0}</value></data>
+  <data name="Power_ActiveFormat" xml:space="preserve"><value>In use now: {0}</value></data>
+  <data name="Power_InUse" xml:space="preserve"><value>✓ In use now</value></data>
+  <data name="Power_UseThis" xml:space="preserve"><value>Use this mode</value></data>
+  <data name="Power_Switching" xml:space="preserve"><value>Switching the power mode...</value></data>
+  <data name="Power_SwitchedFormat" xml:space="preserve"><value>Done. The power mode is now “{0}”.</value></data>
+  <data name="Power_SwitchFailed" xml:space="preserve"><value>The power mode could not be changed. Nothing was changed.</value></data>
+  <data name="Power_Confirm_Title" xml:space="preserve"><value>Change the power mode?</value></data>
+  <data name="Power_Confirm_Format" xml:space="preserve"><value>Switch to “{0}”? It works right away and you can switch back at any time.</value></data>
+  <data name="Power_TechInfoFormat" xml:space="preserve"><value>Windows calls this a “power plan”. Each plan has an ID number (a “GUID”) that technical guides may mention.
+
+ID of this plan:
+{0}</value></data>
+  <data name="Power_Explain_Balanced" xml:space="preserve"><value>A good mix of speed and energy saving. Best for most people.</value></data>
+  <data name="Power_Explain_High" xml:space="preserve"><value>More speed. The PC uses more electricity and may get warmer and louder. On a laptop the battery runs out sooner.</value></data>
+  <data name="Power_Explain_Saver" xml:space="preserve"><value>Saves energy and makes the battery last longer. The PC may feel a little slower.</value></data>
+  <data name="Power_Explain_Ultimate" xml:space="preserve"><value>The most speed possible, with the highest electricity use. Meant for powerful desktop PCs.</value></data>
+  <data name="Power_Explain_Custom" xml:space="preserve"><value>A special mode added by the PC maker or by a program.</value></data>
+  <data name="Info_Tools_Page" xml:space="preserve"><value>These tools are not made by WinTweaker. They are downloaded from their official sources (with Windows' own installer, “winget”, when possible) and kept in the WinTweaker folder of your account. Tools marked “for experienced users” can change Windows deeply — read what a tool does before using it.</value></data>
+  <data name="Info_Tools_Logs" xml:space="preserve"><value>Each install or update writes a text file with what happened. They are useful if an install fails and you ask someone for help.</value></data>
+  <data name="Tool_Status_Checking" xml:space="preserve"><value>Checking...</value></data>
+  <data name="Info_Tools_CardButtons" xml:space="preserve"><value>Install: downloads the tool and sets it up.
+Open: starts the tool.
+Update: gets the newest version.
+Visit the website: opens the maker's page in your browser.
+Find the program file: only shown when the tool is installed but the app cannot find it — point to its .exe file yourself.</value></data>
+  <data name="Info_Tools_NeedsAdmin" xml:space="preserve"><value>This tool asks for administrator rights when it starts (Windows will show a “Do you want to allow...” question).</value></data>
+  <data name="Msg_UpdateStarted" xml:space="preserve"><value>Updating...</value></data>
+  <data name="Msg_UpdateSucceeded" xml:space="preserve"><value>The tool is up to date.</value></data>
+  <data name="Msg_UpdateFailed" xml:space="preserve"><value>The update did not work.</value></data>
+  <data name="Tool_RemoteScript_Confirm_Title" xml:space="preserve"><value>Download and run a script from the internet?</value></data>
+  <data name="Tool_RemoteScript_Confirm_Format" xml:space="preserve"><value>“{0}” is not a normal program. Each time you open it, a set of commands (a “script”) is downloaded from the internet and run on this PC with full rights. It is made by other people, not by WinTweaker, and this app cannot check what it does.
+
+Only continue if you trust it and know what you want to do with it.</value></data>
+  <data name="Tool_RemoteScript_Confirm_Button" xml:space="preserve"><value>I trust it, continue</value></data>
+  <data name="Info_Overclock_Title" xml:space="preserve"><value>What is overclocking?</value></data>
+  <data name="Info_Overclock_Page" xml:space="preserve"><value>“Overclocking” means making the processor or graphics card run faster than the factory setting. It can give more speed, but also more heat and noise, and the PC may become unstable. It is for experienced users. If you are not sure, you don't need it — your PC works fine without it.</value></data>
+  <data name="Overclock_CpuFormat" xml:space="preserve"><value>Your processor: {0}</value></data>
+  <data name="Overclock_GpuFormat" xml:space="preserve"><value>Your graphics card: {0}</value></data>
+  <data name="Info_Cpu_Page" xml:space="preserve"><value>The processor (CPU) is the “brain” of the PC.
+• Usage: how busy it is. Near 100% for a long time means the PC is working hard.
+• Temperature: up to about 85°C under heavy work is normal for most PCs.
+• Speed: how fast it runs right now, in MHz. It goes up and down by itself.
+• Fan speed: how fast the cooling fan spins.
+Some PCs do not report every value; those show “Not available on this PC”.</value></data>
+  <data name="Info_Gpu_Page" xml:space="preserve"><value>The graphics card (GPU) draws everything you see on the screen and does the heavy work in games and video.
+• Usage: how busy it is.
+• Temperature: up to about 85°C in games is normal for most cards.
+• Speed and fan speed: how fast the card and its fan run right now.
+Some PCs do not report every value; those show “Not available on this PC”.</value></data>
+  <data name="Info_Ram_Page" xml:space="preserve"><value>Memory (RAM) is the PC's short-term workspace: every open program and browser tab uses some. When it is almost full, the PC gets slow — closing programs you don't need frees it up. It is not the same as disk space, where your files are stored.</value></data>
+  <data name="Ram_SlotsFormat" xml:space="preserve"><value>{0} of {1}</value></data>
+  <data name="Info_Network_Page" xml:space="preserve"><value>• Download: data coming to your PC (opening pages, watching video).
+• Upload: data leaving your PC (sending files, video calls).
+• MB/s means megabytes per second; bigger is faster.
+• “Using the most” is the program that moves the most data right now.
+This page only measures; it changes nothing.</value></data>
+  <data name="Net_ConnectionFormat" xml:space="preserve"><value>Connection: {0}</value></data>
+  <data name="Net_AdapterFormat" xml:space="preserve"><value>Network device: {0}</value></data>
+  <data name="Net_IpFormat" xml:space="preserve"><value>This PC's address on the network (IP): {0}</value></data>
+  <data name="Net_DownloadFormat" xml:space="preserve"><value>Download: {0}</value></data>
+  <data name="Net_UploadFormat" xml:space="preserve"><value>Upload: {0}</value></data>
+  <data name="Net_PeakFormat" xml:space="preserve"><value>Fastest so far: {0}</value></data>
+  <data name="Net_TopAppFormat" xml:space="preserve"><value>Using the most: {0}</value></data>
+  <data name="Page_SystemInfo_Subtitle" xml:space="preserve"><value>The main facts about your PC. Handy when you ask someone for help or check if a program will run.</value></data>
+  <data name="Info_SysInfo_Page" xml:space="preserve"><value>This page only reads information from Windows; it changes nothing. A few values can show “Unknown” when the PC does not report them.</value></data>
+  <data name="SysInfo_Section_Windows" xml:space="preserve"><value>Windows</value></data>
+  <data name="SysInfo_Section_Hardware" xml:space="preserve"><value>Hardware</value></data>
+  <data name="SysInfo_Section_Security" xml:space="preserve"><value>Security features</value></data>
+  <data name="Info_SysInfo_Hardware" xml:space="preserve"><value>• Processor: the “brain” of the PC.
+• Cores: how many separate workers the processor has. More cores handle more tasks at once.
+• Threads: how many tasks those workers can handle at the same time (often two per core).
+• Memory (RAM): the short-term workspace for open programs.
+• Windows drive: the drive Windows is installed on, usually C:.</value></data>
+  <data name="Info_SysInfo_Tpm" xml:space="preserve"><value>TPM is a small security chip that keeps passwords and encryption keys safe. Windows 11 needs version 2.0. You don't have to do anything with it.</value></data>
+  <data name="SysInfo_TpmYesFormat" xml:space="preserve"><value>Yes, version {0}</value></data>
+  <data name="Info_SysInfo_SecureBoot" xml:space="preserve"><value>Secure Boot checks, every time the PC is switched on, that only trusted software starts. “On” is the safe setting, and Windows 11 expects it.</value></data>
+  <data name="Info_SysInfo_Uefi" xml:space="preserve"><value>The small program on the main board that starts the PC before Windows loads. UEFI is the modern kind; “BIOS” is the older kind found on old PCs.</value></data>
+  <data name="SysInfo_Uefi" xml:space="preserve"><value>UEFI (modern)</value></data>
+  <data name="SysInfo_LegacyBios" xml:space="preserve"><value>BIOS (older type)</value></data>
+  <data name="SysInfo_DriveSizeFormat" xml:space="preserve"><value>Size: {0} — free: {1}</value></data>
+</root>

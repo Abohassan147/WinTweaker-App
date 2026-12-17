@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="WinTweaker.Views.GpuDetailsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:markup="using:WinTweaker.Markup"
+    xmlns:controls="using:WinTweaker.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid Padding="0" MaxWidth="920">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Border
+            Grid.Row="0"
+            Padding="0,14,0,14"
+            BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+            BorderThickness="0,0,0,1"
+            Background="{ThemeResource LayerFillColorDefaultBrush}">
+            <StackPanel Orientation="Horizontal" Spacing="16" VerticalAlignment="Center">
+                <Button
+                    x:Name="BackButton"
+                    Style="{StaticResource BackButtonStyle}"
+                    Click="BackButton_Click"
+                    ToolTipService.ToolTip="{markup:Loc Key=Tip_Back}">
+                    <StackPanel Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
+                        <SymbolIcon x:Name="BackArrowIcon" Symbol="Back" VerticalAlignment="Center" />
+                        <TextBlock Text="{markup:Loc Key=Btn_Back}" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+                <StackPanel Spacing="2" VerticalAlignment="Center">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <TextBlock
+                            Text="{markup:Loc Key=Page_GPUDetails_Title}"
+                            FontSize="22"
+                            FontWeight="SemiBold"
+                            VerticalAlignment="Center" />
+                        <controls:InfoButton
+                            Title="{markup:Loc Key=Page_GPUDetails_Title}"
+                            Text="{markup:Loc Key=Info_Gpu_Page}" />
+                    </StackPanel>
+                    <TextBlock
+                        Text="{markup:Loc Key=Page_GPUDetails_Subtitle}"
+                        Opacity="0.8"
+                        TextWrapping="WrapWholeWords"
+                        FontSize="13" />
+                </StackPanel>
+            </StackPanel>
+        </Border>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Padding="0,16,16,24">
+            <StackPanel Spacing="16">
+                <!-- Top summary -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <Grid ColumnSpacing="24">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="2*" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+
+                        <StackPanel Spacing="4">
+                            <TextBlock x:Name="GpuNameText" TextWrapping="WrapWholeWords" />
+                            <TextBlock x:Name="GpuVendorText" TextWrapping="WrapWholeWords" />
+                            <TextBlock x:Name="GpuCurrentClockText" TextWrapping="WrapWholeWords" />
+                        </StackPanel>
+
+                        <StackPanel Grid.Column="1" Spacing="4">
+                            <TextBlock x:Name="GpuLoadSummaryText" TextWrapping="WrapWholeWords" />
+                            <TextBlock x:Name="GpuTemperatureSummaryText" TextWrapping="WrapWholeWords" />
+                            <TextBlock x:Name="GpuFanSummaryText" TextWrapping="WrapWholeWords" />
+                        </StackPanel>
+                    </Grid>
+                </Border>
+
+                <!-- Load -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="8">
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Stretch" Spacing="16">
+                            <TextBlock
+                                Text="{markup:Loc Key=Metric_Load}"
+                                FontWeight="SemiBold"
+                                FontSize="16"
+                                VerticalAlignment="Center" />
+                            <TextBlock
+                                x:Name="GpuLoadText"
+                                Text="{markup:Loc Key=Gauge_Placeholder}"
+                                FontSize="22"
+                                FontWeight="SemiBold"
+                                VerticalAlignment="Center" />
+                            <StackPanel Orientation="Horizontal" Spacing="12">
+                                <TextBlock x:Name="GpuLoadMinText" Opacity="0.85" />
+                                <TextBlock x:Name="GpuLoadMaxText" Opacity="0.85" />
+                                <TextBlock x:Name="GpuLoadAvgText" Opacity="0.85" />
+                            </StackPanel>
+                        </StackPanel>
+
+                        <Grid ColumnSpacing="8">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+
+                            <!-- Vertical axis labels -->
+                            <Grid Grid.Column="0" Height="100">
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="*" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+                                <TextBlock Grid.Row="0" Text="100%" Opacity="0.7" />
+                                <TextBlock Grid.Row="1" VerticalAlignment="Center" Text="50%" Opacity="0.7" />
+                                <TextBlock Grid.Row="2" Text="0%" Opacity="0.7" />
+                            </Grid>
+
+                            <!-- Chart -->
+                            <Canvas
+                                x:Name="GpuLoadHistoryCanvas"
+                                Grid.Column="1"
+                                Height="100" />
+                        </Grid>
+                    </StackPanel>
+                </Border>
+
+                <!-- Temperature -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="8">
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Stretch" Spacing="16">
+                            <TextBlock
+                                Text="{markup:Loc Key=Metric_Temperature}"
+                                FontWeight="SemiBold"
+                                FontSize="16"
+                                VerticalAlignment="Center" />
+                            <TextBlock
+                                x:Name="GpuTempValueText"
+                                FontSize="22"
+                                FontWeight="SemiBold"
+                                VerticalAlignment="Center" />
+                            <StackPanel Orientation="Horizontal" Spacing="12">
+                                <TextBlock x:Name="GpuTempMinText" Opacity="0.85" />
+                                <TextBlock x:Name="GpuTempMaxText" Opacity="0.85" />
+                                <TextBlock x:Name="GpuTempAvgText" Opacity="0.85" />
+                            </StackPanel>
+                        </StackPanel>
+
+                        <ProgressBar
+                            x:Name="GpuTempBarDetails"
+                            Minimum="0"
+                            Maximum="100"
+                            Height="6"
+                            Margin="0,4,0,0" />
+
+                        <Grid ColumnSpacing="8">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+
+                            <Grid Grid.Column="0" Height="100">
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="*" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+                                <TextBlock Grid.Row="0" Text="100°C" Opacity="0.7" />
+                                <TextBlock Grid.Row="1" VerticalAlignment="Center" Text="50°C" Opacity="0.7" />
+                                <TextBlock Grid.Row="2" Text="0°C" Opacity="0.7" />
+                            </Grid>
+
+                            <Canvas
+                                x:Name="GpuTempHistoryCanvas"
+                                Grid.Column="1"
+                                Height="100" />
+                        </Grid>
+                    </StackPanel>
+                </Border>
+
+                <!-- Clock -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="8">
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Stretch" Spacing="16">
+                            <TextBlock
+                                Text="{markup:Loc Key=Metric_Clock}"
+                                FontWeight="SemiBold"
+                                FontSize="16"
+                                VerticalAlignment="Center" />
+                            <TextBlock
+                                x:Name="GpuClockValueText"
+                                FontSize="22"
+                                FontWeight="SemiBold"
+                                VerticalAlignment="Center" />
+                            <StackPanel Orientation="Horizontal" Spacing="12">
+                                <TextBlock x:Name="GpuClockMinText" Opacity="0.85" />
+                                <TextBlock x:Name="GpuClockMaxText" Opacity="0.85" />
+                                <TextBlock x:Name="GpuClockAvgText" Opacity="0.85" />
+                            </StackPanel>
+                        </StackPanel>
+
+                        <ProgressBar
+                            x:Name="GpuClockBarDetails"
+                            Minimum="0"
+                            Maximum="6000"
+                            Height="6"
+                            Margin="0,4,0,0" />
+
+                        <Grid ColumnSpacing="8">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+
+                            <Grid Grid.Column="0" Height="100">
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="*" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+                                <TextBlock Grid.Row="0" Text="6000" Opacity="0.7" />
+                                <TextBlock Grid.Row="1" VerticalAlignment="Center" Text="3000" Opacity="0.7" />
+                                <TextBlock Grid.Row="2" Text="0" Opacity="0.7" />
+                            </Grid>
+
+                            <Canvas
+                                x:Name="GpuClockHistoryCanvas"
+                                Grid.Column="1"
+                                Height="100" />
+                        </Grid>
+                    </StackPanel>
+                </Border>
+
+                <!-- Fan speed -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="8">
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Stretch" Spacing="16">
+                            <TextBlock
+                                Text="{markup:Loc Key=Metric_FanSpeed}"
+                                FontWeight="SemiBold"
+                                FontSize="16"
+                                VerticalAlignment="Center" />
+                            <TextBlock
+                                x:Name="GpuFanValueText"
+                                FontSize="22"
+                                FontWeight="SemiBold"
+                                VerticalAlignment="Center" />
+                            <StackPanel Orientation="Horizontal" Spacing="12">
+                                <TextBlock x:Name="GpuFanMinText" Opacity="0.85" />
+                                <TextBlock x:Name="GpuFanMaxText" Opacity="0.85" />
+                                <TextBlock x:Name="GpuFanAvgText" Opacity="0.85" />
+                            </StackPanel>
+                        </StackPanel>
+
+                        <ProgressBar
+                            x:Name="GpuFanBarDetails"
+                            Minimum="0"
+                            Maximum="4000"
+                            Height="6"
+                            Margin="0,4,0,0" />
+
+                        <Grid ColumnSpacing="8">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+
+                            <Grid Grid.Column="0" Height="100">
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="*" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+                                <TextBlock Grid.Row="0" Text="4000" Opacity="0.7" />
+                                <TextBlock Grid.Row="1" VerticalAlignment="Center" Text="2000" Opacity="0.7" />
+                                <TextBlock Grid.Row="2" Text="0" Opacity="0.7" />
+                            </Grid>
+
+                            <Canvas
+                                x:Name="GpuFanHistoryCanvas"
+                                Grid.Column="1"
+                                Height="100" />
+                        </Grid>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>
+

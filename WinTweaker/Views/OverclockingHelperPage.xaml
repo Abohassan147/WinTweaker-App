@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="WinTweaker.Views.OverclockingHelperPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:markup="using:WinTweaker.Markup"
+    xmlns:controls="using:WinTweaker.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid Padding="0,24,0,24" MaxWidth="920" RowSpacing="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Spacing="8">
+            <Grid ColumnSpacing="12">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Button
+                    x:Name="BackButton"
+                    Grid.Column="0"
+                    VerticalAlignment="Top"
+                    Content="{markup:Loc Key=Btn_Back}"
+                    Click="BackButton_Click" />
+                <StackPanel Grid.Column="1" Spacing="2">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <TextBlock
+                            Text="{markup:Loc Key=Page_OverclockingHelper_Title}"
+                            FontSize="24"
+                            FontWeight="SemiBold"
+                            VerticalAlignment="Center" />
+                        <controls:InfoButton
+                            Title="{markup:Loc Key=Info_Overclock_Title}"
+                            Text="{markup:Loc Key=Info_Overclock_Page}" />
+                    </StackPanel>
+                    <TextBlock
+                        Text="{markup:Loc Key=Page_OverclockingHelper_Subtitle}"
+                        Opacity="0.85"
+                        TextWrapping="WrapWholeWords" />
+                </StackPanel>
+            </Grid>
+            <TextBlock
+                Text="{markup:Loc Key=Page_OverclockingHelper_Note}"
+                Opacity="0.75"
+                FontSize="13"
+                TextWrapping="WrapWholeWords" />
+            <ProgressRing x:Name="LoadingRing" IsActive="True" Width="20" Height="20" HorizontalAlignment="Left" />
+            <StackPanel x:Name="HardwareSummaryPanel" Spacing="4" Visibility="Collapsed">
+                <TextBlock x:Name="CpuSummaryText" Opacity="0.85" TextWrapping="Wrap" />
+                <TextBlock x:Name="GpuSummaryText" Opacity="0.85" TextWrapping="Wrap" />
+            </StackPanel>
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Padding="0,0,16,0">
+            <StackPanel Spacing="16" HorizontalAlignment="Stretch">
+                <!-- Checklist card (static) -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="8">
+                        <TextBlock Text="{markup:Loc Key=Overclock_Checklist_Title}" FontWeight="SemiBold" FontSize="15" TextWrapping="WrapWholeWords" />
+                        <TextBlock Text="{markup:Loc Key=Overclock_Checklist_MonitorTemp}" TextWrapping="WrapWholeWords" Opacity="0.9" />
+                        <TextBlock Text="{markup:Loc Key=Overclock_Checklist_StabilityTest}" TextWrapping="WrapWholeWords" Opacity="0.9" />
+                        <TextBlock Text="{markup:Loc Key=Overclock_Checklist_Undo}" TextWrapping="WrapWholeWords" Opacity="0.9" />
+                    </StackPanel>
+                </Border>
+                <!-- Dynamic tool cards -->
+                <ItemsControl x:Name="ToolsList" ItemsSource="{Binding Tools}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                                BorderThickness="1"
+                                CornerRadius="8"
+                                Padding="16"
+                                Margin="0,0,0,16">
+                                <StackPanel Spacing="8">
+                                    <TextBlock Text="{Binding CategoryDisplay}" FontSize="12" Opacity="0.7" TextWrapping="WrapWholeWords" />
+                                    <TextBlock Text="{Binding Title}" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                                    <TextBlock Text="{Binding Description}" Opacity="0.85" TextWrapping="WrapWholeWords" />
+                                    <Button
+                                        Content="{Binding OpenButtonText}"
+                                        HorizontalAlignment="Left"
+                                        Click="ToolCard_OpenClick" />
+                                </StackPanel>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

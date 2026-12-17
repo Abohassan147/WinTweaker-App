@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="WinTweaker.Views.SettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:markup="using:WinTweaker.Markup"
+    xmlns:controls="using:WinTweaker.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid Padding="0,24,0,24" MaxWidth="920">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Spacing="4" Margin="0,0,0,16">
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <TextBlock
+                    Text="{markup:Loc Key=Page_Settings_Title}"
+                    FontSize="28"
+                    FontWeight="SemiBold"
+                    VerticalAlignment="Center" />
+                <controls:InfoButton
+                    Title="{markup:Loc Key=Page_Settings_Title}"
+                    Text="{markup:Loc Key=Info_Settings_Page}" />
+            </StackPanel>
+            <TextBlock
+                Text="{markup:Loc Key=Page_Settings_Subtitle}"
+                Opacity="0.85"
+                TextWrapping="WrapWholeWords"
+                FontSize="13" />
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Padding="0,0,16,0">
+            <StackPanel HorizontalAlignment="Stretch" Spacing="20">
+                <!-- 1) Appearance -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="12">
+                        <TextBlock Text="{markup:Loc Key=Settings_Appearance}" FontSize="17" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                        <TextBlock Text="{markup:Loc Key=Settings_Appearance_Desc}" TextWrapping="WrapWholeWords" Opacity="0.85" FontSize="13" />
+
+                        <TextBlock Text="{markup:Loc Key=Settings_Language}" FontWeight="SemiBold" FontSize="14" />
+                        <TextBlock Text="{markup:Loc Key=Settings_Language_Description}" TextWrapping="WrapWholeWords" Opacity="0.8" FontSize="12" />
+                        <ComboBox x:Name="LanguageComboBox" MinWidth="220" SelectionChanged="LanguageComboBox_SelectionChanged">
+                            <ComboBoxItem Content="{markup:Loc Key=Settings_Language_English}" Tag="en-US" />
+                            <ComboBoxItem Content="{markup:Loc Key=Settings_Language_Arabic}" Tag="ar" />
+                            <ComboBoxItem Content="{markup:Loc Key=Settings_Language_Hebrew}" Tag="he" />
+                        </ComboBox>
+
+                        <TextBlock Text="{markup:Loc Key=Settings_Theme}" FontWeight="SemiBold" FontSize="14" Margin="0,8,0,0" />
+                        <TextBlock Text="{markup:Loc Key=Settings_Theme_Description}" TextWrapping="WrapWholeWords" Opacity="0.8" FontSize="12" />
+                        <ComboBox x:Name="ThemeComboBox" MinWidth="220" SelectionChanged="ThemeComboBox_SelectionChanged">
+                            <ComboBoxItem Content="{markup:Loc Key=Settings_Theme_UseSystem}" Tag="Default" />
+                            <ComboBoxItem Content="{markup:Loc Key=Settings_Theme_Light}" Tag="Light" />
+                            <ComboBoxItem Content="{markup:Loc Key=Settings_Theme_Dark}" Tag="Dark" />
+                        </ComboBox>
+
+                        <TextBlock Text="{markup:Loc Key=Settings_FontSize}" FontWeight="SemiBold" FontSize="14" Margin="0,8,0,0" />
+                        <TextBlock Text="{markup:Loc Key=Settings_FontSize_Description}" TextWrapping="WrapWholeWords" Opacity="0.8" FontSize="12" />
+                        <ComboBox x:Name="FontSizeComboBox" MinWidth="220" SelectionChanged="FontSizeComboBox_SelectionChanged">
+                            <ComboBoxItem Content="{markup:Loc Key=Settings_FontSize_Small}" Tag="Small" />
+                            <ComboBoxItem Content="{markup:Loc Key=Settings_FontSize_Normal}" Tag="Normal" />
+                            <ComboBoxItem Content="{markup:Loc Key=Settings_FontSize_Large}" Tag="Large" />
+                        </ComboBox>
+                    </StackPanel>
+                </Border>
+
+                <!-- 2) Behavior -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="8">
+                        <TextBlock Text="{markup:Loc Key=Settings_Behavior}" FontSize="17" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                        <TextBlock Text="{markup:Loc Key=Settings_Behavior_Desc}" TextWrapping="WrapWholeWords" Opacity="0.85" FontSize="13" Margin="0,0,0,4" />
+
+                        <CheckBox x:Name="RememberLastPageCheckBox" Checked="BehaviorCheckBox_Changed" Unchecked="BehaviorCheckBox_Changed">
+                            <TextBlock Text="{markup:Loc Key=Settings_RememberLastPage}" TextWrapping="WrapWholeWords" />
+                        </CheckBox>
+                        <TextBlock Text="{markup:Loc Key=Settings_RememberLastPage_Desc}" TextWrapping="WrapWholeWords" Opacity="0.8" FontSize="12" Margin="28,0,0,8" />
+
+                        <CheckBox x:Name="RequireConfirmationCheckBox" Checked="BehaviorCheckBox_Changed" Unchecked="BehaviorCheckBox_Changed">
+                            <TextBlock Text="{markup:Loc Key=Settings_RequireConfirmation}" TextWrapping="WrapWholeWords" />
+                        </CheckBox>
+                        <TextBlock Text="{markup:Loc Key=Settings_RequireConfirmation_Desc}" TextWrapping="WrapWholeWords" Opacity="0.8" FontSize="12" Margin="28,0,0,8" />
+
+                        <CheckBox x:Name="ShowSuccessToastsCheckBox" Checked="BehaviorCheckBox_Changed" Unchecked="BehaviorCheckBox_Changed">
+                            <TextBlock Text="{markup:Loc Key=Settings_ShowSuccessToasts}" TextWrapping="WrapWholeWords" />
+                        </CheckBox>
+                        <TextBlock Text="{markup:Loc Key=Settings_ShowSuccessToasts_Desc}" TextWrapping="WrapWholeWords" Opacity="0.8" FontSize="12" Margin="28,0,0,8" />
+
+                        <CheckBox x:Name="AutoReturnAfterToolExitCheckBox" Checked="BehaviorCheckBox_Changed" Unchecked="BehaviorCheckBox_Changed">
+                            <TextBlock Text="{markup:Loc Key=Setting_AutoReturnAfterToolExit}" TextWrapping="WrapWholeWords" />
+                        </CheckBox>
+                        <TextBlock Text="{markup:Loc Key=Setting_AutoReturnAfterToolExit_Desc}" TextWrapping="WrapWholeWords" Opacity="0.8" FontSize="12" Margin="28,0,0,0" />
+                    </StackPanel>
+                </Border>
+
+                <!-- 3) Activity record -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="12">
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <TextBlock Text="{markup:Loc Key=Settings_PrivacyLogging}" FontSize="17" FontWeight="SemiBold" VerticalAlignment="Center" />
+                            <controls:InfoButton
+                                Title="{markup:Loc Key=Settings_PrivacyLogging}"
+                                Text="{markup:Loc Key=Info_Settings_ActivityLog}" />
+                        </StackPanel>
+                        <TextBlock Text="{markup:Loc Key=Settings_PrivacyLogging_Desc}" TextWrapping="WrapWholeWords" Opacity="0.85" FontSize="13" />
+                        <CheckBox x:Name="EnableActivityLogCheckBox" Checked="BehaviorCheckBox_Changed" Unchecked="BehaviorCheckBox_Changed">
+                            <TextBlock Text="{markup:Loc Key=Settings_EnableActivityLog}" TextWrapping="WrapWholeWords" />
+                        </CheckBox>
+                        <TextBlock Text="{markup:Loc Key=Settings_LogRetention}" FontWeight="SemiBold" FontSize="14" />
+                        <ComboBox x:Name="LogRetentionComboBox" MinWidth="220" SelectionChanged="LogRetentionComboBox_SelectionChanged">
+                            <ComboBoxItem Content="{markup:Loc Key=Settings_LogRetention_7}" Tag="7" />
+                            <ComboBoxItem Content="{markup:Loc Key=Settings_LogRetention_30}" Tag="30" />
+                            <ComboBoxItem Content="{markup:Loc Key=Settings_LogRetention_Forever}" Tag="0" />
+                        </ComboBox>
+                        <Button Content="{markup:Loc Key=Btn_OpenLogsFolder}" Click="OpenLogsFolder_Click" HorizontalAlignment="Left" />
+                    </StackPanel>
+                </Border>
+
+                <!-- 4) Safety: manual restore point -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="12">
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <TextBlock Text="{markup:Loc Key=Settings_Safety}" FontSize="17" FontWeight="SemiBold" VerticalAlignment="Center" />
+                            <controls:InfoButton
+                                Title="{markup:Loc Key=Info_RestorePoint_Title}"
+                                Text="{markup:Loc Key=Info_RestorePoint}" />
+                        </StackPanel>
+                        <TextBlock Text="{markup:Loc Key=Settings_Safety_Desc}" TextWrapping="WrapWholeWords" Opacity="0.85" FontSize="13" />
+                        <StackPanel Orientation="Horizontal" Spacing="12">
+                            <Button Click="CreateRestorePointNow_Click">
+                                <TextBlock Text="{markup:Loc Key=Btn_CreateRestorePointNow}" TextWrapping="WrapWholeWords" />
+                            </Button>
+                            <ProgressRing x:Name="RestorePointRing" IsActive="False" Width="20" Height="20" VerticalAlignment="Center" />
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+
+                <!-- 5) About -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="12">
+                        <TextBlock Text="{markup:Loc Key=Settings_About}" FontSize="17" FontWeight="SemiBold" />
+                        <TextBlock Text="{markup:Loc Key=Settings_About_Desc}" TextWrapping="WrapWholeWords" Opacity="0.85" FontSize="13" />
+                        <TextBlock x:Name="AppVersionText" FontSize="13" />
+                        <Button Content="{markup:Loc Key=Btn_CopyDiagnostics}" Click="CopyDiagnostics_Click" HorizontalAlignment="Left" />
+                        <TextBlock x:Name="CopyDiagnosticsStatus" FontSize="12" Opacity="0.85" TextWrapping="WrapWholeWords" />
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

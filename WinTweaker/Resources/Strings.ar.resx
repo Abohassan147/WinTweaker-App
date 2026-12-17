@@ -1,0 +1,1154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Nav_Dashboard" xml:space="preserve"><value>لوحة التحكم</value></data>
+  <data name="Nav_SystemInfo" xml:space="preserve"><value>معلومات النظام</value></data>
+  <data name="Nav_Compatibility" xml:space="preserve"><value>التوافق</value></data>
+  <data name="Nav_SafeTweaks" xml:space="preserve"><value>التعديلات الآمنة</value></data>
+  <data name="Nav_Debloat" xml:space="preserve"><value>إزالة التطبيقات المثبتة مسبقاً</value></data>
+  <data name="Nav_Performance" xml:space="preserve"><value>الأداء (الملفات الشخصية)</value></data>
+  <data name="Nav_Optimize" xml:space="preserve"><value>تحسين (فحص آمن)</value></data>
+  <data name="Nav_SystemControl" xml:space="preserve"><value>التحكم في النظام</value></data>
+  <data name="Nav_PerformanceCenter" xml:space="preserve"><value>مركز الأداء (الأدوات)</value></data>
+  <data name="Nav_Advanced" xml:space="preserve"><value>متقدم</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>الإعدادات</value></data>
+  <data name="Page_Settings_Title" xml:space="preserve"><value>الإعدادات</value></data>
+  <data name="Page_Settings_Subtitle" xml:space="preserve"><value>اختر اللغة والمظهر وطريقة عمل التطبيق.</value></data>
+  <data name="Page_Dashboard_Title" xml:space="preserve"><value>لوحة التحكم</value></data>
+  <data name="Page_Dashboard_Subtitle" xml:space="preserve"><value>نظرة سريعة على هذا النظام ونتائج الكشف الحالية.</value></data>
+  <data name="Page_SystemInfo_Title" xml:space="preserve"><value>معلومات عن هذا الجهاز</value></data>
+  <data name="Page_Compatibility_Title" xml:space="preserve"><value>التوافق</value></data>
+  <data name="Page_SafeTweaks_Title" xml:space="preserve"><value>التعديلات الآمنة</value></data>
+  <data name="Page_SafeTweaks_Subtitle" xml:space="preserve"><value>تعديلات آمنة لعارض الملفات وواجهة Windows للمستخدم الحالي. تُطبَّق التغييرات فوراً حيث أمكن؛ بعضها يتطلب إعادة تشغيل Explorer.</value></data>
+  <data name="Page_Debloat_Title" xml:space="preserve"><value>إزالة التطبيقات غير الضرورية</value></data>
+  <data name="Page_Debloat_Subtitle" xml:space="preserve"><value>يأتي Windows بتطبيقات قد لا تستخدمها أبداً. ضع علامة على ما لا تريده ثم أزله. لن يُزال أي شيء حتى تضغط زر الإزالة وتوافق.</value></data>
+  <data name="Page_Performance_Title" xml:space="preserve"><value>الأداء</value></data>
+  <data name="Page_Performance_Subtitle" xml:space="preserve"><value>مفاتيح سريعة وملفات شخصية للطاقة والتشغيل والتأثيرات البصرية والتنظيف. طبّق ملفاً شخصياً أو عدّل الخيارات الفردية.</value></data>
+  <data name="Page_Optimize_Title" xml:space="preserve"><value>تحسين Windows بأمان</value></data>
+  <data name="Page_Optimize_Subtitle" xml:space="preserve"><value>افحص نظامك لتحسينات آمنة (بدون إزالة تطبيقات النظام). راجع النتيجة والتغييرات المخططة، ثم طبّق ما تريد فقط. تُسجَّل جميع الإجراءات ويمكن التراجع عنها من المتقدم.</value></data>
+  <data name="Page_SystemControl_Title" xml:space="preserve"><value>التحكم في النظام</value></data>
+  <data name="Page_SystemControl_Subtitle" xml:space="preserve"><value>منع Windows من عرض الاقتراحات والإعلانات والمحتوى الاستهلاكي. تستخدم معظم المفاتيح سجل المستخدم الحالي عند الإمكان؛ قد يتطلب بعض الخيارات صلاحيات المسؤول.</value></data>
+  <data name="Page_PerformanceCenter_Title" xml:space="preserve"><value>مركز الأداء</value></data>
+  <data name="Page_PerformanceCenter_Subtitle" xml:space="preserve"><value>إجراءات سريعة وأدوات تحليل وتحكم متقدم ومساعدي ضبط خارجيين. يظهر كل أداة مرة واحدة.</value></data>
+  <data name="Page_Advanced_Title" xml:space="preserve"><value>خيارات إضافية</value></data>
+  <data name="Page_Advanced_Subtitle" xml:space="preserve"><value>تراجع عن تغيير، احفظ إعدادات التطبيق أو حمّلها، وافتح أدوات Windows التي تساعد على اكتشاف المشاكل.</value></data>
+  <data name="Settings_Theme" xml:space="preserve"><value>فاتح أو داكن</value></data>
+  <data name="Settings_Theme_Description" xml:space="preserve"><value>اختر مظهراً فاتحاً أو داكناً للتطبيق.</value></data>
+  <data name="Settings_Theme_UseSystem" xml:space="preserve"><value>مثل Windows</value></data>
+  <data name="Settings_Theme_Light" xml:space="preserve"><value>فاتح</value></data>
+  <data name="Settings_Theme_Dark" xml:space="preserve"><value>داكن</value></data>
+  <data name="Settings_Theme_Note" xml:space="preserve"><value>يُفترض أن تُطبَّق تغييرات المظهر فوراً، وتُستخدم أيضاً عند التشغيل التالي.</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>اللغة</value></data>
+  <data name="Settings_Language_Description" xml:space="preserve"><value>اللغة التي يظهر بها التطبيق.</value></data>
+  <data name="Settings_Language_English" xml:space="preserve"><value>English</value></data>
+  <data name="Settings_Language_Arabic" xml:space="preserve"><value>العربية</value></data>
+  <data name="Settings_Language_Hebrew" xml:space="preserve"><value>עברית</value></data>
+  <data name="Settings_AppStatus" xml:space="preserve"><value>حالة التطبيق</value></data>
+  <data name="Status_SystemDetection" xml:space="preserve"><value>كشف النظام: نشط</value></data>
+  <data name="Status_CompatibilityChecks" xml:space="preserve"><value>فحوصات التوافق: نشطة</value></data>
+  <data name="Status_SafeTweaksPreview" xml:space="preserve"><value>التعديلات الآمنة: معاينة فقط في النسخة المعبأة</value></data>
+  <data name="Settings_AppInfo" xml:space="preserve"><value>معلومات التطبيق</value></data>
+  <data name="Settings_AppName" xml:space="preserve"><value>اسم التطبيق: WinTweaker</value></data>
+  <data name="Settings_BuildType" xml:space="preserve"><value>نوع البناء: معبأ</value></data>
+  <data name="Settings_TargetPurpose" xml:space="preserve"><value>الغرض: لوحة فحص النظام والأدوات الآمنة</value></data>
+  <data name="Settings_Appearance" xml:space="preserve"><value>اللغة والمظهر</value></data>
+  <data name="Settings_Appearance_Desc" xml:space="preserve"><value>تُطبَّق التغييرات فوراً.</value></data>
+  <data name="Settings_Behavior" xml:space="preserve"><value>طريقة عمل التطبيق</value></data>
+  <data name="Settings_Behavior_Desc" xml:space="preserve"><value>ما يفعله التطبيق عند فتحه وقبل أن يغيّر أي شيء.</value></data>
+  <data name="Settings_RememberLastPage" xml:space="preserve"><value>افتح آخر صفحة استخدمتها</value></data>
+  <data name="Settings_RememberLastPage_Desc" xml:space="preserve"><value>عند فتح التطبيق تظهر الصفحة التي كنت فيها آخر مرة.</value></data>
+  <data name="Settings_RequireConfirmation" xml:space="preserve"><value>اسألني قبل إجراء التغييرات</value></data>
+  <data name="Settings_RequireConfirmation_Desc" xml:space="preserve"><value>يسألك التطبيق «هل أنت متأكد؟» قبل إيقاف شيء أو تبديل وضع. إزالة التطبيقات وحذف الملفات تسألك دائماً أولاً.</value></data>
+  <data name="Settings_ShowSuccessToasts" xml:space="preserve"><value>أخبرني عند انتهاء أي إجراء</value></data>
+  <data name="Settings_ShowSuccessToasts_Desc" xml:space="preserve"><value>تظهر رسالة قصيرة بعد انتهاء الإجراء.</value></data>
+  <data name="Settings_PrivacyLogging" xml:space="preserve"><value>سجل التغييرات</value></data>
+  <data name="Settings_PrivacyLogging_Desc" xml:space="preserve"><value>يستطيع التطبيق حفظ قائمة بسيطة بما غيّره لتراجعها لاحقاً. تبقى القائمة على هذا الجهاز ولا تُرسل إلى أي مكان.</value></data>
+  <data name="Settings_EnableActivityLog" xml:space="preserve"><value>احتفظ بسجل للتغييرات التي يجريها التطبيق</value></data>
+  <data name="Settings_EnableActivityLog_Desc" xml:space="preserve"><value>تسجيل إجراءات التعديل (إزالة التطبيقات، الأداء، التحكم، التحسين) في ملف.</value></data>
+  <data name="Settings_LogRetention" xml:space="preserve"><value>مدة الاحتفاظ بالسجل</value></data>
+  <data name="Settings_LogRetention_7" xml:space="preserve"><value>7 أيام</value></data>
+  <data name="Settings_LogRetention_30" xml:space="preserve"><value>30 يوماً</value></data>
+  <data name="Settings_LogRetention_Forever" xml:space="preserve"><value>دائماً</value></data>
+  <data name="Btn_OpenLogsFolder" xml:space="preserve"><value>فتح مجلد السجل</value></data>
+  <data name="Settings_Safety" xml:space="preserve"><value>الأمان</value></data>
+  <data name="Settings_Safety_Desc" xml:space="preserve"><value>قبل التغييرات الحساسة يطلب التطبيق من Windows حفظ نقطة استعادة، لتتمكن من التراجع إذا حدثت مشكلة. يمكنك أيضاً إنشاء واحدة الآن بنفسك.</value></data>
+  <data name="Btn_CreateRestorePointNow" xml:space="preserve"><value>إنشاء نقطة استعادة الآن</value></data>
+  <data name="Msg_RestorePointCreated" xml:space="preserve"><value>تم إنشاء نقطة الاستعادة</value></data>
+  <data name="Msg_RestorePointFailed" xml:space="preserve"><value>شغّل التطبيق كمسؤول وتأكد من تفعيل «حماية النظام» للقرص C: في Windows، ثم حاول مرة أخرى.</value></data>
+  <data name="Settings_About" xml:space="preserve"><value>حول التطبيق</value></data>
+  <data name="Settings_About_Desc" xml:space="preserve"><value>إصدار التطبيق، وملخص قصير عن هذا الجهاز يمكنك لصقه في رسالة عند طلب المساعدة.</value></data>
+  <data name="Settings_AppVersion_Format" xml:space="preserve"><value>الإصدار: {0}</value></data>
+  <data name="Btn_CopyDiagnostics" xml:space="preserve"><value>نسخ ملخص الجهاز</value></data>
+  <data name="Settings_FontSize" xml:space="preserve"><value>حجم النص</value></data>
+  <data name="Settings_FontSize_Description" xml:space="preserve"><value>اجعل النص في التطبيق أصغر أو أكبر.</value></data>
+  <data name="Settings_FontSize_Small" xml:space="preserve"><value>صغير</value></data>
+  <data name="Settings_FontSize_Normal" xml:space="preserve"><value>عادي</value></data>
+  <data name="Settings_FontSize_Large" xml:space="preserve"><value>كبير</value></data>
+  <data name="Card_LivePerformanceMonitor" xml:space="preserve"><value>مراقب الأداء المباشر</value></data>
+  <data name="Card_LivePerformanceMonitor_Desc" xml:space="preserve"><value>عرض مباشر لاستخدام CPU وGPU والذاكرة والشبكة والتخزين. يتحدث كل ثانية.</value></data>
+  <data name="Card_Load" xml:space="preserve"><value>الحمل</value></data>
+  <data name="Card_CPU" xml:space="preserve"><value>المعالج</value></data>
+  <data name="Card_GPU" xml:space="preserve"><value>معالج الرسوم</value></data>
+  <data name="Card_RAM" xml:space="preserve"><value>الذاكرة العشوائية</value></data>
+  <data name="Card_Network" xml:space="preserve"><value>الشبكة</value></data>
+  <data name="Card_Storage" xml:space="preserve"><value>التخزين</value></data>
+  <data name="Card_Temperature" xml:space="preserve"><value>درجة الحرارة</value></data>
+  <data name="Card_Clock" xml:space="preserve"><value>الساعة</value></data>
+  <data name="Card_Fan" xml:space="preserve"><value>المروحة</value></data>
+  <data name="Status_Unavailable" xml:space="preserve"><value>غير متاح على هذا الجهاز</value></data>
+  <data name="Card_RamUsed" xml:space="preserve"><value>المستخدم: - / -</value></data>
+  <data name="Card_NetworkDown" xml:space="preserve"><value>↓ -</value></data>
+  <data name="Card_NetworkUp" xml:space="preserve"><value>↑ -</value></data>
+  <data name="Card_TopApp" xml:space="preserve"><value>أعلى تطبيق: -</value></data>
+  <data name="Card_SystemSummary" xml:space="preserve"><value>ملخص النظام</value></data>
+  <data name="Card_CompatibilitySummary" xml:space="preserve"><value>ملخص التوافق</value></data>
+  <data name="Card_FeatureState" xml:space="preserve"><value>حالة الميزة الحالية</value></data>
+  <data name="Status_OS" xml:space="preserve"><value>نظام التشغيل: غير معروف</value></data>
+  <data name="Status_CPU" xml:space="preserve"><value>المعالج: غير معروف</value></data>
+  <data name="Status_Memory" xml:space="preserve"><value>الذاكرة: غير معروف</value></data>
+  <data name="Status_Cores" xml:space="preserve"><value>النوى: غير معروف</value></data>
+  <data name="Status_Drives" xml:space="preserve"><value>الأقراص: غير معروف</value></data>
+  <data name="Status_TPM" xml:space="preserve"><value>TPM: غير معروف</value></data>
+  <data name="Status_SecureBoot" xml:space="preserve"><value>التشغيل الآمن: غير معروف</value></data>
+  <data name="Status_UefiBoot" xml:space="preserve"><value>التشغيل UEFI: غير معروف</value></data>
+  <data name="Status_TotalChecks" xml:space="preserve"><value>إجمالي الفحوصات: غير معروف</value></data>
+  <data name="Status_Passed" xml:space="preserve"><value>نجح: غير معروف</value></data>
+  <data name="Status_Warning" xml:space="preserve"><value>تحذير: غير معروف</value></data>
+  <data name="Status_Failed" xml:space="preserve"><value>فشل: غير معروف</value></data>
+  <data name="Page_SystemInfo_OSName" xml:space="preserve"><value>إصدار Windows</value></data>
+  <data name="Page_SystemInfo_OSVersion" xml:space="preserve"><value>مستوى التحديث</value></data>
+  <data name="Page_SystemInfo_OSProductName" xml:space="preserve"><value>النسخة</value></data>
+  <data name="Page_SystemInfo_CPUName" xml:space="preserve"><value>المعالج</value></data>
+  <data name="Page_SystemInfo_CPUVendor" xml:space="preserve"><value>الشركة المصنّعة للمعالج</value></data>
+  <data name="Page_SystemInfo_LogicalCores" xml:space="preserve"><value>الخيوط (Threads)</value></data>
+  <data name="Page_SystemInfo_PhysicalCores" xml:space="preserve"><value>الأنوية</value></data>
+  <data name="Page_SystemInfo_TotalMemory" xml:space="preserve"><value>الذاكرة (RAM)</value></data>
+  <data name="Page_SystemInfo_SystemDriveTotal" xml:space="preserve"><value>حجم قرص Windows</value></data>
+  <data name="Page_SystemInfo_SystemDriveFree" xml:space="preserve"><value>المساحة المتاحة في قرص Windows</value></data>
+  <data name="Page_SystemInfo_TPMPresent" xml:space="preserve"><value>شريحة الأمان (TPM)</value></data>
+  <data name="Page_SystemInfo_TPMVersion" xml:space="preserve"><value>إصدار TPM:</value></data>
+  <data name="Page_SystemInfo_SecureBoot" xml:space="preserve"><value>الإقلاع الآمن (Secure Boot)</value></data>
+  <data name="Page_SystemInfo_UefiBoot" xml:space="preserve"><value>نظام بدء التشغيل</value></data>
+  <data name="Page_SystemInfo_Drives" xml:space="preserve"><value>الأقراص</value></data>
+  <data name="Msg_NoDrivesDetected" xml:space="preserve"><value>لم يُعثر على أقراص.</value></data>
+  <data name="Msg_LimitedAccess" xml:space="preserve"><value>وصول محدود</value></data>
+  <data name="Msg_LimitedAccess_Detail" xml:space="preserve"><value>تعذّر تطبيق تغييرات السجل. شغّل التطبيق بصلاحيات عادية أو تحقق من بيئتك.</value></data>
+  <data name="Card_ExplorerVisibility" xml:space="preserve"><value>رؤية عارض الملفات</value></data>
+  <data name="Card_ExplorerVisibility_Desc" xml:space="preserve"><value>التحكم في ما يعرضه عارض الملفات: امتدادات الملفات والعناصر المخفية وملفات النظام المحمية.</value></data>
+  <data name="Card_ShowFileExtensions" xml:space="preserve"><value>إظهار امتدادات الملفات</value></data>
+  <data name="Card_ShowFileExtensions_Desc" xml:space="preserve"><value>عرض الامتداد (مثل .txt، .pdf) في أسماء الملفات.</value></data>
+  <data name="Card_ShowHiddenFiles" xml:space="preserve"><value>إظهار الملفات والمجلدات المخفية</value></data>
+  <data name="Card_ShowHiddenFiles_Desc" xml:space="preserve"><value>إظهار الملفات والمجلدات المعلمة كمخفية (وليس ملفات نظام محمية).</value></data>
+  <data name="Card_ShowProtectedOs" xml:space="preserve"><value>إظهار ملفات النظام المحمية</value></data>
+  <data name="Card_ShowProtectedOs_Desc" xml:space="preserve"><value>إظهار ملفات النظام الحرجة (استخدم بحذر).</value></data>
+  <data name="Card_ExplorerBehavior" xml:space="preserve"><value>سلوك عارض الملفات</value></data>
+  <data name="Card_ExplorerBehavior_Desc" xml:space="preserve"><value>كيف يفتح عارض الملفات ويعرض: المجلد الافتراضي وشريط العنوان ومربعات الاختيار والوصول السريع.</value></data>
+  <data name="Card_OpenToThisPc" xml:space="preserve"><value>فتح عارض الملفات إلى هذا الجهاز</value></data>
+  <data name="Card_OpenToThisPc_Desc" xml:space="preserve"><value>بدء عارض الملفات في "هذا الجهاز" بدلاً من الوصول السريع.</value></data>
+  <data name="Card_FullPathTitleBar" xml:space="preserve"><value>إظهار المسار الكامل في شريط العنوان</value></data>
+  <data name="Card_FullPathTitleBar_Desc" xml:space="preserve"><value>عرض المسار الكامل للمجلد في شريط عنوان Explorer.</value></data>
+  <data name="Card_ItemCheckBoxes" xml:space="preserve"><value>إظهار مربعات اختيار العناصر</value></data>
+  <data name="Card_ItemCheckBoxes_Desc" xml:space="preserve"><value>إظهار مربعات اختيار بجانب العناصر للتحديد المتعدد.</value></data>
+  <data name="Card_CompactMode" xml:space="preserve"><value>استخدام الوضع المدمج (Windows 11)</value></data>
+  <data name="Card_CompactMode_Desc" xml:space="preserve"><value>يعرض عناصر أكثر في كل صف في عارض الملفات مع مسافات أقل. متوفر في Windows 11 فقط. لا يحذف أو ينقل أي ملفات. قد يُطبَّق التغيير بعد إعادة فتح عارض الملفات.</value></data>
+  <data name="Card_ShowRecentQuickAccess" xml:space="preserve"><value>إظهار الملفات المستخدمة مؤخراً في الوصول السريع</value></data>
+  <data name="Card_ShowRecentQuickAccess_Desc" xml:space="preserve"><value>إظهار الملفات المفتوحة مؤخراً في الوصول السريع.</value></data>
+  <data name="Card_ShowFrequentQuickAccess" xml:space="preserve"><value>إظهار المجلدات المستخدمة بكثرة في الوصول السريع</value></data>
+  <data name="Card_ShowFrequentQuickAccess_Desc" xml:space="preserve"><value>إظهار المجلدات المفتوحة بكثرة في الوصول السريع.</value></data>
+  <data name="Card_AdvancedSafe" xml:space="preserve"><value>متقدم لكن آمن</value></data>
+  <data name="Card_AdvancedSafe_Desc" xml:space="preserve"><value>قائمة السياق ومظهر الاختصار وإعادة تشغيل Explorer. بعض الخيارات تتطلب إعادة تشغيل Explorer لتفعيلها.</value></data>
+  <data name="Card_ClassicContextMenu" xml:space="preserve"><value>قائمة النقر بالزر الأيمن الكلاسيكية (Windows 11)</value></data>
+  <data name="Card_ClassicContextMenu_Desc" xml:space="preserve"><value>تعرض قائمة النقر بالزر الأيمن الكاملة كما في Windows 10 (نسخ، لصق، إعادة تسمية، وغيرها في قائمة واحدة). يؤثر فقط على القائمة عند النقر بالزر الأيمن في عارض الملفات أو على سطح المكتب. لا يزيل أو يثبت تطبيقات. قد تحتاج إلى إعادة تشغيل عارض الملفات لتفعيل التغيير.</value></data>
+  <data name="Card_DisableShortcutArrow" xml:space="preserve"><value>سهم الاختصار (إزالة أو إظهار)</value></data>
+  <data name="Card_DisableShortcutArrow_Desc" xml:space="preserve"><value>اختر إن كانت أيقونات الاختصارات تعرض شارة السهم الصغير. إزالته تجعل الاختصارات تبدو كأيقونات عادية. لا يؤثر على ملفاتك أو مجلداتك، فقط مظهر الأيقونات. أعد تشغيل عارض الملفات أو سجّل الخروج لرؤية التغيير.</value></data>
+  <data name="Card_DisableShortcutSuffix" xml:space="preserve"><value>"- Shortcut" على الاختصارات الجديدة</value></data>
+  <data name="Card_DisableShortcutSuffix_Desc" xml:space="preserve"><value>عند التفعيل (بدون لاحقة)، الاختصارات الجديدة التي تنشئها لن تُضاف لها " - Shortcut" في الاسم. الاختصارات الحالية لا تُعاد تسميتها. يؤثر فقط على الاختصارات الجديدة من الآن.</value></data>
+  <data name="Card_RestartExplorer" xml:space="preserve"><value>إعادة تشغيل عارض الملفات</value></data>
+  <data name="Card_RestartExplorer_Desc" xml:space="preserve"><value>إعادة تشغيل عارض الملفات حتى تدخل تغييرات القائمة والأيقونات وغيرها حيز التنفيذ. سيتحدّث سطح المكتب وشريط المهام لفترة وجيزة. الملفات والمجلدات المفتوحة لا تُغلق.</value></data>
+  <data name="Btn_Enable" xml:space="preserve"><value>تفعيل</value></data>
+  <data name="Btn_Disable" xml:space="preserve"><value>تعطيل</value></data>
+  <data name="Btn_EnableNoSuffix" xml:space="preserve"><value>عدم إضافة " - Shortcut"</value></data>
+  <data name="Btn_DisableAddSuffix" xml:space="preserve"><value>إضافة " - Shortcut" مرة أخرى</value></data>
+  <data name="Btn_EnableRemoveArrow" xml:space="preserve"><value>إزالة السهم</value></data>
+  <data name="Btn_DisableShowArrow" xml:space="preserve"><value>إظهار السهم</value></data>
+  <data name="Btn_RestartExplorer" xml:space="preserve"><value>إعادة تشغيل عارض الملفات</value></data>
+  <data name="Btn_RefreshStates" xml:space="preserve"><value>تحديث الحالات</value></data>
+  <data name="Status_Loading" xml:space="preserve"><value>جارٍ التحميل...</value></data>
+  <data name="Msg_SomeChangesApply" xml:space="preserve"><value>بعض التغييرات تُطبَّق بعد إعادة فتح عارض الملفات أو استخدام زر "إعادة تشغيل عارض الملفات" أدناه.</value></data>
+  <data name="Msg_FailedToApply" xml:space="preserve"><value>تعذّر تطبيق التغيير.</value></data>
+  <data name="Msg_FailedRestartExplorerFormat" xml:space="preserve"><value>تعذّر إعادة تشغيل عارض الملفات: {0}</value></data>
+  <data name="Status_ClassicMenuOn" xml:space="preserve"><value>القائمة الكلاسيكية مفعّلة. أعد تشغيل عارض الملفات لتفعيلها.</value></data>
+  <data name="Status_ClassicMenuOff" xml:space="preserve"><value>قائمة Windows 11 المبسطة مفعّلة.</value></data>
+  <data name="Status_ShortcutArrowRemoved" xml:space="preserve"><value>السهم مُزال. أعد تشغيل عارض الملفات أو سجّل الخروج لرؤية التغيير.</value></data>
+  <data name="Status_ShortcutArrowShown" xml:space="preserve"><value>السهم يظهر على أيقونات الاختصارات.</value></data>
+  <data name="Status_ShortcutSuffixOff" xml:space="preserve"><value>الاختصارات الجديدة لن تحصل على " - Shortcut" في الاسم.</value></data>
+  <data name="Status_ShortcutSuffixOn" xml:space="preserve"><value>الاختصارات الجديدة ستحصل على " - Shortcut" في الاسم.</value></data>
+  <data name="Status_CompactModeOn" xml:space="preserve"><value>الوضع المدمج مفعّل.</value></data>
+  <data name="Status_CompactModeOff" xml:space="preserve"><value>الوضع المدمج معطّل.</value></data>
+  <data name="Status_CompactModeNotSet" xml:space="preserve"><value>غير مضبوط (Windows 11 فقط).</value></data>
+  <data name="Msg_ClassicMenuEnabledRestart" xml:space="preserve"><value>القائمة الكلاسيكية مفعّلة. أعد تشغيل عارض الملفات لتفعيل التغيير.</value></data>
+  <data name="Msg_ClassicMenuDisabledRestart" xml:space="preserve"><value>القائمة المبسطة مفعّلة. أعد تشغيل عارض الملفات لتفعيل التغيير.</value></data>
+  <data name="Msg_ArrowRemovedRestart" xml:space="preserve"><value>تمت إزالة السهم. أعد تشغيل عارض الملفات أو سجّل الخروج لرؤية التغيير.</value></data>
+  <data name="Msg_ArrowRestoredRestart" xml:space="preserve"><value>تمت استعادة السهم. أعد تشغيل عارض الملفات أو سجّل الخروج لرؤية التغيير.</value></data>
+  <data name="Msg_ShortcutArrowAlreadyShown" xml:space="preserve"><value>السهم مُظهر بالفعل.</value></data>
+  <data name="Msg_ShortcutArrowRestoreFail" xml:space="preserve"><value>السهم مُظهر بالفعل أو تعذّر الاستعادة.</value></data>
+  <data name="Msg_SuffixDisabledDone" xml:space="preserve"><value>الاختصارات الجديدة لن تحصل على " - Shortcut" في الاسم.</value></data>
+  <data name="Msg_SuffixEnabledDone" xml:space="preserve"><value>الاختصارات الجديدة ستحصل على " - Shortcut" في الاسم مرة أخرى.</value></data>
+  <data name="Msg_SuffixAlreadyEnabled" xml:space="preserve"><value>" - Shortcut" مُضاف بالفعل للاختصارات الجديدة.</value></data>
+  <data name="Msg_SuffixRestoreFail" xml:space="preserve"><value>الإعداد الافتراضي بالفعل أو تعذّر الاستعادة.</value></data>
+  <data name="Msg_RestartingExplorer" xml:space="preserve"><value>جاري إعادة تشغيل عارض الملفات…</value></data>
+  <data name="Msg_ExplorerRestarted" xml:space="preserve"><value>تمت إعادة تشغيل عارض الملفات.</value></data>
+  <data name="Card_QuickProfiles" xml:space="preserve"><value>اختيارات سريعة</value></data>
+  <data name="Card_QuickProfiles_Desc" xml:space="preserve"><value>دع التطبيق يضع العلامات على مجموعة من التطبيقات بدلاً منك. هذا يضع العلامات فقط، ويمكنك مراجعة القائمة قبل إزالة أي شيء.</value></data>
+  <data name="Btn_OneClickSafeDebloat" xml:space="preserve"><value>تحديد الآمنة فقط</value></data>
+  <data name="Btn_GamingProfile" xml:space="preserve"><value>تحديد الآمنة + Xbox و Teams</value></data>
+  <data name="Btn_MinimalProfile" xml:space="preserve"><value>تحديد كل ما يمكن إزالته</value></data>
+  <data name="Card_AppList" xml:space="preserve"><value>التطبيقات على هذا الجهاز</value></data>
+  <data name="Card_AppList_Desc" xml:space="preserve"><value>ضع علامة على التطبيقات التي تريد إزالتها. ضع المؤشر على الاسم لترى اسمه التقني.</value></data>
+  <data name="Btn_RefreshList" xml:space="preserve"><value>تحديث القائمة</value></data>
+  <data name="Placeholder_SearchApp" xml:space="preserve"><value>ابحث عن تطبيق...</value></data>
+  <data name="Filter_StoreAppsOnly" xml:space="preserve"><value>التطبيقات العادية</value></data>
+  <data name="Filter_SystemComponents" xml:space="preserve"><value>أجزاء من Windows</value></data>
+  <data name="Filter_HiddenPackages" xml:space="preserve"><value>العناصر المخفية</value></data>
+  <data name="Filter_ShowOnlySelected" xml:space="preserve"><value>التطبيقات التي حددتها</value></data>
+  <data name="Col_AppName" xml:space="preserve"><value>التطبيق</value></data>
+  <data name="Col_PackageFamilyName" xml:space="preserve"><value>اسم عائلة الحزمة</value></data>
+  <data name="Col_Publisher" xml:space="preserve"><value>الشركة المنتجة</value></data>
+  <data name="Col_Size" xml:space="preserve"><value>الحجم</value></data>
+  <data name="Col_Category" xml:space="preserve"><value>النصيحة</value></data>
+  <data name="Btn_RemoveCurrentUser" xml:space="preserve"><value>إزالة من حسابي</value></data>
+  <data name="Btn_RemoveAllUsers" xml:space="preserve"><value>إزالة من كل حسابات الجهاز</value></data>
+  <data name="Btn_PreventReinstall" xml:space="preserve"><value>عدم إضافة هذه التطبيقات للحسابات الجديدة</value></data>
+  <data name="Btn_ExportSelection" xml:space="preserve"><value>حفظ قائمة المحدَّد في ملف</value></data>
+  <data name="Btn_RestoreRemoved" xml:space="preserve"><value>استعادة التطبيقات المُزالة</value></data>
+  <data name="Msg_SafetyNeverRemove" xml:space="preserve"><value>تطبيقات يجب إبقاؤها</value></data>
+  <data name="Msg_DoNotRemove" xml:space="preserve"><value>لا تُزِل: </value></data>
+  <data name="Msg_DoNotRemove_Detail" xml:space="preserve"><value>أبقِ Microsoft Edge و WebView2 ومتجر Microsoft وأمان Windows. بدونها قد يتوقف Windows عن التحديث وقد تتعطل تطبيقات أخرى. هذه الصفحة لا تزيلها أبداً.</value></data>
+  <data name="Card_RecommendedProfiles" xml:space="preserve"><value>الملفات الشخصية الموصى بها</value></data>
+  <data name="Card_RecommendedProfiles_Desc" xml:space="preserve"><value>إعدادات مسبقة بنقرة واحدة للمتوازن أو أقصى أداء أو توفير البطارية. استعد الافتراضي للعودة لإعدادات Windows.</value></data>
+  <data name="Btn_Recommended" xml:space="preserve"><value>موصى به</value></data>
+  <data name="Btn_MaxPerformance" xml:space="preserve"><value>أقصى أداء</value></data>
+  <data name="Btn_LaptopBatterySaver" xml:space="preserve"><value>توفير بطارية الحاسوب المحمول</value></data>
+  <data name="Btn_RestoreDefaults" xml:space="preserve"><value>استعادة الافتراضي</value></data>
+  <data name="Card_StartupBackground" xml:space="preserve"><value>بدء التشغيل والخلفية</value></data>
+  <data name="Card_StartupBackground_Desc" xml:space="preserve"><value>إدارة التطبيقات التي تعمل عند البدء وتحديد النشاط في الخلفية.</value></data>
+  <data name="Card_StartupApps" xml:space="preserve"><value>تطبيقات بدء التشغيل</value></data>
+  <data name="Card_StartupApps_Desc" xml:space="preserve"><value>عرض وتعطيل التطبيقات التي تعمل عند تسجيل الدخول.</value></data>
+  <data name="Btn_OpenStartupAppsManager" xml:space="preserve"><value>فتح مدير تطبيقات بدء التشغيل</value></data>
+  <data name="Card_DisableBackgroundApps" xml:space="preserve"><value>تعطيل التطبيقات في الخلفية</value></data>
+  <data name="Card_DisableBackgroundApps_Desc" xml:space="preserve"><value>تقييد تشغيل التطبيقات في الخلفية (سياسة أو لكل تطبيق).</value></data>
+  <data name="Toggle_On" xml:space="preserve"><value>تشغيل</value></data>
+  <data name="Toggle_Off" xml:space="preserve"><value>إيقاف</value></data>
+  <data name="Card_UIPerformance" xml:space="preserve"><value>أداء الواجهة</value></data>
+  <data name="Card_UIPerformance_Desc" xml:space="preserve"><value>تقليل الشفافية والحركات والتأثيرات البصرية لمظهر أسرع.</value></data>
+  <data name="Card_DisableTransparency" xml:space="preserve"><value>تعطيل الشفافية</value></data>
+  <data name="Card_DisableTransparency_Desc" xml:space="preserve"><value>إيقاف الأكريليك والشفافية في أشرطة العنوان والقوائم.</value></data>
+  <data name="Card_DisableAnimations" xml:space="preserve"><value>تعطيل الحركات</value></data>
+  <data name="Card_DisableAnimations_Desc" xml:space="preserve"><value>إيقاف حركات النوافذ والقوائم.</value></data>
+  <data name="Card_ReduceVisualEffects" xml:space="preserve"><value>تقليل التأثيرات البصرية</value></data>
+  <data name="Card_ReduceVisualEffects_Desc" xml:space="preserve"><value>أفضل أداء: تقليل الظلال والحركات والتأثيرات الأخرى.</value></data>
+  <data name="Card_SystemPerformance" xml:space="preserve"><value>أداء النظام</value></data>
+  <data name="Card_SystemPerformance_Desc" xml:space="preserve"><value>تحسين التسليم وفهرسة البحث والسكون والبدء السريع.</value></data>
+  <data name="Card_DeliveryOptimization" xml:space="preserve"><value>تحسين التسليم</value></data>
+  <data name="Card_DeliveryOptimization_Desc" xml:space="preserve"><value>السماح لـ Windows Update بالتنزيل من أجهزة أخرى (إيقاف = محلي فقط).</value></data>
+  <data name="Card_SearchIndexing" xml:space="preserve"><value>فهرسة البحث (مخفضة)</value></data>
+  <data name="Card_SearchIndexing_Desc" xml:space="preserve"><value>استخدام فهرسة مخفضة/أساسية لتقليل استخدام CPU والقرص.</value></data>
+  <data name="Toggle_Reduced" xml:space="preserve"><value>مخفض</value></data>
+  <data name="Toggle_Normal" xml:space="preserve"><value>عادي</value></data>
+  <data name="Card_Hibernate" xml:space="preserve"><value>السكون</value></data>
+  <data name="Card_Hibernate_Desc" xml:space="preserve"><value>تفعيل أو تعطيل السكون (يحفظ الذاكرة على القرص عند النوم).</value></data>
+  <data name="Card_FastStartup" xml:space="preserve"><value>البدء السريع</value></data>
+  <data name="Card_FastStartup_Desc" xml:space="preserve"><value>إيقاف تشغيل هجين للتمهيد الأسرع (يحافظ على النواة في السكون).</value></data>
+  <data name="Card_Cleanup" xml:space="preserve"><value>تنظيف</value></data>
+  <data name="Card_Cleanup_Desc" xml:space="preserve"><value>مسح الملفات المؤقتة والذاكرة المؤقتة لتحرير مساحة القرص.</value></data>
+  <data name="Card_TempFiles" xml:space="preserve"><value>الملفات المؤقتة</value></data>
+  <data name="Card_TempFiles_Desc" xml:space="preserve"><value>حذف مجلدات temp للمستخدم والنظام (آمن).</value></data>
+  <data name="Btn_CleanTempFiles" xml:space="preserve"><value>تنظيف الملفات المؤقتة</value></data>
+  <data name="Card_Caches" xml:space="preserve"><value>الذاكرة المؤقتة</value></data>
+  <data name="Card_Caches_Desc" xml:space="preserve"><value>مسح مصغرات الرسوم وتحسين التسليم وذاكرة مؤقتة أخرى.</value></data>
+  <data name="Btn_ClearCaches" xml:space="preserve"><value>مسح الذاكرة المؤقتة</value></data>
+  <data name="Status_SpaceFreed" xml:space="preserve"><value>المساحة المحررة: —</value></data>
+  <data name="Msg_SpaceFreedTempCachesFormat" xml:space="preserve"><value>المساحة المحررة: {0} (مؤقت + ذاكرة مؤقتة)</value></data>
+  <data name="Msg_SpaceFreedCachesFormat" xml:space="preserve"><value>المساحة المحررة: {0} (ذاكرة مؤقتة)</value></data>
+  <data name="Msg_SpaceFreedError" xml:space="preserve"><value>المساحة المحررة: خطأ.</value></data>
+  <data name="Btn_ScanNow" xml:space="preserve"><value>فحص الآن</value></data>
+  <data name="Card_Score" xml:space="preserve"><value>النقاط</value></data>
+  <data name="Card_ScoreHint" xml:space="preserve"><value>شغّل فحصاً لمعرفة مدى تحسين نظامك (0–100).</value></data>
+  <data name="Card_Reasons" xml:space="preserve"><value>الأسباب</value></data>
+  <data name="Msg_NoIssuesFound" xml:space="preserve"><value>لم تُكتشف مشاكل — نظامك محسّن جيداً بالفعل.</value></data>
+  <data name="Card_PlannedChanges" xml:space="preserve"><value>التغييرات المخططة</value></data>
+  <data name="Card_PlannedChanges_Desc" xml:space="preserve"><value>ألغِ تحديد أي إجراء لا تريده. تُدرج فقط التغييرات الآمنة للمستخدم الحالي. ثم انقر تطبيق المحدد.</value></data>
+  <data name="Msg_NoOptimizationsSuggested" xml:space="preserve"><value>لم يُقترح تحسين آمن. إعداداتك محسّنة بالفعل.</value></data>
+  <data name="Btn_ApplySelected" xml:space="preserve"><value>تطبيق المحدد</value></data>
+  <data name="Msg_ScanComplete" xml:space="preserve"><value>اكتمل الفحص.</value></data>
+  <data name="Score_GoodShape_Message" xml:space="preserve"><value>النظام في حالة جيدة. يمكنك تطبيق التعديلات الاختيارية أدناه إن رغبت.</value></data>
+  <data name="Score_SomeOptimizations_Message" xml:space="preserve"><value>توجد تحسينات آمنة متاحة أدناه.</value></data>
+  <data name="Score_SeveralOptimizations_Message" xml:space="preserve"><value>يُوصى بعدة تحسينات لأداء وخصوصية أفضل.</value></data>
+  <data name="Reason_TransparencyEnabled" xml:space="preserve"><value>تأثيرات الشفافية مفعّلة.</value></data>
+  <data name="Reason_AnimationsEnabled" xml:space="preserve"><value>الحركات مفعّلة.</value></data>
+  <data name="Reason_VisualEffectsNotReduced" xml:space="preserve"><value>التأثيرات المرئية غير مخفّضة.</value></data>
+  <data name="Reason_AppSuggestionsEnabled" xml:space="preserve"><value>اقتراحات التطبيقات / المحتوى المدعوم مفعّلة.</value></data>
+  <data name="Reason_ConsumerExperienceEnabled" xml:space="preserve"><value>ميزات تجربة المستهلك مفعّلة.</value></data>
+  <data name="Reason_StartRecommendationsEnabled" xml:space="preserve"><value>توصيات قائمة ابدأ مفعّلة.</value></data>
+  <data name="Reason_SettingsSuggestionsEnabled" xml:space="preserve"><value>اقتراحات الإعدادات مفعّلة.</value></data>
+  <data name="Reason_LockScreenTipsEnabled" xml:space="preserve"><value>نصائح شاشة القفل مفعّلة.</value></data>
+  <data name="Reason_ReopenAppsEnabled" xml:space="preserve"><value>إعادة فتح التطبيقات عند تسجيل الدخول مفعّلة.</value></data>
+  <data name="Reason_WidgetsEnabled" xml:space="preserve"><value>الودجات مفعّلة.</value></data>
+  <data name="Reason_SuggestedContentEnabled" xml:space="preserve"><value>المحتوى المقترح في الإعدادات مفعّل.</value></data>
+  <data name="Reason_CopilotEnabled" xml:space="preserve"><value>Copilot / اقتراحات الذكاء الاصطناعي مفعّلة.</value></data>
+  <data name="Reason_StartupMany_Format" xml:space="preserve"><value>عناصر بدء كثيرة ({0}) — يُفضّل مراجعتها في صفحة الأداء أو البدء.</value></data>
+  <data name="Reason_StartupSeveral_Format" xml:space="preserve"><value>عدة عناصر بدء ({0}) — مراجعتها اختيارية.</value></data>
+  <data name="Planned_DisableTransparency" xml:space="preserve"><value>تعطيل تأثيرات الشفافية</value></data>
+  <data name="Planned_DisableAnimations" xml:space="preserve"><value>تعطيل الحركات</value></data>
+  <data name="Planned_ReduceVisualEffects" xml:space="preserve"><value>تقليل التأثيرات المرئية</value></data>
+  <data name="Planned_DisableAppSuggestions" xml:space="preserve"><value>تعطيل اقتراحات التطبيقات</value></data>
+  <data name="Planned_DisableConsumerExperience" xml:space="preserve"><value>تعطيل تجربة المستهلك</value></data>
+  <data name="Planned_DisableStartRecommendations" xml:space="preserve"><value>تعطيل توصيات قائمة ابدأ</value></data>
+  <data name="Planned_DisableSettingsSuggestions" xml:space="preserve"><value>تعطيل اقتراحات الإعدادات</value></data>
+  <data name="Planned_DisableLockScreenTips" xml:space="preserve"><value>تعطيل نصائح شاشة القفل</value></data>
+  <data name="Planned_DisableReopenApps" xml:space="preserve"><value>تعطيل إعادة فتح التطبيقات عند تسجيل الدخول</value></data>
+  <data name="Planned_DisableWidgets" xml:space="preserve"><value>تعطيل الودجات</value></data>
+  <data name="Planned_DisableSuggestedContent" xml:space="preserve"><value>تعطيل المحتوى المقترح</value></data>
+  <data name="Planned_DisableCopilot" xml:space="preserve"><value>تعطيل Copilot في شريط المهام</value></data>
+  <data name="Msg_NothingSelected" xml:space="preserve"><value>لم يُحدد شيء</value></data>
+  <data name="Msg_CheckOneAction" xml:space="preserve"><value>حدد إجراءاً آمناً واحداً على الأقل لتطبيقه.</value></data>
+  <data name="Msg_ApplySelectedConfirm_Title" xml:space="preserve"><value>تطبيق التحسينات المحددة؟</value></data>
+  <data name="Msg_ApplySelectedConfirm_Content_Format" xml:space="preserve"><value>سيتم تطبيق {0} تغيير(ات). سيتم نسخ الحالة احتياطياً ويمكنك التراجع من المتقدم.</value></data>
+  <data name="Btn_Apply" xml:space="preserve"><value>تطبيق</value></data>
+  <data name="Msg_Applied_Title" xml:space="preserve"><value>تم التطبيق</value></data>
+  <data name="Msg_Applied_Content_Format" xml:space="preserve"><value>تم تطبيق {0} تحسين(ات). يمكنك التراجع من المتقدم. السجل: {1}</value></data>
+  <data name="Msg_Error_Title" xml:space="preserve"><value>خطأ</value></data>
+  <data name="Msg_ApplyError_Format" xml:space="preserve"><value>تعذر تطبيق بعض التغييرات: {0}</value></data>
+  <data name="Btn_OK" xml:space="preserve"><value>موافق</value></data>
+  <data name="Btn_ApplyRecommended" xml:space="preserve"><value>تطبيق الموصى به</value></data>
+  <data name="Card_SuggestionsContent" xml:space="preserve"><value>الاقتراحات والمحتوى</value></data>
+  <data name="Card_SuggestionsContent_Desc" xml:space="preserve"><value>تقليل اقتراحات التطبيقات والمحتوى الرعائي والتوصيات في البدء والإعدادات.</value></data>
+  <data name="Card_DisableAppSuggestions" xml:space="preserve"><value>تعطيل اقتراحات التطبيقات / المحتوى الرعائي</value></data>
+  <data name="Card_DisableAppSuggestions_Desc" xml:space="preserve"><value>منع ظهور التطبيقات المقترحة والرعائية.</value></data>
+  <data name="Card_DisableConsumerExperience" xml:space="preserve"><value>تعطيل ميزات تجربة المستهلك</value></data>
+  <data name="Card_DisableConsumerExperience_Desc" xml:space="preserve"><value>تقليل المحتوى الترويجي والإرشادي.</value></data>
+  <data name="Card_DisableStartRecommendations" xml:space="preserve"><value>تعطيل توصيات قائمة البدء</value></data>
+  <data name="Card_DisableStartRecommendations_Desc" xml:space="preserve"><value>إخفاء قسم التوصيات والاقتراحات في البدء.</value></data>
+  <data name="Card_DisableSettingsSuggestions" xml:space="preserve"><value>تعطيل اقتراحات الإعدادات</value></data>
+  <data name="Card_DisableSettingsSuggestions_Desc" xml:space="preserve"><value>تقليل الإعدادات والنصائح المقترحة في الإعدادات.</value></data>
+  <data name="Card_DisableLockScreenTips" xml:space="preserve"><value>تعطيل نصائح/إعلانات شاشة القفل</value></data>
+  <data name="Card_DisableLockScreenTips_Desc" xml:space="preserve"><value>إيقاف النصائح والمحتوى الترويجي على شاشة القفل.</value></data>
+  <data name="Card_DisableSuggestedContent" xml:space="preserve"><value>تعطيل المحتوى المقترح في Explorer/البدء</value></data>
+  <data name="Card_DisableSuggestedContent_Desc" xml:space="preserve"><value>إخفاء مزود المزامنة والمحتوى المقترح في Explorer والبدء.</value></data>
+  <data name="Card_Behavior" xml:space="preserve"><value>السلوك</value></data>
+  <data name="Card_Behavior_Desc" xml:space="preserve"><value>إعادة فتح التطبيقات بعد إعادة التشغيل وودجات شريط المهام.</value></data>
+  <data name="Card_DisableReopenApps" xml:space="preserve"><value>تعطيل "إعادة فتح التطبيقات بعد إعادة التشغيل"</value></data>
+  <data name="Card_DisableReopenApps_Desc" xml:space="preserve"><value>منع Windows من إعادة فتح التطبيقات عند تسجيل الدخول مرة أخرى.</value></data>
+  <data name="Card_DisableWidgets" xml:space="preserve"><value>تعطيل الويدجات</value></data>
+  <data name="Card_DisableWidgets_Desc" xml:space="preserve"><value>إخفاء زر ولوحة الويدجات (Windows 11).</value></data>
+  <data name="Card_Copilot" xml:space="preserve"><value>Copilot</value></data>
+  <data name="Card_Copilot_Note" xml:space="preserve"><value>اختياري. متوفر على Windows 11 (23H2+). التعطيل يستخدم سياسة المستخدم الحالي؛ قد يلزم تسجيل الخروج أو إعادة التشغيل.</value></data>
+  <data name="Card_DisableCopilot" xml:space="preserve"><value>تعطيل Copilot</value></data>
+  <data name="Card_DisableCopilot_Desc" xml:space="preserve"><value>إيقاف Windows Copilot عبر السياسة (HKCU). قد يتطلب تسجيل الخروج.</value></data>
+  <data name="Card_QuickActions" xml:space="preserve"><value>إجراءات سريعة</value></data>
+  <data name="Card_QuickActions_Desc" xml:space="preserve"><value>إجراءات أداء بنقرة واحدة بإعدادات آمنة وتأكيدات.</value></data>
+  <data name="Card_PerformanceActions" xml:space="preserve"><value>إجراءات الأداء</value></data>
+  <data name="Card_PerformanceActions_Desc" xml:space="preserve"><value>تعيين خطط الطاقة وتنظيف الملفات المؤقتة وتقليم إدخالات البدء وإنهاء عمليات الخلفية الآمنة من مكان واحد.</value></data>
+  <data name="Btn_OpenPerformanceActions" xml:space="preserve"><value>فتح إجراءات الأداء</value></data>
+  <data name="Card_AnalysisTools" xml:space="preserve"><value>أدوات التحليل</value></data>
+  <data name="Card_AnalysisTools_Desc" xml:space="preserve"><value>أدوات للقراءة فقط تساعدك على فهم أين تذهب الموارد.</value></data>
+  <data name="Card_TempCleanup" xml:space="preserve"><value>تنظيف الملفات المؤقتة</value></data>
+  <data name="Card_TempCleanup_Desc" xml:space="preserve"><value>فحص وتنظيف الملفات المؤقتة الآمنة للمستخدم الحالي.</value></data>
+  <data name="Btn_OpenTempCleanup" xml:space="preserve"><value>فتح تنظيف الملفات المؤقتة</value></data>
+  <data name="Card_StartupAppsAnalyzer" xml:space="preserve"><value>محلل تطبيقات البدء</value></data>
+  <data name="Card_StartupAppsAnalyzer_Desc" xml:space="preserve"><value>فحص ومراجعة إدخالات البدء مع فئات وتوصيات واضحة.</value></data>
+  <data name="Btn_OpenStartupAppsAnalyzer" xml:space="preserve"><value>فتح محلل تطبيقات البدء</value></data>
+  <data name="Card_BackgroundProcessViewer" xml:space="preserve"><value>عارض عمليات الخلفية</value></data>
+  <data name="Card_BackgroundProcessViewer_Desc" xml:space="preserve"><value>عرض عمليات الخلفية قيد التشغيل مع فئات وتوصيات واضحة.</value></data>
+  <data name="Btn_OpenBackgroundProcessViewer" xml:space="preserve"><value>فتح عارض عمليات الخلفية</value></data>
+  <data name="Card_PowerPlanManager" xml:space="preserve"><value>مدير خطة الطاقة</value></data>
+  <data name="Card_PowerPlanManager_Desc" xml:space="preserve"><value>فحص خطط طاقة Windows والتبديل بأمان إلى الخطة النشطة.</value></data>
+  <data name="Btn_OpenPowerPlanManager" xml:space="preserve"><value>فتح مدير خطة الطاقة</value></data>
+  <data name="Card_AdvancedControl" xml:space="preserve"><value>التحكم المتقدم</value></data>
+  <data name="Card_AdvancedControl_Desc" xml:space="preserve"><value>تحكم أعمق في سلوك البدء وعمليات الخلفية والتطبيقات المثبتة.</value></data>
+  <data name="Card_StartupControl" xml:space="preserve"><value>التحكم في البدء</value></data>
+  <data name="Card_StartupControl_Desc" xml:space="preserve"><value>عرض متقدم لتفعيل وتعطيل واستعادة إدخالات البدء مع إرشادات الأمان.</value></data>
+  <data name="Btn_OpenStartupControl" xml:space="preserve"><value>فتح التحكم في البدء</value></data>
+  <data name="Card_BackgroundProcessActions" xml:space="preserve"><value>إجراءات عمليات الخلفية</value></data>
+  <data name="Card_BackgroundProcessActions_Desc" xml:space="preserve"><value>مراجعة وإنهاء عمليات الخلفية الاختيارية بأمان مع حماية مهام النظام والبرامج والأمان.</value></data>
+  <data name="Btn_OpenBackgroundProcessActions" xml:space="preserve"><value>فتح إجراءات عمليات الخلفية</value></data>
+  <data name="Card_DebloatManager" xml:space="preserve"><value>مدير إزالة التطبيقات</value></data>
+  <data name="Card_DebloatManager_Desc" xml:space="preserve"><value>إدارة تطبيقات UWP/المتجر والمثبتة: فحص وتصنيف وفتح برامج إلغاء التثبيت أو مجلدات التثبيت عند قرارك بالإزالة.</value></data>
+  <data name="Btn_OpenDebloatManager" xml:space="preserve"><value>فتح مدير إزالة التطبيقات</value></data>
+  <data name="Card_ExternalTuningHelp" xml:space="preserve"><value>مساعدة الضبط الخارجي</value></data>
+  <data name="Card_ExternalTuningHelp_Desc" xml:space="preserve"><value>استخدام أدوات البائع لضبط CPU/GPU. WinTweaker لا يطبّق رفع التردد مباشرة.</value></data>
+  <data name="Card_OverclockingHelper" xml:space="preserve"><value>مساعد رفع التردد</value></data>
+  <data name="Card_OverclockingHelper_Desc" xml:space="preserve"><value>عرض أدوات خارجية موصى بها حسب معالجك ومعالج الرسوم وبائع النظام.</value></data>
+  <data name="Btn_OpenOverclockingHelper" xml:space="preserve"><value>فتح مساعد رفع التردد</value></data>
+  <data name="Card_SafetyRecovery" xml:space="preserve"><value>التراجع والنسخ الاحتياطي</value></data>
+  <data name="Card_SafetyRecovery_Desc" xml:space="preserve"><value>تراجع عن آخر تغيير أجراه التطبيق، شاهد ما تم تغييره، أو احتفظ بنسخة من إعدادات التطبيق.</value></data>
+  <data name="Card_TweakSafety" xml:space="preserve"><value>أمان التعديلات</value></data>
+  <data name="Card_TweakSafety_Desc" xml:space="preserve"><value>التراجع عن آخر تغيير من إزالة التطبيقات أو الأداء أو التحكم في النظام. السجلات والنسخ الاحتياطية تحت %LocalAppData%\WinTweaker.</value></data>
+  <data name="Btn_UndoLastChange" xml:space="preserve"><value>التراجع عن آخر تغيير</value></data>
+  <data name="Msg_NoUndoAvailable" xml:space="preserve"><value>لا يوجد شيء للتراجع عنه حتى الآن.</value></data>
+  <data name="Msg_LastUndoInfo_Format" xml:space="preserve"><value>آخر تغيير — {0}: {1}</value></data>
+  <data name="Msg_Undoing" xml:space="preserve"><value>جارٍ التراجع...</value></data>
+  <data name="Msg_UndoCompleted" xml:space="preserve"><value>تم. جرى التراجع عن آخر تغيير.</value></data>
+  <data name="Msg_UndoNothing" xml:space="preserve"><value>لم يكن هناك شيء للتراجع عنه، أو تعذّر التراجع.</value></data>
+  <data name="Msg_UndoFailed" xml:space="preserve"><value>تعذّر التراجع عن التغيير.</value></data>
+  <data name="Btn_ViewChangeHistory" xml:space="preserve"><value>عرض ما تم تغييره</value></data>
+  <data name="Card_ChangeHistory" xml:space="preserve"><value>آخر التغييرات التي أجراها التطبيق</value></data>
+  <data name="Msg_NoChangeHistory" xml:space="preserve"><value>لم يغيّر التطبيق أي شيء حتى الآن.</value></data>
+  <data name="Btn_OpenBackupsFolder" xml:space="preserve"><value>فتح مجلد النسخ الاحتياطية</value></data>
+  <data name="Btn_ExportSettings" xml:space="preserve"><value>حفظ إعدادات التطبيق في ملف</value></data>
+  <data name="Btn_ImportSettings" xml:space="preserve"><value>تحميل إعدادات التطبيق من ملف</value></data>
+  <data name="Card_Diagnostics" xml:space="preserve"><value>أدوات Windows للمساعدة في اكتشاف المشاكل</value></data>
+  <data name="Card_Diagnostics_Desc" xml:space="preserve"><value>هذه الأدوات جزء من Windows. تعرض معلومات فقط، وفتحها آمن.</value></data>
+  <data name="Btn_OpenEventViewer" xml:space="preserve"><value>فتح قائمة أخطاء Windows</value></data>
+  <data name="Btn_OpenReliabilityMonitor" xml:space="preserve"><value>فتح سجل استقرار الجهاز</value></data>
+  <data name="Btn_OpenSystemInfo" xml:space="preserve"><value>فتح تفاصيل الجهاز الكاملة</value></data>
+  <data name="Btn_CopyDiagnosticReport" xml:space="preserve"><value>نسخ ملخص الجهاز</value></data>
+  <data name="Card_Maintenance" xml:space="preserve"><value>التنظيف وإعادة الضبط</value></data>
+  <data name="Card_Maintenance_Desc" xml:space="preserve"><value>احذف ملفات السجل الخاصة بالتطبيق، أو أعد كل إعدادات التطبيق إلى ما كانت عليه في البداية.</value></data>
+  <data name="Btn_ClearAppCache" xml:space="preserve"><value>حذف ملفات سجل التطبيق</value></data>
+  <data name="Btn_ResetToDefaults" xml:space="preserve"><value>إعادة ضبط إعدادات التطبيق</value></data>
+  <data name="Msg_ClearCache_Title" xml:space="preserve"><value>حذف ملفات سجل التطبيق</value></data>
+  <data name="Msg_ClearCache_Content" xml:space="preserve"><value>يحذف الملفات النصية التي دوّن فيها التطبيق ما غيّره. لن تتأثر نسخك الاحتياطية ولا ملفاتك الشخصية. لا يمكن التراجع عن هذا.</value></data>
+  <data name="Msg_ResetDefaults_Title" xml:space="preserve"><value>إعادة ضبط إعدادات التطبيق</value></data>
+  <data name="Msg_ResetDefaults_Content" xml:space="preserve"><value>يعيد إعدادات التطبيق نفسه إلى ما كانت عليه في البداية: اللغة الإنجليزية، المظهر مثل Windows، وحجم النص العادي. لن يتغير Windows نفسه.</value></data>
+  <data name="Msg_ImportSettings_Title" xml:space="preserve"><value>تم تحميل الإعدادات</value></data>
+  <data name="Msg_ImportSettings_Content" xml:space="preserve"><value>الإعدادات الموجودة في الملف مستخدمة الآن: اللغة والمظهر وحجم النص.</value></data>
+  <data name="Btn_Reset" xml:space="preserve"><value>إعادة الضبط</value></data>
+  <data name="Btn_Clear" xml:space="preserve"><value>حذف</value></data>
+  <data name="Btn_Back" xml:space="preserve"><value>رجوع</value></data>
+  <data name="Tip_Back" xml:space="preserve"><value>العودة إلى الصفحة السابقة</value></data>
+  <data name="Status_Idle" xml:space="preserve"><value>الحالة: بدون نشاط.</value></data>
+  <data name="Section_Filter" xml:space="preserve"><value>إظهار:</value></data>
+  <data name="Page_PerformanceActions_Title" xml:space="preserve"><value>إجراءات الأداء</value></data>
+  <data name="Page_PerformanceActions_Subtitle" xml:space="preserve"><value>تشغيل مجموعة صغيرة من الإجراءات الآمنة لتحسين الاستجابة دون المساس بمكونات النظام.</value></data>
+  <data name="Page_PerformanceActions_Note" xml:space="preserve"><value>كل إجراء يطلب تأكيداً ويستخدم قواعد محافظة. عمليات Windows والأمان والبرامج محمية دائماً.</value></data>
+  <data name="Card_SafePerformanceProfile" xml:space="preserve"><value>ملف أداء آمن</value></data>
+  <data name="Card_SafePerformanceProfile_Desc" xml:space="preserve"><value>حفظ أو تطبيق ملف آمن يتذكر خطة الطاقة وحالة البدء وضبط Explorer.</value></data>
+  <data name="Btn_SaveCurrentSafeProfile" xml:space="preserve"><value>حفظ الملف الآمن الحالي</value></data>
+  <data name="Btn_ApplySavedSafeProfile" xml:space="preserve"><value>تطبيق الملف الآمن المحفوظ</value></data>
+  <data name="Card_AutoApplyProfile" xml:space="preserve"><value>تطبيق الملف تلقائياً عند بدء WinTweaker</value></data>
+  <data name="Status_ProfileNoneSaved" xml:space="preserve"><value>حالة الملف: لا يوجد ملف محفوظ.</value></data>
+  <data name="Card_QuickSystemShortcuts" xml:space="preserve"><value>اختصارات النظام السريعة</value></data>
+  <data name="Card_QuickSystemShortcuts_Desc" xml:space="preserve"><value>فتح مواقع Windows المدمجة لإدارة البدء والتطبيقات المثبتة.</value></data>
+  <data name="Btn_OpenStartupFolder" xml:space="preserve"><value>فتح مجلد البدء</value></data>
+  <data name="Btn_OpenAppsAndFeatures" xml:space="preserve"><value>فتح التطبيقات والميزات</value></data>
+  <data name="Page_TempCleanup_Title" xml:space="preserve"><value>تحرير مساحة</value></data>
+  <data name="Page_TempCleanup_Subtitle" xml:space="preserve"><value>ابحث عن الملفات المتروكة التي لم يعد Windows وبرامجك بحاجة إليها واحذفها.</value></data>
+  <data name="Page_TempCleanup_Note" xml:space="preserve"><value>يُفحص فقط ما يخص حسابك من الملفات المتروكة. تُستثنى الملفات التي أُنشئت قبل قليل حتى لا تتأثر البرامج التي تعمل الآن. لا تُمس مستنداتك أو صورك أو تنزيلاتك أبداً.</value></data>
+  <data name="Btn_ScanTempFiles" xml:space="preserve"><value>افحص الآن</value></data>
+  <data name="Btn_CleanTempFilesPage" xml:space="preserve"><value>حذف الملفات المتروكة</value></data>
+  <data name="Btn_OpenTempFolder" xml:space="preserve"><value>اعرض لي مجلد الملفات المؤقتة</value></data>
+  <data name="Dialog_OpenTempFolder_Title" xml:space="preserve"><value>أي مجلد تريد فتحه؟</value></data>
+  <data name="TempFolder_UserTemp_Title" xml:space="preserve"><value>Temp المستخدم</value></data>
+  <data name="TempFolder_UserTemp_Desc" xml:space="preserve"><value>%TEMP% (الفعلي)</value></data>
+  <data name="TempFolder_LocalAppTemp_Title" xml:space="preserve"><value>Temp التطبيقات المحلية</value></data>
+  <data name="TempFolder_LocalAppTemp_Desc" xml:space="preserve"><value>%LOCALAPPDATA%\Temp</value></data>
+  <data name="TempFolder_SystemTemp_Title" xml:space="preserve"><value>Temp النظام</value></data>
+  <data name="TempFolder_SystemTemp_Desc" xml:space="preserve"><value>C:\Windows\Temp</value></data>
+  <data name="TempFolder_Prefetch_Title" xml:space="preserve"><value>Prefetch</value></data>
+  <data name="TempFolder_Prefetch_Desc" xml:space="preserve"><value>C:\Windows\Prefetch</value></data>
+  <data name="TempFolder_INetCache_Title" xml:space="preserve"><value>ملفات الإنترنت المؤقتة</value></data>
+  <data name="TempFolder_INetCache_Desc" xml:space="preserve"><value>INetCache</value></data>
+  <data name="Msg_OpenFolderFailed" xml:space="preserve"><value>تعذّر فتح المجلد</value></data>
+  <data name="Msg_OpenFolderFailed_Detail" xml:space="preserve"><value>المجلد: {0}
+
+التفاصيل: {1}</value></data>
+  <data name="Msg_NoTempFoldersFound" xml:space="preserve"><value>لم يُعثر على مجلد للملفات المؤقتة.</value></data>
+  <data name="Btn_Open" xml:space="preserve"><value>فتح</value></data>
+  <data name="Status_FilesFoldersSize" xml:space="preserve"><value>اضغط «افحص الآن» لتعرف كم مساحة يمكن تحريرها.</value></data>
+  <data name="Status_LastScan" xml:space="preserve"><value>آخر فحص: -</value></data>
+  <data name="Status_LastClean" xml:space="preserve"><value>آخر تنظيف: -</value></data>
+  <data name="Status_CleanDetails" xml:space="preserve"><value>تفاصيل التنظيف: -</value></data>
+  <data name="Page_StartupControl_Title" xml:space="preserve"><value>البرامج التي تبدأ مع تشغيل الجهاز</value></data>
+  <data name="Page_StartupControl_Subtitle" xml:space="preserve"><value>كلما قلّ عدد البرامج التي تبدأ تلقائياً، أصبح جهازك جاهزاً أسرع. أوقف ما لا تحتاجه، ويمكنك إعادة تشغيله في أي وقت.</value></data>
+  <data name="Page_StartupControl_Note" xml:space="preserve"><value>يمكن هنا تغيير البرامج التي تبدأ مع حسابك فقط. البقية معروضة للعلم.</value></data>
+  <data name="Btn_RefreshStartupItems" xml:space="preserve"><value>تحديث القائمة</value></data>
+  <data name="Btn_DisableSelected" xml:space="preserve"><value>أوقف البرامج المحددة</value></data>
+  <data name="Btn_RestoreSelected" xml:space="preserve"><value>أعد تشغيل البرامج المحددة</value></data>
+  <data name="Btn_SelectRecommendedOptional" xml:space="preserve"><value>حدد ما لا بأس بإيقافه</value></data>
+  <data name="Btn_ClearSelection" xml:space="preserve"><value>إلغاء كل العلامات</value></data>
+  <data name="Status_StartupSummary" xml:space="preserve"><value>المجموع: -، مفعّل: -، معطّل: -، قابل للتعديل: -، للقراءة فقط: -</value></data>
+  <data name="Status_LastRefresh" xml:space="preserve"><value>آخر تحديث: -</value></data>
+  <data name="Status_LastAction" xml:space="preserve"><value>آخر إجراء: -</value></data>
+  <data name="Filter_All" xml:space="preserve"><value>الكل</value></data>
+  <data name="Filter_Enabled" xml:space="preserve"><value>المفعّلة</value></data>
+  <data name="Filter_DisabledByWinTweaker" xml:space="preserve"><value>ما أوقفه هذا التطبيق</value></data>
+  <data name="Filter_CanDisable" xml:space="preserve"><value>يمكن تغييرها</value></data>
+  <data name="Filter_ReadOnly" xml:space="preserve"><value>للعرض فقط</value></data>
+  <data name="Filter_KeepEnabled" xml:space="preserve"><value>الأفضل إبقاؤها</value></data>
+  <data name="Filter_Optional" xml:space="preserve"><value>حسب رغبتك</value></data>
+  <data name="Filter_SafeToDisable" xml:space="preserve"><value>لا بأس بإيقافها</value></data>
+  <data name="Filter_ReviewCarefully" xml:space="preserve"><value>تحقق قبل التغيير</value></data>
+  <data name="Page_BackgroundProcessViewer_Title" xml:space="preserve"><value>عارض عمليات الخلفية</value></data>
+  <data name="Page_BackgroundProcessViewer_Subtitle" xml:space="preserve"><value>فحص العمليات الجارية مع تصنيفات وتوصيات واستخدام الذاكرة.</value></data>
+  <data name="Page_BackgroundProcessViewer_Note" xml:space="preserve"><value>هذه العرض للقراءة فقط. لإنهاء العمليات الاختيارية استخدم أداة إجراءات عمليات الخلفية.</value></data>
+  <data name="Btn_ScanRunningProcesses" xml:space="preserve"><value>فحص العمليات الجارية</value></data>
+  <data name="Status_ProcessesSummary" xml:space="preserve"><value>العمليات: -</value></data>
+  <data name="Status_LastProcessScan" xml:space="preserve"><value>آخر فحص عمليات: -</value></data>
+  <data name="Page_BackgroundProcessActions_Title" xml:space="preserve"><value>إجراءات عمليات الخلفية</value></data>
+  <data name="Page_BackgroundProcessActions_Subtitle" xml:space="preserve"><value>مراجعة عمليات الخلفية وإنهاء الاختيارية بأمان. عمليات Windows والأمان والبرامج محمية دائماً.</value></data>
+  <data name="Page_BackgroundProcessActions_Note" xml:space="preserve"><value>كل إجراء يستخدم حماية إضافية: العمليات المحمية لا تُنهى أبداً.</value></data>
+  <data name="Filter_SafeToEnd" xml:space="preserve"><value>آمن للإنهاء</value></data>
+  <data name="Filter_Protected" xml:space="preserve"><value>محمي</value></data>
+  <data name="Btn_RefreshProcesses" xml:space="preserve"><value>تحديث العمليات</value></data>
+  <data name="Btn_EndSelected" xml:space="preserve"><value>إنهاء المحدد</value></data>
+  <data name="Btn_SelectSafeOptional" xml:space="preserve"><value>تحديد الآمن/الاختياري</value></data>
+  <data name="Status_BackgroundSummary" xml:space="preserve"><value>المجموع: -، آمن للإنهاء: -، محمي: -، مراجعة: -، محدد: -</value></data>
+  <data name="Page_PowerPlanManager_Title" xml:space="preserve"><value>وضع الطاقة</value></data>
+  <data name="Page_PowerPlanManager_Subtitle" xml:space="preserve"><value>اختر هل يفضّل جهازك السرعة أم توفير الطاقة.</value></data>
+  <data name="Page_PowerPlanManager_Note" xml:space="preserve"><value>تغيير الوضع آمن، يعمل فوراً، ويمكن إرجاعه في أي وقت.</value></data>
+  <data name="Btn_RefreshPowerPlans" xml:space="preserve"><value>تحديث القائمة</value></data>
+  <data name="Status_PowerPlans" xml:space="preserve"><value>خطط الطاقة: -</value></data>
+  <data name="Status_LastRefreshTime" xml:space="preserve"><value>آخر تحديث: -</value></data>
+  <data name="Status_ActivePlan" xml:space="preserve"><value>الخطة النشطة: -</value></data>
+  <data name="PowerPlan_WhatIs_Title" xml:space="preserve"><value>ما هي خطة الطاقة؟</value></data>
+  <data name="PowerPlan_WhatIs_Body" xml:space="preserve"><value>خطة الطاقة تتحكم في كيفية إدارة Windows لسرعة المعالج ووقت إيقاف الشاشة والسكون وسياسات أخرى متعلقة بالطاقة. اختيار خطة مختلفة قد يحسّن الأداء أو يقلل الحرارة وضجيج المروحة أو يطيل عمر البطارية.</value></data>
+  <data name="PowerPlan_HowToChoose_Title" xml:space="preserve"><value>كيف أختار؟</value></data>
+  <data name="PowerPlan_HowToChoose_Body" xml:space="preserve"><value>لمعظم أجهزة المكتب والمحمولة يُنصح بـ "متوازن". استخدم "أداء عالي" للألعاب أو الأحمال الثقيلة عند التوصيل بالكهرباء. استخدم "توفير الطاقة" لتمديد البطارية أو تقليل الحرارة والضوضاء.</value></data>
+  <data name="PowerPlan_Desc_HighPerformance" xml:space="preserve"><value>أداء عالي — استجابة أسرع، استهلاك طاقة وحرارة أعلى.</value></data>
+  <data name="PowerPlan_Desc_Balanced" xml:space="preserve"><value>متوازن — مزيج من الأداء وتوفير الطاقة. مُوصى به لمعظم المستخدمين.</value></data>
+  <data name="PowerPlan_Desc_PowerSaver" xml:space="preserve"><value>توفير الطاقة — استهلاك وحرارة أقل، قد يقلل الاستجابة.</value></data>
+  <data name="PowerPlan_Desc_Custom" xml:space="preserve"><value>خطة مخصصة — مضبوطة حسب تفضيلات محددة.</value></data>
+  <data name="PowerPlan_Impact_HighPerformance" xml:space="preserve"><value>هذه الخطة تبقي المعالج عند ترددات أعلى لفترة أطول، مما يحسّن الاستجابة لكن يزيد استهلاك الطاقة والحرارة وضجيج المروحة.</value></data>
+  <data name="PowerPlan_Impact_Balanced" xml:space="preserve"><value>هذه الخطة توازن بين الأداء والطاقة: المعالج يرتفع عند الحاجة ويُخفّض عند الخمول لتوفير الطاقة وتقليل الحرارة.</value></data>
+  <data name="PowerPlan_Impact_PowerSaver" xml:space="preserve"><value>هذه الخطة تحد من سرعة المعالج والميزات العدوانية لتوفير الطاقة وتقليل الحرارة والضوضاء؛ قد تنخفض الاستجابة.</value></data>
+  <data name="PowerPlan_Impact_Custom" xml:space="preserve"><value>هذه خطة مخصصة؛ التأثير يعتمد على إعداداتها.</value></data>
+  <data name="PowerPlan_Label_Performance" xml:space="preserve"><value>الأداء</value></data>
+  <data name="PowerPlan_Label_Battery" xml:space="preserve"><value>البطارية</value></data>
+  <data name="PowerPlan_Label_Heat" xml:space="preserve"><value>الحرارة</value></data>
+  <data name="PowerPlan_Label_Noise" xml:space="preserve"><value>الضوضاء</value></data>
+  <data name="PowerPlan_Level_High" xml:space="preserve"><value>عالي</value></data>
+  <data name="PowerPlan_Level_Medium" xml:space="preserve"><value>متوسط</value></data>
+  <data name="PowerPlan_Level_Low" xml:space="preserve"><value>منخفض</value></data>
+  <data name="PowerPlan_Btn_SetActive" xml:space="preserve"><value>تعيين كنشط</value></data>
+  <data name="PowerPlan_Btn_Active" xml:space="preserve"><value>نشط</value></data>
+  <data name="PowerPlan_Btn_Details" xml:space="preserve"><value>تفاصيل</value></data>
+  <data name="PowerPlan_Btn_ViewDetails" xml:space="preserve"><value>عرض التفاصيل</value></data>
+  <data name="Page_PowerPlanDetails_TitleFormat" xml:space="preserve"><value>تفاصيل الخطة: {0}</value></data>
+  <data name="PowerPlan_Btn_SetAsActive" xml:space="preserve"><value>تعيين كخطة فعّالة</value></data>
+  <data name="PowerPlan_Section_QuickSummary" xml:space="preserve"><value>ملخص سريع</value></data>
+  <data name="PowerPlan_Status_Active" xml:space="preserve"><value>فعّالة</value></data>
+  <data name="PowerPlan_Status_Available" xml:space="preserve"><value>متاحة</value></data>
+  <data name="PowerPlan_Label_Guid" xml:space="preserve"><value>المعرف الفريد</value></data>
+  <data name="PowerPlan_Section_ExpectedImpact" xml:space="preserve"><value>التأثير المتوقع</value></data>
+  <data name="PowerPlan_Section_SystemSettings" xml:space="preserve"><value>إعدادات النظام المرتبطة</value></data>
+  <data name="PowerPlan_Setting_QueryFailed" xml:space="preserve"><value>فشل الاستعلام</value></data>
+  <data name="PowerPlan_Tip_QueryFailed" xml:space="preserve"><value>تعذر على powercfg إرجاع تفاصيل هذه الخطة.</value></data>
+  <data name="PowerPlan_Tip_ParseLimited" xml:space="preserve"><value>بعض القيم لم يُستخرج من مخرجات powercfg.</value></data>
+  <data name="PowerPlan_Value_Never" xml:space="preserve"><value>أبداً</value></data>
+  <data name="PowerPlan_Value_CoolingActive" xml:space="preserve"><value>نشط</value></data>
+  <data name="PowerPlan_Value_CoolingPassive" xml:space="preserve"><value>سلبي</value></data>
+  <data name="PowerPlan_Btn_ExportDetails" xml:space="preserve"><value>نسخ التفاصيل إلى الحافظة</value></data>
+  <data name="PowerPlan_Btn_OpenPowerSettings" xml:space="preserve"><value>فتح إعدادات الطاقة في Windows</value></data>
+  <data name="Msg_RefreshingPowerPlans" xml:space="preserve"><value>جاري تحديث خطط الطاقة...</value></data>
+  <data name="Msg_PowerPlansNone" xml:space="preserve"><value>خطط الطاقة: لم يُكتشف أي.</value></data>
+  <data name="Msg_PowerPlansFailed" xml:space="preserve"><value>خطط الطاقة: فشل الفحص.</value></data>
+  <data name="Msg_SwitchingPlan" xml:space="preserve"><value>جاري تبديل خطة الطاقة النشطة...</value></data>
+  <data name="Msg_SetActiveFailed" xml:space="preserve"><value>فشل تعيين خطة الطاقة النشطة.</value></data>
+  <data name="Msg_PowerPlansCount" xml:space="preserve"><value>خطط الطاقة: {0} مكتشفة.</value></data>
+  <data name="Msg_ActivePlanName" xml:space="preserve"><value>الخطة النشطة: {0}</value></data>
+  <data name="Msg_LastRefreshFormat" xml:space="preserve"><value>تم تحديث القائمة في {0}</value></data>
+  <data name="Page_OverclockingHelper_Title" xml:space="preserve"><value>أدوات ضبط العتاد</value></data>
+  <data name="Page_OverclockingHelper_Subtitle" xml:space="preserve"><value>أدوات رسمية من الشركات المصنّعة لمعالجك وبطاقة الرسوم. هذا التطبيق لا يغيّر عتادك بنفسه.</value></data>
+  <data name="Page_OverclockingHelper_Note" xml:space="preserve"><value>الأزرار أدناه تفتح فقط صفحة الشركة المصنّعة في المتصفح. لا يُثبَّت أو يتغير شيء عند الضغط عليها.</value></data>
+  <data name="Overclock_NoHardwareDetected" xml:space="preserve"><value>لم يتم اكتشاف ملف أجهزة يدعم أدوات الضبط. يمكنك استخدام أدوات البائع من مواقعهم الرسمية.</value></data>
+  <data name="Overclock_CPU_Intel_Title" xml:space="preserve"><value>ضبط المعالج (Intel XTU)</value></data>
+  <data name="Overclock_CPU_Intel_Desc" xml:space="preserve"><value>تم اكتشاف معالج Intel قابل للفتل. استخدم Intel XTU للمراقبة والضبط واختبار الإجهاد.</value></data>
+  <data name="Overclock_CPU_Intel_DescWithModel" xml:space="preserve"><value>المعالج المكتشف: {0}. استخدم Intel XTU للمراقبة والضبط واختبار الإجهاد.</value></data>
+  <data name="Overclock_CPU_Intel_Disclaimer" xml:space="preserve"><value>WinTweaker لا يطبّق كسر سرعة المعالج أبداً. كل الضبط داخل أداة Intel.</value></data>
+  <data name="Overclock_CPU_AMD_Title" xml:space="preserve"><value>ضبط المعالج (AMD Ryzen Master)</value></data>
+  <data name="Overclock_CPU_AMD_Desc" xml:space="preserve"><value>تم اكتشاف معالج AMD Ryzen. استخدم AMD Ryzen Master للمراقبة والضبط واختبار الإجهاد.</value></data>
+  <data name="Overclock_CPU_AMD_DescWithModel" xml:space="preserve"><value>المعالج المكتشف: {0}. استخدم AMD Ryzen Master للمراقبة والضبط واختبار الإجهاد.</value></data>
+  <data name="Overclock_CPU_AMD_Disclaimer" xml:space="preserve"><value>WinTweaker لا يطبّق كسر السرعة أبداً. كل الضبط داخل AMD Ryzen Master.</value></data>
+  <data name="Overclock_GPU_Nvidia_Title" xml:space="preserve"><value>تطبيق NVIDIA (محرّك + أدوات GPU)</value></data>
+  <data name="Overclock_GPU_Nvidia_Desc" xml:space="preserve"><value>تم اكتشاف GPU من NVIDIA. تطبيق NVIDIA هو تجربة NVIDIA الأساسية لتحديثات المحرّك والمراقبة والميزات.</value></data>
+  <data name="Overclock_GPU_Nvidia_DescWithModel" xml:space="preserve"><value>المحوّل المكتشف: {0}. تطبيق NVIDIA هو تجربة NVIDIA الأساسية لتحديثات المحرّك والمراقبة والميزات.</value></data>
+  <data name="Overclock_GPU_Nvidia_Disclaimer" xml:space="preserve"><value>استخدم تطبيق NVIDIA لتحديثات المحرّك الرسمية وميزات GPU. WinTweaker يفتح الصفحة الرسمية فقط ولا يطبّق كسر سرعة.</value></data>
+  <data name="Overclock_GPU_MSI_Title" xml:space="preserve"><value>MSI Afterburner (ضبط GPU يدوي)</value></data>
+  <data name="Overclock_GPU_MSI_Desc" xml:space="preserve"><value>أداة شائعة لضبط GPU يدوياً: كسر سرعة ومنحنيات مروحة وحد الطاقة.</value></data>
+  <data name="Overclock_GPU_MSI_Disclaimer" xml:space="preserve"><value>استخدم MSI Afterburner فقط إن فهمت الضبط اليدوي. WinTweaker لا يغيّر هذه الإعدادات ويفتح الصفحة الرسمية فقط.</value></data>
+  <data name="Overclock_GPU_ASUS_Title" xml:space="preserve"><value>ASUS GPU Tweak</value></data>
+  <data name="Overclock_GPU_ASUS_Desc" xml:space="preserve"><value>ASUS GPU Tweak (أو Tweak III) للمراقبة والضبط: ترددات، مروحة، طاقة.</value></data>
+  <data name="Overclock_GPU_ASUS_Disclaimer" xml:space="preserve"><value>استخدم فقط إن فهمت ضبط GPU يدوياً. WinTweaker يفتح صفحة التحميل الرسمية فقط.</value></data>
+  <data name="Overclock_StressTest_Title" xml:space="preserve"><value>اختبارات الإجهاد (MemTest86+)</value></data>
+  <data name="Overclock_StressTest_Desc" xml:space="preserve"><value>MemTest86+ يتحقق من الذاكرة. شغّله من USB قابل للإقلاع قبل أو بعد الضبط للتحقق من الثبات.</value></data>
+  <data name="Overclock_StressTest_Warning" xml:space="preserve"><value>تحذير: اختبارات الإجهاد تحمّل النظام بقوة. تأكد من التبريد وفهم المخاطر.</value></data>
+  <data name="Overclock_Checklist_Title" xml:space="preserve"><value>قبل أن تغيّر أي شيء</value></data>
+  <data name="Overclock_Checklist_MonitorTemp" xml:space="preserve"><value>• راقب درجة الحرارة أثناء التجربة.</value></data>
+  <data name="Overclock_Checklist_StabilityTest" xml:space="preserve"><value>• بعد كل تغيير شغّل اختبار إجهاد لتتأكد أن الجهاز يبقى مستقراً.</value></data>
+  <data name="Overclock_Checklist_Undo" xml:space="preserve"><value>• اعرف طريقة الرجوع: في أداة كل شركة زر «إعادة الضبط الافتراضي».</value></data>
+  <data name="Btn_OpenIntelXTU" xml:space="preserve"><value>فتح صفحة Intel XTU</value></data>
+  <data name="Btn_OpenNvidiaApp" xml:space="preserve"><value>فتح صفحة تطبيق NVIDIA</value></data>
+  <data name="Btn_OpenMSIAfterburner" xml:space="preserve"><value>فتح صفحة MSI Afterburner</value></data>
+  <data name="Btn_OpenASUSGPUTweak" xml:space="preserve"><value>فتح صفحة ASUS GPU Tweak</value></data>
+  <data name="Btn_OpenMemTest86" xml:space="preserve"><value>فتح تحميل / دليل MemTest86+</value></data>
+  <data name="Btn_OpenAmdRyzenMaster" xml:space="preserve"><value>فتح صفحة AMD Ryzen Master</value></data>
+  <data name="Overclock_Tool_GPUZ_Title" xml:space="preserve"><value>GPU-Z</value></data>
+  <data name="Overclock_Tool_GPUZ_Desc" xml:space="preserve"><value>معلومات ومراقبة كرت الشاشة. للتحقق من الترددات والحساسات.</value></data>
+  <data name="Btn_OpenGPUZ" xml:space="preserve"><value>فتح GPU-Z</value></data>
+  <data name="Overclock_Tool_AMD_Adrenalin_Title" xml:space="preserve"><value>برنامج AMD: Adrenalin Edition</value></data>
+  <data name="Overclock_Tool_AMD_Adrenalin_Desc" xml:space="preserve"><value>محرّك وبرنامج ضبط AMD الرسمي لكرت Radeon.</value></data>
+  <data name="Btn_OpenAMDAdrenalin" xml:space="preserve"><value>فتح AMD Adrenalin / الدعم</value></data>
+  <data name="Overclock_Tool_Intel_Arc_Title" xml:space="preserve"><value>Intel Arc Control / Graphics</value></data>
+  <data name="Overclock_Tool_Intel_Arc_Desc" xml:space="preserve"><value>محرّك رسوميات Intel و Arc Control لـ Intel Arc / Iris Xe.</value></data>
+  <data name="Btn_OpenIntelArcControl" xml:space="preserve"><value>فتح Intel Arc / Graphics</value></data>
+  <data name="Overclock_Tool_MSI_Center_Title" xml:space="preserve"><value>MSI Center</value></data>
+  <data name="Overclock_Tool_MSI_Center_Desc" xml:space="preserve"><value>ضبط نظام وكرت شاشة MSI (بديل اختياري لـ Afterburner).</value></data>
+  <data name="Btn_OpenMSICenter" xml:space="preserve"><value>فتح MSI Center</value></data>
+  <data name="Overclock_Tool_AORUS_Engine_Title" xml:space="preserve"><value>GIGABYTE AORUS Engine</value></data>
+  <data name="Overclock_Tool_AORUS_Engine_Desc" xml:space="preserve"><value>ضبط كرت الشاشة و RGB من GIGABYTE.</value></data>
+  <data name="Btn_OpenAORUSEngine" xml:space="preserve"><value>فتح AORUS Engine / GIGABYTE</value></data>
+  <data name="Overclock_Tool_Sapphire_TriXX_Title" xml:space="preserve"><value>Sapphire TriXX</value></data>
+  <data name="Overclock_Tool_Sapphire_TriXX_Desc" xml:space="preserve"><value>مراقبة وضبط كرت Sapphire لكرت Radeon.</value></data>
+  <data name="Btn_OpenSapphireTriXX" xml:space="preserve"><value>فتح Sapphire TriXX</value></data>
+  <data name="Overclock_Tool_EVGA_Precision_Title" xml:space="preserve"><value>EVGA Precision X1</value></data>
+  <data name="Overclock_Tool_EVGA_Precision_Desc" xml:space="preserve"><value>ضبط ومراقبة كرت EVGA لكرت NVIDIA.</value></data>
+  <data name="Btn_OpenEVGAPrecision" xml:space="preserve"><value>فتح EVGA Precision X1</value></data>
+  <data name="Overclock_Tool_Zotac_Firestorm_Title" xml:space="preserve"><value>ZOTAC FireStorm</value></data>
+  <data name="Overclock_Tool_Zotac_Firestorm_Desc" xml:space="preserve"><value>أداة ضبط كرت ZOTAC.</value></data>
+  <data name="Btn_OpenZotacFirestorm" xml:space="preserve"><value>فتح ZOTAC FireStorm</value></data>
+  <data name="Overclock_Tool_XFX_Title" xml:space="preserve"><value>دعم / محرّكات XFX</value></data>
+  <data name="Overclock_Tool_XFX_Desc" xml:space="preserve"><value>صفحة محرّكات ودعم XFX لكرت Radeon.</value></data>
+  <data name="Btn_OpenXFX" xml:space="preserve"><value>فتح دعم XFX</value></data>
+  <data name="Overclock_Tool_HWiNFO_Title" xml:space="preserve"><value>HWiNFO</value></data>
+  <data name="Overclock_Tool_HWiNFO_Desc" xml:space="preserve"><value>مراقبة النظام والحساسات (معالج، كرت شاشة، حرارة، طاقة).</value></data>
+  <data name="Btn_OpenHWiNFO" xml:space="preserve"><value>فتح HWiNFO</value></data>
+  <data name="Overclock_Tool_CPUZ_Title" xml:space="preserve"><value>CPU-Z</value></data>
+  <data name="Overclock_Tool_CPUZ_Desc" xml:space="preserve"><value>معلومات المعالج والذاكرة والنظام.</value></data>
+  <data name="Btn_OpenCPUZ" xml:space="preserve"><value>فتح CPU-Z</value></data>
+  <data name="Overclock_Category_CPU" xml:space="preserve"><value>المعالج</value></data>
+  <data name="Overclock_Category_GPU" xml:space="preserve"><value>كرت الشاشة</value></data>
+  <data name="Overclock_Category_Monitoring" xml:space="preserve"><value>المراقبة</value></data>
+  <data name="Overclock_Category_StressTest" xml:space="preserve"><value>اختبار الإجهاد</value></data>
+  <data name="Page_WindowsUpdateHelper_Title" xml:space="preserve"><value>مساعد تحديثات Windows</value></data>
+  <data name="Page_WindowsUpdateHelper_Subtitle" xml:space="preserve"><value>يفتح WinTweaker صفحات التحديث المدمجة ولا يفرض تعديلات غير مدعومة.</value></data>
+  <data name="Page_WindowsUpdateHelper_Note" xml:space="preserve"><value>استخدم هذه الاختصارات للانتقال إلى إعدادات التحديثات الرسمية.</value></data>
+  <data name="Btn_OpenWindowsUpdate" xml:space="preserve"><value>فتح تحديثات Windows</value></data>
+  <data name="Btn_OpenAdvancedOptions" xml:space="preserve"><value>فتح الخيارات المتقدمة</value></data>
+  <data name="Btn_OpenUpdateHistory" xml:space="preserve"><value>فتح سجل التحديثات</value></data>
+  <data name="Btn_OpenOptionalUpdates" xml:space="preserve"><value>فتح التحديثات الاختيارية</value></data>
+  <data name="Page_StartupAppsAnalyzer_Title" xml:space="preserve"><value>محلل تطبيقات البدء</value></data>
+  <data name="Page_StartupAppsAnalyzer_Subtitle" xml:space="preserve"><value>فحص ومراجعة إدخالات البدء مع تصنيفات وتوصيات وأسباب.</value></data>
+  <data name="Page_StartupAppsAnalyzer_Note" xml:space="preserve"><value>تقرأ هذه العرض عناصر البدء من السجل ومجلد البدء. التعديلات من أداة التحكم في البدء.</value></data>
+  <data name="Btn_ScanStartupApps" xml:space="preserve"><value>فحص تطبيقات البدء</value></data>
+  <data name="Status_TotalStartupItems" xml:space="preserve"><value>إجمالي عناصر البدء: -</value></data>
+  <data name="Status_SafeOptional" xml:space="preserve"><value>آمن / اختياري: -</value></data>
+  <data name="Status_KeepEnabled" xml:space="preserve"><value>الإبقاء مفعّلاً: -</value></data>
+  <data name="Status_ReadOnly" xml:space="preserve"><value>للقراءة فقط: -</value></data>
+  <data name="Status_LastStartupScan" xml:space="preserve"><value>آخر فحص بدء: -</value></data>
+  <data name="Section_QuickFilter" xml:space="preserve"><value>تصفية سريعة:</value></data>
+  <data name="Filter_SafeOptional" xml:space="preserve"><value>آمن / اختياري</value></data>
+  <data name="Msg_Scanning" xml:space="preserve"><value>جاري الفحص…</value></data>
+  <data name="Msg_ScanningTemp" xml:space="preserve"><value>جارٍ الفحص...</value></data>
+  <data name="Msg_ScanningProcesses" xml:space="preserve"><value>جاري فحص العمليات الجارية...</value></data>
+  <data name="Msg_RefreshingStartup" xml:space="preserve"><value>آخر إجراء: جاري تحديث عناصر البدء...</value></data>
+  <data name="Msg_ProcessesRefreshing" xml:space="preserve"><value>العمليات: جاري التحديث...</value></data>
+  <data name="Msg_LastActionCancelled" xml:space="preserve"><value>آخر إجراء: ألغاه المستخدم.</value></data>
+  <data name="Msg_LastCleanNothing" xml:space="preserve"><value>لا يوجد ما يُحذف. اضغط «افحص الآن» أولاً.</value></data>
+  <data name="Msg_LastCleanRunning" xml:space="preserve"><value>جارٍ حذف الملفات المتروكة...</value></data>
+  <data name="Msg_LastScanError" xml:space="preserve"><value></value></data>
+  <data name="Msg_ScanFailed" xml:space="preserve"><value>لم ينجح الفحص. حاول مرة أخرى.</value></data>
+  <data name="Msg_ProcessesNone" xml:space="preserve"><value>العمليات: لم يُكتشف أي منها.</value></data>
+  <data name="Msg_ProcessesScanFailed" xml:space="preserve"><value>العمليات: فشل الفحص.</value></data>
+  <data name="Msg_LastProcessScanError" xml:space="preserve"><value>آخر فحص عمليات: خطأ.</value></data>
+  <data name="Msg_RefreshFailed" xml:space="preserve"><value>فشل التحديث.</value></data>
+  <data name="Msg_CleanDetailsFailed" xml:space="preserve"><value>لم يُحذف أي ملف. حاول مرة أخرى.</value></data>
+  <data name="Msg_ProfileStatusSaved" xml:space="preserve"><value>حالة الملف: محفوظ. استخدم التطبيق لإعادة التطبيق أو الحفظ للاستبدال.</value></data>
+  <data name="Msg_StatusOpenedStartupFolder" xml:space="preserve"><value>الحالة: تم فتح مجلد البدء في المستكشف.</value></data>
+  <data name="Msg_StatusOpenedAppsFeatures" xml:space="preserve"><value>الحالة: تم فتح التطبيقات والميزات.</value></data>
+  <data name="Msg_StatusCouldNotLocateStartup" xml:space="preserve"><value>الحالة: تعذر العثور على مجلد البدء.</value></data>
+  <data name="Msg_StatusFailedOpenStartup" xml:space="preserve"><value>الحالة: فشل فتح مجلد البدء.</value></data>
+  <data name="Msg_StatusFailedOpenAppsFeatures" xml:space="preserve"><value>الحالة: فشل فتح التطبيقات والميزات.</value></data>
+  <data name="Msg_ProfileStatusSaving" xml:space="preserve"><value>حالة الملف: جاري حفظ الملف الآمن الحالي...</value></data>
+  <data name="Msg_ProfileStatusSavedWithPlan" xml:space="preserve"><value>حالة الملف: محفوظ (بما في ذلك خطة الطاقة المفضلة).</value></data>
+  <data name="Msg_ProfileStatusSavedNoPlan" xml:space="preserve"><value>حالة الملف: محفوظ (لم تُكتشف خطة طاقة مفضلة).</value></data>
+  <data name="Msg_ProfileStatusSaveFailed" xml:space="preserve"><value>حالة الملف: فشل حفظ الملف.</value></data>
+  <data name="Msg_ProfileStatusApplying" xml:space="preserve"><value>حالة الملف: جاري تطبيق الملف المحفوظ...</value></data>
+  <data name="Msg_ProfileStatusApplied" xml:space="preserve"><value>حالة الملف: تم تطبيق الملف المحفوظ (حيث أمكن).</value></data>
+  <data name="Msg_ProfileStatusApplyFailed" xml:space="preserve"><value>حالة الملف: فشل تطبيق الملف.</value></data>
+  <data name="Msg_LastCleanError" xml:space="preserve"><value>لم ينجح التنظيف.</value></data>
+  <data name="Msg_FilesFoldersSizeFormat" xml:space="preserve"><value>تم العثور على {0} ملف متروك و{1} مجلد. يمكن تحرير حوالي {2}.</value></data>
+  <data name="Msg_LastScanFormat" xml:space="preserve"><value>تم الفحص في {0}</value></data>
+  <data name="Msg_LastCleanCompletedFormat" xml:space="preserve"><value>انتهى التنظيف في {0}</value></data>
+  <data name="Msg_CleanDetailsFormat" xml:space="preserve"><value>حُذف {0} ملف، وتُرك {1} ملف لأنه قيد الاستخدام. تم تحرير حوالي {2}.</value></data>
+  <data name="Msg_ProcessesSummaryFormat" xml:space="preserve"><value>العمليات: {0}، نظام/حرج: {1}، تطبيقات مستخدم اختيارية: {2}، تحتاج مراجعة: {3}</value></data>
+  <data name="Msg_LastProcessScanFormat" xml:space="preserve"><value>آخر فحص عمليات: {0}</value></data>
+  <data name="Msg_StartupRefreshing" xml:space="preserve"><value>جارٍ قراءة القائمة...</value></data>
+  <data name="Msg_StartupRefreshed" xml:space="preserve"><value>القائمة محدَّثة.</value></data>
+  <data name="Msg_StartupRefreshFailed" xml:space="preserve"><value>تعذّرت قراءة القائمة. اضغط «تحديث القائمة».</value></data>
+  <data name="Msg_StartupClearedSelection" xml:space="preserve"><value>لا يوجد أي برنامج محدد الآن.</value></data>
+  <data name="Msg_StartupSelectedRecommended" xml:space="preserve"><value>تم تحديد {0} برنامج. راجعها ثم اضغط «أوقف البرامج المحددة».</value></data>
+  <data name="Msg_StartupNoItemsSelected" xml:space="preserve"><value>ضع علامة على برنامج واحد على الأقل في القائمة أولاً.</value></data>
+  <data name="Msg_ProcessesRefreshFailed" xml:space="preserve"><value>العمليات: فشل التحديث.</value></data>
+  <data name="Msg_ProcessesClearedSelection" xml:space="preserve"><value>آخر إجراء: تم مسح التحديد.</value></data>
+  <data name="Msg_ProcessesSelectedSafeOptional" xml:space="preserve"><value>آخر إجراء: تم تحديد العمليات الآمنة/الاختيارية.</value></data>
+  <data name="Msg_ProcessesNoSelected" xml:space="preserve"><value>آخر إجراء: لم تُحدد أي عمليات.</value></data>
+  <data name="Msg_StartupSummaryFormat" xml:space="preserve"><value>{0} برنامج إجمالاً: {1} مفعّل، و{2} أوقفه هذا التطبيق. يمكنك تغيير {3} منها؛ و{4} للعرض فقط.</value></data>
+  <data name="Msg_StartupDisabledFormat" xml:space="preserve"><value>تم: أُوقف {0}، وتُجووز {1} (متوقف مسبقاً أو للعرض فقط)، وفشل {2}.</value></data>
+  <data name="Msg_StartupRestoredFormat" xml:space="preserve"><value>تم: أُعيد تشغيل {0}، وتُجووز {1} (لم يوقفه هذا التطبيق)، وفشل {2}.</value></data>
+  <data name="Msg_StartupRefreshFailedAfterDisable" xml:space="preserve"><value>تعذّر تحديث القائمة؛ اضغط «تحديث القائمة».</value></data>
+  <data name="Msg_StartupRefreshFailedAfterRestore" xml:space="preserve"><value>تعذّر تحديث القائمة؛ اضغط «تحديث القائمة».</value></data>
+  <data name="Msg_BackgroundLastActionRefreshedFormat" xml:space="preserve"><value>آخر إجراء: تم تحديث العمليات في {0}</value></data>
+  <data name="Msg_BackgroundLastActionEndedFormat" xml:space="preserve"><value>آخر إجراء: إنهاء {0}، تخطي محمي {1}، فشل {2}.</value></data>
+  <data name="Msg_BackgroundLastActionAllProtected" xml:space="preserve"><value>آخر إجراء: كل العمليات المحددة محمية ولا يمكن إنهاؤها.</value></data>
+  <data name="Msg_ConfirmEndProcesses_Title" xml:space="preserve"><value>تأكيد إنهاء العمليات</value></data>
+  <data name="Msg_ConfirmEndProcesses_Content" xml:space="preserve"><value>سيحاول WinTweaker إنهاء {0} عمليات اختيارية/مستخدم محددة.\n\nعمليات Windows والأمان ومشابهات البرامج محمية دائماً وسيتم تخطيها.\n\nهل تريد المتابعة؟</value></data>
+  <data name="Btn_EndProcesses" xml:space="preserve"><value>إنهاء العمليات</value></data>
+  <data name="Btn_Cancel" xml:space="preserve"><value>إلغاء</value></data>
+  <data name="Msg_LastActionRefreshFailed" xml:space="preserve"><value>آخر إجراء: فشل التحديث.</value></data>
+  <data name="Msg_BackgroundSummaryFormat" xml:space="preserve"><value>المجموع: {0}، آمن للإنهاء: {1}، محمي: {2}، مراجعة: {3}، محدد: {4}</value></data>
+  <data name="Msg_StartupItemsScanning" xml:space="preserve"><value>إجمالي عناصر البدء: جاري الفحص...</value></data>
+  <data name="Msg_StartupItemsScanFailed" xml:space="preserve"><value>عناصر البدء: فشل الفحص.</value></data>
+  <data name="Msg_StartupLastScanError" xml:space="preserve"><value>آخر فحص بدء: خطأ.</value></data>
+  <data name="Msg_TotalStartupItemsFormat" xml:space="preserve"><value>إجمالي عناصر البدء: {0}</value></data>
+  <data name="Msg_SafeOptionalCountFormat" xml:space="preserve"><value>آمن / اختياري: {0}</value></data>
+  <data name="Msg_KeepEnabledCountFormat" xml:space="preserve"><value>الإبقاء مفعّلاً: {0}</value></data>
+  <data name="Msg_ReadOnlyCountFormat" xml:space="preserve"><value>للقراءة فقط: {0}</value></data>
+  <data name="Msg_LastStartupScanFormat" xml:space="preserve"><value>آخر فحص بدء: {0}</value></data>
+  <data name="Gauge_Placeholder" xml:space="preserve"><value>--%</value></data>
+  <data name="Unit_Celsius" xml:space="preserve"><value>°م</value></data>
+  <data name="Unit_MHz" xml:space="preserve"><value>ميجاهرتز</value></data>
+  <data name="Unit_RPM" xml:space="preserve"><value>دورة/د</value></data>
+  <data name="Unit_Percent" xml:space="preserve"><value>%</value></data>
+  <data name="Stat_Min" xml:space="preserve"><value>الحد الأدنى</value></data>
+  <data name="Stat_Max" xml:space="preserve"><value>الحد الأقصى</value></data>
+  <data name="Stat_Avg" xml:space="preserve"><value>المتوسط</value></data>
+  <data name="Stat_Current" xml:space="preserve"><value>الحالي</value></data>
+  <data name="Metric_Load" xml:space="preserve"><value>الاستخدام</value></data>
+  <data name="Metric_Temperature" xml:space="preserve"><value>الحرارة</value></data>
+  <data name="Metric_ClockSpeed" xml:space="preserve"><value>السرعة (MHz)</value></data>
+  <data name="Metric_Clock" xml:space="preserve"><value>السرعة (MHz)</value></data>
+  <data name="Metric_FanSpeed" xml:space="preserve"><value>سرعة المروحة (RPM)</value></data>
+  <data name="Msg_DriveUsedPercentFormat" xml:space="preserve"><value>{0}  استخدام {1}%</value></data>
+  <data name="Msg_DriveUsedTotalFormat" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Msg_TpmPresent" xml:space="preserve"><value>موجود</value></data>
+  <data name="Msg_TpmPresentVersion" xml:space="preserve"><value>موجود (إصدار {0})</value></data>
+  <data name="Msg_TpmNotPresent" xml:space="preserve"><value>غير موجود</value></data>
+  <data name="Msg_SecureBootEnabled" xml:space="preserve"><value>مفعّل</value></data>
+  <data name="Msg_SecureBootDisabled" xml:space="preserve"><value>معطّل</value></data>
+  <data name="Msg_Uefi" xml:space="preserve"><value>UEFI</value></data>
+  <data name="Msg_LegacyBios" xml:space="preserve"><value>BIOS قديم</value></data>
+  <data name="Status_Unknown" xml:space="preserve"><value>غير معروف</value></data>
+  <data name="Msg_CoresLogicalPhysicalFormat" xml:space="preserve"><value>{0} منطقي، {1} فعلي</value></data>
+  <data name="Msg_CoresLogicalFormat" xml:space="preserve"><value>{0} منطقي</value></data>
+  <data name="Msg_MetricValueFormat" xml:space="preserve"><value>{0}{1}</value></data>
+  <data name="Page_CPUDetails_Title" xml:space="preserve"><value>المعالج (CPU)</value></data>
+  <data name="Page_CPUDetails_Subtitle" xml:space="preserve"><value>مدى انشغال المعالج وحرارته الآن. المخططات تعرض آخر دقيقة.</value></data>
+  <data name="Label_Model" xml:space="preserve"><value>الطراز</value></data>
+  <data name="Label_CodeName" xml:space="preserve"><value>الاسم الرمزي</value></data>
+  <data name="Label_CurrentFrequency" xml:space="preserve"><value>السرعة الآن</value></data>
+  <data name="Label_StockFrequency" xml:space="preserve"><value>التردد الافتراضي</value></data>
+  <data name="Label_Power" xml:space="preserve"><value>الطاقة</value></data>
+  <data name="Label_TDP" xml:space="preserve"><value>استهلاك الطاقة</value></data>
+  <data name="Label_Socket" xml:space="preserve"><value>المقبس</value></data>
+  <data name="Msg_StatsCurrentMinMaxAvgFormat" xml:space="preserve"><value>الآن: {0}  الأدنى: {1}  الأعلى: {2}  المتوسط: {3}</value></data>
+  <data name="Msg_StatsPlaceholder" xml:space="preserve"><value>الآن: --  الأدنى: --  الأعلى: --  المتوسط: --</value></data>
+  <data name="Page_GPUDetails_Title" xml:space="preserve"><value>بطاقة الرسوم (GPU)</value></data>
+  <data name="Page_GPUDetails_Subtitle" xml:space="preserve"><value>مدى انشغال بطاقة الرسوم وحرارتها الآن. المخططات تعرض آخر دقيقة.</value></data>
+  <data name="Label_GPU" xml:space="preserve"><value>بطاقة الرسوم</value></data>
+  <data name="Label_Vendor" xml:space="preserve"><value>الشركة المصنّعة</value></data>
+  <data name="Label_CurrentClock" xml:space="preserve"><value>السرعة الآن</value></data>
+  <data name="Label_VramUsage" xml:space="preserve"><value>استخدام VRAM</value></data>
+  <data name="Label_GpuLoad" xml:space="preserve"><value>الاستخدام</value></data>
+  <data name="Label_FanSpeed" xml:space="preserve"><value>سرعة المروحة</value></data>
+  <data name="Msg_MinFormat" xml:space="preserve"><value>الأدنى: {0}</value></data>
+  <data name="Msg_MaxFormat" xml:space="preserve"><value>الأعلى: {0}</value></data>
+  <data name="Msg_AvgFormat" xml:space="preserve"><value>المتوسط: {0}</value></data>
+  <data name="Msg_MinPlaceholder" xml:space="preserve"><value>الأدنى: -</value></data>
+  <data name="Msg_MaxPlaceholder" xml:space="preserve"><value>الأعلى: -</value></data>
+  <data name="Msg_AvgPlaceholder" xml:space="preserve"><value>المتوسط: -</value></data>
+  <data name="Page_RamDetails_Title" xml:space="preserve"><value>الذاكرة (RAM)</value></data>
+  <data name="Page_RamDetails_Subtitle" xml:space="preserve"><value>كم من الذاكرة مستخدم الآن. المخطط يعرض آخر دقيقة.</value></data>
+  <data name="Label_Capacity" xml:space="preserve"><value>الذاكرة المركّبة</value></data>
+  <data name="Label_Type" xml:space="preserve"><value>النوع</value></data>
+  <data name="Label_DefaultClock" xml:space="preserve"><value>السرعة</value></data>
+  <data name="Label_CurrentClockRam" xml:space="preserve"><value>الساعة الحالية</value></data>
+  <data name="Label_Timings" xml:space="preserve"><value>التوقيتات</value></data>
+  <data name="Label_SlotsUsedTotal" xml:space="preserve"><value>فتحات الذاكرة المستخدمة</value></data>
+  <data name="Label_MemoryComposition" xml:space="preserve"><value>المستخدم والمتاح</value></data>
+  <data name="Label_Used" xml:space="preserve"><value>مستخدم</value></data>
+  <data name="Label_Available" xml:space="preserve"><value>متاح</value></data>
+  <data name="Status_NotAvailable" xml:space="preserve"><value>غير متاح</value></data>
+  <data name="Status_NotAvailable_Wmi" xml:space="preserve"><value>غير معروض عبر WMI على هذا الجهاز</value></data>
+  <data name="Status_PermissionRequired" xml:space="preserve"><value>يتطلب صلاحيات أعلى</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>فشل القراءة</value></data>
+  <data name="Msg_MemoryDetails_PartialData" xml:space="preserve"><value>هذا الجهاز لا يعطي بعض التفاصيل.</value></data>
+  <data name="Msg_DataLoadFailed" xml:space="preserve"><value>تعذّرت قراءة بعض التفاصيل.</value></data>
+  <data name="Label_RamLoad" xml:space="preserve"><value>الذاكرة المستخدمة</value></data>
+  <data name="Page_NetworkDetails_Title" xml:space="preserve"><value>الإنترنت والشبكة</value></data>
+  <data name="Page_NetworkDetails_Subtitle" xml:space="preserve"><value>سرعة وصول البيانات وخروجها الآن.</value></data>
+  <data name="Label_Adapter" xml:space="preserve"><value>المحول</value></data>
+  <data name="Label_IP" xml:space="preserve"><value>عنوان IP</value></data>
+  <data name="Label_Connection" xml:space="preserve"><value>الاتصال</value></data>
+  <data name="Label_Download" xml:space="preserve"><value>التنزيل</value></data>
+  <data name="Label_Upload" xml:space="preserve"><value>الرفع</value></data>
+  <data name="Label_Peak" xml:space="preserve"><value>الذروة</value></data>
+  <data name="Label_TopApp" xml:space="preserve"><value>أعلى تطبيق</value></data>
+  <data name="Label_NetworkTraffic" xml:space="preserve"><value>السرعة الآن</value></data>
+  <data name="Axis_Max" xml:space="preserve"><value>الحد الأقصى</value></data>
+  <data name="Axis_Mid" xml:space="preserve"><value>المنتصف</value></data>
+  <data name="Axis_Min" xml:space="preserve"><value>0</value></data>
+  <data name="Page_StorageDetails_Title" xml:space="preserve"><value>مساحة التخزين</value></data>
+  <data name="Page_StorageDetails_Subtitle" xml:space="preserve"><value>اعرف مدى امتلاء أقراصك وما الذي يشغل المساحة.</value></data>
+  <data name="Nav_ToolsHub" xml:space="preserve"><value>أدوات احترافية</value></data>
+  <data name="Page_ToolsHub_Title" xml:space="preserve"><value>أدوات مساعدة</value></data>
+  <data name="Page_ToolsHub_Subtitle" xml:space="preserve"><value>أدوات مجانية ومعروفة من صنع جهات أخرى تستطيع فعل أكثر مما يفعله هذا التطبيق. ثبّت أي أداة بنقرة وافتحها من هنا.</value></data>
+  <data name="Tool_SystemInformer_Name" xml:space="preserve"><value>System Informer</value></data>
+  <data name="Tool_SystemInformer_Desc" xml:space="preserve"><value>تعرض كل ما يعمل على جهازك وكم يستهلك كل برنامج. نسخة أقوى من «إدارة المهام» في Windows.</value></data>
+  <data name="Tool_SystemInformer_Tips" xml:space="preserve"><value>استخدم تبويب الخدمات لإدارة خدمات Windows. شغّل كمسؤول للوظائف الكاملة.</value></data>
+  <data name="Tool_BCUninstaller_Name" xml:space="preserve"><value>Bulk Crap Uninstaller</value></data>
+  <data name="Tool_BCUninstaller_Desc" xml:space="preserve"><value>تزيل عدة برامج دفعة واحدة وتنظف الملفات التي تتركها خلفها.</value></data>
+  <data name="Tool_BCUninstaller_Tips" xml:space="preserve"><value>امسح البقايا بعد إلغاء التثبيت لتحرير مساحة. صدّر قائمة التطبيقات للنسخ الاحتياطي.</value></data>
+  <data name="Tool_BleachBit_Name" xml:space="preserve"><value>BleachBit</value></data>
+  <data name="Tool_BleachBit_Desc" xml:space="preserve"><value>تحرر مساحة القرص بتنظيف مخلفات المتصفحات والبرامج الأخرى.</value></data>
+  <data name="Tool_BleachBit_Tips" xml:space="preserve"><value>معاينة قبل التنظيف. استخدم الأداة للتخلص الآمن من الملفات.</value></data>
+  <data name="Status_Installed" xml:space="preserve"><value>مثبّتة</value></data>
+  <data name="Status_NotInstalled" xml:space="preserve"><value>غير مثبّتة بعد</value></data>
+  <data name="Btn_Install" xml:space="preserve"><value>تثبيت</value></data>
+  <data name="Btn_Update" xml:space="preserve"><value>تحديث الأداة</value></data>
+  <data name="Btn_OpenLogs" xml:space="preserve"><value>فتح مجلد سجلات التثبيت</value></data>
+  <data name="Msg_NoLogsYet" xml:space="preserve"><value>لا يوجد شيء هنا بعد. تظهر السجلات بعد تثبيت أداة أو تحديثها.</value></data>
+  <data name="Tool_Risk_Safe" xml:space="preserve"><value>آمنة للجميع</value></data>
+  <data name="Tool_Risk_Advanced" xml:space="preserve"><value>للمستخدمين ذوي الخبرة — قد تغيّر Windows بعمق</value></data>
+  <data name="Tool_VersionFormat" xml:space="preserve"><value>الإصدار: {0}</value></data>
+  <data name="Tool_WinUtil_Name" xml:space="preserve"><value>WinUtil</value></data>
+  <data name="Tool_WinUtil_Desc" xml:space="preserve"><value>أداة قوية شاملة لتغيير كثير من إعدادات Windows وتثبيت التطبيقات. قد تغيّر الكثير دفعة واحدة، فهي فقط لمن يعرف ما يفعل.</value></data>
+  <data name="Tool_WinUtil_Tips" xml:space="preserve"><value>اقرأ الوثائق قبل تطبيق تعديلات خطرة. WinTweaker يوجّهك هنا للإجراءات العميقة.</value></data>
+  <data name="Tool_Autoruns_Name" xml:space="preserve"><value>Sysinternals Autoruns</value></data>
+  <data name="Tool_Autoruns_Desc" xml:space="preserve"><value>تعرض كل ما يبدأ مع Windows دون استثناء، حتى المخفي منه. من صنع Microsoft.</value></data>
+  <data name="Tool_Autoruns_Tips" xml:space="preserve"><value>عطّل فقط ما تفهمه. استخدم إخفاء عناصر Microsoft الموقّعة للتركيز على الطرف الثالث.</value></data>
+  <data name="Btn_WhyExternalTool" xml:space="preserve"><value>لماذا أدوات أخرى؟</value></data>
+  <data name="Page_WhyExternal_Title" xml:space="preserve"><value>لماذا يقترح هذا التطبيق أدوات أخرى؟</value></data>
+  <data name="Page_WhyExternal_Subtitle" xml:space="preserve"><value>هذا التطبيق يبقى بسيطاً وآمناً. للمهام الأكبر يدلّك على أدوات موثوقة.</value></data>
+  <data name="Page_WhyExternal_Body1" xml:space="preserve"><value>صُمم WinTweaker للإجراءات البسيطة والآمنة مع شرح واضح. أما المهام الأقوى، والأخطر، فمتروكة لأدوات متخصصة فيها.</value></data>
+  <data name="Page_WhyExternal_Body2" xml:space="preserve"><value>تلك الأدوات مجانية، يستخدمها كثيرون، وتُحدَّث باستمرار. يمكنك تثبيتها وفتحها من صفحة الأدوات المساعدة. إليك أي أداة تستخدم ولماذا:</value></data>
+  <data name="Page_WhyExternal_Redirect_Processes" xml:space="preserve"><value>• رؤية كل ما يعمل الآن ← System Informer</value></data>
+  <data name="Page_WhyExternal_Redirect_Uninstall" xml:space="preserve"><value>• إزالة البرامج تماماً مع ملفاتها المتبقية ← BCUninstaller</value></data>
+  <data name="Page_WhyExternal_Redirect_Cleaning" xml:space="preserve"><value>• تنظيف أعمق للملفات المتروكة ← BleachBit</value></data>
+  <data name="Page_WhyExternal_Redirect_Startup" xml:space="preserve"><value>• رؤية كل ما يبدأ مع Windows ← Sysinternals Autoruns</value></data>
+  <data name="Page_WhyExternal_Redirect_Debloat" xml:space="preserve"><value>• تغيير كثير من إعدادات Windows دفعة واحدة (لذوي الخبرة فقط) ← WinUtil</value></data>
+  <data name="Btn_OpenWebsite" xml:space="preserve"><value>زيارة الموقع</value></data>
+  <data name="Btn_SelectLaunchFile" xml:space="preserve"><value>حدد ملف البرنامج...</value></data>
+  <data name="Btn_Hide" xml:space="preserve"><value>إخفاء</value></data>
+  <data name="Btn_StopTracking" xml:space="preserve"><value>إيقاف التتبع</value></data>
+  <data name="Btn_ReturnToTools" xml:space="preserve"><value>العودة لصفحة الأدوات</value></data>
+  <data name="Btn_Refresh" xml:space="preserve"><value>تحديث</value></data>
+  <data name="Btn_Close" xml:space="preserve"><value>إغلاق</value></data>
+  <data name="Msg_InstallStarted" xml:space="preserve"><value>جارٍ التثبيت...</value></data>
+  <data name="Msg_InstallProgress" xml:space="preserve"><value>جارٍ التنزيل والتثبيت...</value></data>
+  <data name="Msg_InstallSucceeded" xml:space="preserve"><value>تم تثبيت الأداة.</value></data>
+  <data name="Msg_InstallFailed" xml:space="preserve"><value>لم ينجح التثبيت.</value></data>
+  <data name="Msg_ToolRunning" xml:space="preserve"><value>الأداة تعمل الآن: {0}</value></data>
+  <data name="Msg_ToolExited" xml:space="preserve"><value>تم إغلاق {0}</value></data>
+  <data name="Msg_ToolExitedToastTitle" xml:space="preserve"><value>تم إغلاق الأداة</value></data>
+  <data name="Msg_ToolLaunchFailed" xml:space="preserve"><value>تعذّر فتح الأداة</value></data>
+  <data name="Msg_ToolLaunchFailed_Detail" xml:space="preserve"><value>ربما لم تُثبَّت بعد، أو لم يُعثر على ملف برنامجها. جرّب «تثبيت» أو «حدد ملف البرنامج».</value></data>
+  <data name="Setting_AutoReturnAfterToolExit" xml:space="preserve"><value>العودة إلى التطبيق بعد إغلاق الأداة</value></data>
+  <data name="Setting_AutoReturnAfterToolExit_Desc" xml:space="preserve"><value>عند إغلاق أداة مساعدة فُتحت من هذا التطبيق تظهر صفحة الأدوات من جديد.</value></data>
+  <data name="Card_ProcessServiceSystemInformer" xml:space="preserve"><value>العمليات والخدمات (System Informer)</value></data>
+  <data name="Card_ProcessServiceSystemInformer_Desc" xml:space="preserve"><value>عرض متقدم للعمليات والخدمات متاح عبر System Informer. ثبّته أو افتحه من الأدوات الاحترافية.</value></data>
+  <data name="Btn_OpenProcessServiceHelper" xml:space="preserve"><value>فتح العمليات والخدمات</value></data>
+  <data name="Page_ProcessServiceHelper_Title" xml:space="preserve"><value>العمليات والخدمات</value></data>
+  <data name="Page_ProcessServiceHelper_Subtitle" xml:space="preserve"><value>العرض المتقدم متاح عبر System Informer (الأدوات الاحترافية).</value></data>
+  <data name="Msg_ProcessServiceViaSystemInformer" xml:space="preserve"><value>WinTweaker لا يكرر إدارة العمليات أو الخدمات المتقدمة. استخدم System Informer لشجرة العمليات والخدمات والتصحيح.</value></data>
+  <data name="Btn_OpenSystemInformer" xml:space="preserve"><value>فتح System Informer</value></data>
+  <data name="Btn_OpenProfessionalTools" xml:space="preserve"><value>فتح صفحة الأدوات</value></data>
+  <data name="Msg_ProcessServiceReadyToOpen" xml:space="preserve"><value>System Informer مثبت. انقر للفتح.</value></data>
+  <data name="Msg_ProcessServiceInstallFromTools" xml:space="preserve"><value>ثبّت System Informer من الأدوات الاحترافية ثم افتحه من هنا.</value></data>
+  <data name="Card_DeepUninstallBCU" xml:space="preserve"><value>تريد إزالة برامج أخرى؟</value></data>
+  <data name="Card_DeepUninstallBCU_Desc" xml:space="preserve"><value>هذه الصفحة تتعامل فقط مع التطبيقات التي جاءت مع Windows أو من متجر Microsoft. للبرامج الأخرى والملفات التي تتركها خلفها استخدم أداة BCUninstaller في صفحة الأدوات.</value></data>
+  <data name="Msg_DeepCleanBleachBit" xml:space="preserve"><value>تريد تنظيفاً أعمق (مخلفات المتصفح وغيرها)؟ استخدم أداة BleachBit في صفحة الأدوات.</value></data>
+  <data name="Card_StorageAnalyzer" xml:space="preserve"><value>ما الذي يشغل المساحة؟</value></data>
+  <data name="Card_StorageAnalyzer_Desc" xml:space="preserve"><value>اختر قرصاً واضغط «افحص هذا القرص». انقر مرتين على مجلد لترى ما بداخله. المجلدات الكبيرة تحتاج لحظة لحساب حجمها. انقر بالزر الأيمن على عنصر لفتحه في مستكشف الملفات.</value></data>
+  <data name="StorageAnalyzer_SelectDrive" xml:space="preserve"><value>اختر القرص</value></data>
+  <data name="Btn_Analyze" xml:space="preserve"><value>افحص هذا القرص</value></data>
+  <data name="Placeholder_SearchStorage" xml:space="preserve"><value>ابحث بالاسم...</value></data>
+  <data name="Btn_OpenInExplorer" xml:space="preserve"><value>فتح في مستكشف الملفات</value></data>
+  <data name="Btn_CopyPath" xml:space="preserve"><value>نسخ المسار</value></data>
+  <data name="Col_Name" xml:space="preserve"><value>الاسم</value></data>
+  <data name="Col_Type" xml:space="preserve"><value>النوع</value></data>
+  <data name="Col_PercentOfParent" xml:space="preserve"><value>النسبة</value></data>
+  <data name="Col_Items" xml:space="preserve"><value>العناصر</value></data>
+  <data name="Col_Modified" xml:space="preserve"><value>آخر تغيير</value></data>
+  <data name="Type_Folder" xml:space="preserve"><value>مجلد</value></data>
+  <data name="Type_File" xml:space="preserve"><value>ملف</value></data>
+  <data name="StorageAnalyzer_TopLargest" xml:space="preserve"><value>أكبر العناصر هنا</value></data>
+  <data name="Status_Calculating" xml:space="preserve"><value>جارٍ الحساب...</value></data>
+  <data name="Status_AccessDenied" xml:space="preserve"><value>غير مسموح بالاطلاع</value></data>
+  <data name="Status_UnknownSize" xml:space="preserve"><value>الحجم غير معروف</value></data>
+  <data name="Status_Scanning" xml:space="preserve"><value>جاري المسح…</value></data>
+  <data name="Option_IncludeHiddenSystem" xml:space="preserve"><value>أظهر الملفات المخفية أيضاً</value></data>
+  <data name="Option_SkipProtectedFolders" xml:space="preserve"><value>تجاوز مجلدات Windows والبرامج</value></data>
+  <data name="StorageAnalyzer_NoDriveSelected" xml:space="preserve"><value>اختر قرصاً واضغط «افحص هذا القرص».</value></data>
+  <data name="StorageAnalyzer_NoItems" xml:space="preserve"><value>هذا المجلد فارغ.</value></data>
+  <data name="Menu_Open" xml:space="preserve"><value>فتح</value></data>
+  <data name="Btn_Yes" xml:space="preserve"><value>نعم</value></data>
+  <data name="Msg_NoChangesApplied" xml:space="preserve"><value>لم يتم تغيير أي شيء.</value></data>
+  <data name="Msg_RestorePointRequired_Title" xml:space="preserve"><value>تعذّر إنشاء النسخة الاحتياطية للأمان</value></data>
+  <data name="Msg_RestorePointCreated_Detail" xml:space="preserve"><value>حفظ Windows لقطة من إعداداته. إذا حدثت مشكلة لاحقاً يمكنك الرجوع إليها: افتح قائمة ابدأ، اكتب «إنشاء نقطة استعادة»، ثم اختر «استعادة النظام».</value></data>
+  <data name="Msg_RestorePointFailed_Title" xml:space="preserve"><value>لم يتم إنشاء نقطة الاستعادة</value></data>
+  <data name="Msg_CopiedToClipboard" xml:space="preserve"><value>تم النسخ. يمكنك الآن لصقه في أي مكان.</value></data>
+  <data name="Msg_CopyFailed" xml:space="preserve"><value>تعذّر النسخ. حاول مرة أخرى.</value></data>
+  <data name="Title_SomethingWentWrong" xml:space="preserve"><value>حدث خطأ</value></data>
+  <data name="Msg_ErrorDetailsFormat" xml:space="preserve"><value>التفاصيل: {0}</value></data>
+  <data name="Msg_NeedsAdmin_Title" xml:space="preserve"><value>مطلوب صلاحيات المسؤول</value></data>
+  <data name="Msg_NeedsAdmin_Restart" xml:space="preserve"><value>هذا الإجراء يغيّر أشياء على مستوى الجهاز كله، لذلك يجب تشغيل التطبيق كمسؤول. هل تريد إعادة تشغيل التطبيق كمسؤول الآن؟</value></data>
+  <data name="Btn_RestartAsAdmin" xml:space="preserve"><value>إعادة التشغيل كمسؤول</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>نعم</value></data>
+  <data name="Common_No" xml:space="preserve"><value>لا</value></data>
+  <data name="Common_On" xml:space="preserve"><value>مفعّل</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>متوقف</value></data>
+  <data name="Info_RestorePoint_Title" xml:space="preserve"><value>ما هي نقطة الاستعادة؟</value></data>
+  <data name="Info_RestorePoint" xml:space="preserve"><value>نقطة الاستعادة هي لقطة من إعدادات Windows وملفات النظام (وليست صورك أو مستنداتك). إذا سبّب أي تغيير مشكلة يستطيع Windows الرجوع إلى هذه اللقطة. إنشاؤها آمن ويستهلك مساحة صغيرة من القرص.</value></data>
+  <data name="Info_Settings_Page" xml:space="preserve"><value>هذه الإعدادات تغيّر هذا التطبيق فقط وليس Windows. تُحفظ تلقائياً فور تغييرها.</value></data>
+  <data name="Info_Settings_ActivityLog" xml:space="preserve"><value>السجل (ويسمى أيضاً «Log») ملف نصي صغير. كل سطر فيه يذكر ما غيّره التطبيق ومتى. يساعدك أنت أو من يساعدك على معرفة ما حدث. إيقافه آمن.</value></data>
+  <data name="Info_Advanced_Page" xml:space="preserve"><value>لا شيء في هذه الصفحة يغيّر Windows من تلقاء نفسه. تساعدك على التراجع عن تغييرات أجراها هذا التطبيق وتمنحك وصولاً سريعاً إلى أدوات Windows المفيدة.</value></data>
+  <data name="Info_Advanced_Undo" xml:space="preserve"><value>يعيد آخر تغيير أجراه هذا التطبيق (مثلاً التطبيقات التي أزلتها للتو). يتذكر آخر تغيير فقط، وإلى أن تغلق التطبيق. للتغييرات الأقدم استخدم نقطة استعادة Windows.</value></data>
+  <data name="Info_Advanced_Backups" xml:space="preserve"><value>قبل بعض التغييرات يحفظ التطبيق ملفاً صغيراً يصف ما سيغيّره. تُحفظ هذه الملفات في هذا المجلد. لا تحتاج عادةً إلى فتحها.</value></data>
+  <data name="Info_Advanced_ExportImport" xml:space="preserve"><value>يحفظ إعدادات هذا التطبيق نفسه (اللغة والمظهر والخيارات) في ملف صغير من نوع JSON. حمّل الملف لاحقاً أو على جهاز آخر لتستعيد الإعدادات نفسها. لا يحتوي على إعدادات Windows.</value></data>
+  <data name="Msg_ExportSettings_Title" xml:space="preserve"><value>تم حفظ الإعدادات</value></data>
+  <data name="Msg_ExportSettings_DoneFormat" xml:space="preserve"><value>تم حفظ إعدادات التطبيق في:
+{0}</value></data>
+  <data name="Msg_ExportSettings_Failed" xml:space="preserve"><value>تعذّر حفظ الإعدادات</value></data>
+  <data name="Msg_ImportSettings_Failed" xml:space="preserve"><value>تعذّر تحميل الإعدادات</value></data>
+  <data name="Msg_ImportSettings_NotValid" xml:space="preserve"><value>هذا الملف ليس ملف إعدادات WinTweaker. اختر ملفاً تم حفظه باستخدام «حفظ إعدادات التطبيق في ملف».</value></data>
+  <data name="Info_Advanced_EventViewer" xml:space="preserve"><value>يفتح «عارض الأحداث» (Event Viewer)، وهو أداة في Windows تعرض الأخطاء والتحذيرات من Windows وبرامجك. مفيد عندما يسألك من يساعدك عن سبب المشكلة.</value></data>
+  <data name="Info_Advanced_Reliability" xml:space="preserve"><value>يفتح «مراقب الموثوقية» (Reliability Monitor)، وهو أداة في Windows تعرض مخططاً يومياً للأعطال والتحديثات الفاشلة والبرامج المثبتة.</value></data>
+  <data name="Info_Advanced_SystemInfo" xml:space="preserve"><value>يفتح «معلومات النظام» (System Information)، وهو أداة في Windows تعرض قائمة كاملة بمكونات الجهاز وبرامجه.</value></data>
+  <data name="Msg_WindowsToolFailed" xml:space="preserve"><value>تعذّر فتح أداة Windows</value></data>
+  <data name="Msg_ClearCache_DoneFormat" xml:space="preserve"><value>تم حذف {0} من ملفات السجل.</value></data>
+  <data name="Msg_ResetDefaults_Done" xml:space="preserve"><value>عادت إعدادات التطبيق إلى ما كانت عليه في البداية.</value></data>
+  <data name="Info_Debloat_Page" xml:space="preserve"><value>تعرض هذه الصفحة التطبيقات التي جاءت مع Windows أو من متجر Microsoft (تقنياً: «حزم AppX»). لكل تطبيق نصيحة: آمن للإزالة، حسب رغبتك، أو يُنصح بإبقائه. التطبيقات التي عليها «يُنصح بإبقائه» يحتاجها Windows ولا تُزال من هنا أبداً. يمكن غالباً إعادة تثبيت التطبيقات المُزالة من متجر Microsoft.</value></data>
+  <data name="Info_Debloat_QuickChoices" xml:space="preserve"><value>«الآمنة فقط» يضع العلامة على التطبيقات التي لا يحتاجها Windows مثل الألعاب والنسخ التجريبية والإعلانات. «الآمنة + Xbox و Teams» يضيف تطبيقات Xbox و Teams، فاختره فقط إذا كنت لا تستخدمها. «كل ما يمكن إزالته» يضع العلامة على كل التطبيقات ما عدا التي يحتاجها Windows؛ راجع القائمة جيداً بعد استخدامه.</value></data>
+  <data name="Debloat_Filters_Title" xml:space="preserve"><value>إظهار فقط</value></data>
+  <data name="Info_Debloat_Filters" xml:space="preserve"><value>استخدم هذه الخيارات لتقصير القائمة. «أجزاء من Windows» مكونات مدمجة يحتاجها Windows والأفضل تركها. «العناصر المخفية» مكونات مساعدة لا تظهر عادةً في قائمة ابدأ.</value></data>
+  <data name="Debloat_Category_Safe" xml:space="preserve"><value>آمن للإزالة</value></data>
+  <data name="Debloat_Category_Optional" xml:space="preserve"><value>حسب رغبتك</value></data>
+  <data name="Debloat_Category_Keep" xml:space="preserve"><value>يُنصح بإبقائه</value></data>
+  <data name="Info_Debloat_RemoveForMe" xml:space="preserve"><value>يزيل التطبيقات المحددة من حسابك أنت فقط. يبقى التطبيق لدى بقية مستخدمي الجهاز. هذا ألطف خيار. لاستعادة تطبيق اضغط «تراجع» في صفحة «خيارات إضافية» مباشرةً، أو ثبّته من جديد من متجر Microsoft.</value></data>
+  <data name="Info_Debloat_RemoveForAll" xml:space="preserve"><value>يزيل التطبيقات المحددة من هذا الحساب ومن النسخة التي يحتفظ بها Windows للحسابات الجديدة (تسمى «حزمة مُجهّزة» Provisioned package). يحتاج صلاحيات المسؤول. لاستعادة تطبيق ثبّته من جديد من متجر Microsoft.</value></data>
+  <data name="Info_Debloat_PreventReinstall" xml:space="preserve"><value>يحتفظ Windows بنسخة من بعض التطبيقات ويثبتها لكل حساب جديد (تسمى «حزمة مُجهّزة» Provisioned package). هذا الخيار يزيل تلك النسخة فتبدأ الحسابات الجديدة بدون التطبيق. الحسابات التي لديها التطبيق تحتفظ به. يحتاج صلاحيات المسؤول.</value></data>
+  <data name="Info_Debloat_SaveList" xml:space="preserve"><value>يكتب أسماء التطبيقات المحددة في ملف صغير. لا يُزال أي شيء. يمكنك استخدام الملف لاحقاً مع «استعادة التطبيقات المُزالة».</value></data>
+  <data name="Info_Debloat_BringBack" xml:space="preserve"><value>اختر ملف قائمة (حفظته أنت أو من مجلد النسخ الاحتياطية) وسيحاول التطبيق إعادة تلك التطبيقات. التطبيقات التي لم تعد ملفاتها على الجهاز يجب تثبيتها من جديد من متجر Microsoft.</value></data>
+  <data name="Debloat_Status_Scanning" xml:space="preserve"><value>جارٍ البحث عن التطبيقات المثبتة...</value></data>
+  <data name="Debloat_Status_LoadedFormat" xml:space="preserve"><value>تم العثور على {0} تطبيق.</value></data>
+  <data name="Debloat_Status_ScanFailedFormat" xml:space="preserve"><value>تعذّرت قراءة قائمة التطبيقات. التفاصيل: {0}</value></data>
+  <data name="Debloat_Status_ProfileSafe" xml:space="preserve"><value>تم تحديد {0} من التطبيقات الآمنة. راجع القائمة ثم اضغط أحد أزرار الإزالة.</value></data>
+  <data name="Debloat_Status_ProfileXboxTeams" xml:space="preserve"><value>تم تحديد {0} تطبيق (الآمنة و Xbox و Teams). راجع القائمة قبل الإزالة.</value></data>
+  <data name="Debloat_Status_ProfileAll" xml:space="preserve"><value>تم تحديد {0} تطبيق — كل شيء ما عدا ما يحتاجه Windows. راجع القائمة جيداً قبل الإزالة.</value></data>
+  <data name="Debloat_Status_Unticked" xml:space="preserve"><value>لا يوجد أي تطبيق محدد الآن.</value></data>
+  <data name="Debloat_NothingTicked_Title" xml:space="preserve"><value>لم تحدد أي تطبيق</value></data>
+  <data name="Debloat_NothingTicked" xml:space="preserve"><value>ضع علامة على تطبيق واحد على الأقل في القائمة أولاً. التطبيقات التي عليها «يُنصح بإبقائه» لا يمكن إزالتها من هنا.</value></data>
+  <data name="Debloat_Export_NothingTicked" xml:space="preserve"><value>ضع علامة على التطبيقات التي تريدها في القائمة أولاً.</value></data>
+  <data name="Debloat_Confirm_CurrentUser_Title" xml:space="preserve"><value>هل تريد إزالة هذه التطبيقات من حسابك؟</value></data>
+  <data name="Debloat_Confirm_CurrentUser_Format" xml:space="preserve"><value>ستتم إزالة {0} تطبيق من حسابك. يمكنك استعادتها بزر «تراجع» (صفحة خيارات إضافية) أو من متجر Microsoft.</value></data>
+  <data name="Debloat_Confirm_AllUsers_Title" xml:space="preserve"><value>هل تريد إزالة هذه التطبيقات من كل حسابات الجهاز؟</value></data>
+  <data name="Debloat_Confirm_AllUsers_Format" xml:space="preserve"><value>ستتم إزالة {0} تطبيق من الجميع، بما في ذلك الحسابات المستقبلية. لاستعادتها ستحتاج إلى تثبيتها من جديد من متجر Microsoft.</value></data>
+  <data name="Debloat_Confirm_Prevent_Title" xml:space="preserve"><value>هل تريد إيقاف إضافة هذه التطبيقات للحسابات الجديدة؟</value></data>
+  <data name="Debloat_Confirm_Prevent_Format" xml:space="preserve"><value>ستبدأ الحسابات الجديدة على هذا الجهاز بدون هذه التطبيقات ({0}). الحسابات الحالية تحتفظ بها.</value></data>
+  <data name="Debloat_Confirm_RemoveButton" xml:space="preserve"><value>إزالة</value></data>
+  <data name="Debloat_Confirm_PreventButton" xml:space="preserve"><value>نعم، أوقف إضافتها</value></data>
+  <data name="Debloat_Status_SafetyBackup" xml:space="preserve"><value>جارٍ إنشاء نسخة احتياطية للأمان أولاً (نقطة استعادة Windows)...</value></data>
+  <data name="Debloat_Status_Removing" xml:space="preserve"><value>جارٍ إزالة التطبيقات. قد يستغرق ذلك دقيقة...</value></data>
+  <data name="Debloat_Status_Preventing" xml:space="preserve"><value>جارٍ العمل...</value></data>
+  <data name="Debloat_Status_DoneFormat" xml:space="preserve"><value>تم: أُزيل {0}، وتعذّرت إزالة {1}.</value></data>
+  <data name="Debloat_Status_PreventDoneFormat" xml:space="preserve"><value>تم: عولج {0} تطبيق، وفشل {1}.</value></data>
+  <data name="Debloat_Status_FailedHint" xml:space="preserve"><value>بعض التطبيقات محمية من Windows أو قيد الاستخدام؛ أغلقها وحاول مرة أخرى.</value></data>
+  <data name="Debloat_Status_ErrorFormat" xml:space="preserve"><value>حدث خطأ. التفاصيل: {0}</value></data>
+  <data name="Debloat_Status_ExportedFormat" xml:space="preserve"><value>تم حفظ قائمة {0} تطبيق في {1}</value></data>
+  <data name="Debloat_Status_Restoring" xml:space="preserve"><value>جارٍ استعادة التطبيقات...</value></data>
+  <data name="Debloat_Restore_Title" xml:space="preserve"><value>استعادة التطبيقات المُزالة</value></data>
+  <data name="Debloat_Restore_ResultFormat" xml:space="preserve"><value>تمت استعادة {0} تطبيق. تعذّرت استعادة {1}.</value></data>
+  <data name="Debloat_Restore_StoreHint" xml:space="preserve"><value>للتطبيقات التي تعذّرت استعادتها افتح متجر Microsoft وابحث عن التطبيق وثبّته من جديد.</value></data>
+  <data name="Debloat_Undo_ActionName" xml:space="preserve"><value>أُزيلت تطبيقات (التراجع يعيدها)</value></data>
+  <data name="Info_TempClean_Title" xml:space="preserve"><value>ما هي الملفات المؤقتة؟</value></data>
+  <data name="Info_TempClean_Page" xml:space="preserve"><value>أثناء عملها تكتب البرامج ملفات مساعدة في مجلد خاص اسمه «Temp» وكثيراً ما تنسى حذفها. تتراكم هذه «الملفات المؤقتة» وتضيّع مساحة القرص. حذفها آمن: البرامج تنشئ ملفات جديدة عندما تحتاجها.</value></data>
+  <data name="TempClean_Step1" xml:space="preserve"><value>الخطوة 1 — اعرف كم مساحة يمكنك استرجاعها</value></data>
+  <data name="TempClean_Step2" xml:space="preserve"><value>الخطوة 2 — احذف الملفات المتروكة</value></data>
+  <data name="TempClean_More_Title" xml:space="preserve"><value>المزيد</value></data>
+  <data name="Info_TempClean_Delete" xml:space="preserve"><value>يحذف الملفات المؤقتة التي عُثر عليها في الخطوة 1. الملفات التي ما زال برنامج يستخدمها تُستثنى تلقائياً. تُحذف الملفات نهائياً (لا تذهب إلى سلة المحذوفات)، لكن لا يضيع شيء مهم.</value></data>
+  <data name="Info_TempClean_OpenFolder" xml:space="preserve"><value>يفتح المجلد في مستكشف الملفات لتشاهد الملفات بنفسك. لا يُحذف أي شيء.</value></data>
+  <data name="TempClean_NothingFound" xml:space="preserve"><value>لا شيء للتنظيف — لا توجد ملفات متروكة الآن.</value></data>
+  <data name="TempClean_Confirm_Title" xml:space="preserve"><value>هل تريد حذف الملفات المتروكة؟</value></data>
+  <data name="TempClean_Confirm_Format" xml:space="preserve"><value>سيُحذف {0} ملف مؤقت (حوالي {1}) نهائياً. هي مخلفات وحذفها آمن. لن تُمس مستنداتك وصورك.</value></data>
+  <data name="TempClean_Confirm_Button" xml:space="preserve"><value>حذف</value></data>
+  <data name="Info_Storage_Page" xml:space="preserve"><value>«القرص» (C: أو D: ...) هو المكان الذي تُحفظ فيه ملفاتك وبرامجك. هذه الصفحة تعرض وتقيس فقط، ولا تحذف أو تنقل أي شيء.</value></data>
+  <data name="Storage_UsedLabel" xml:space="preserve"><value>مستخدم</value></data>
+  <data name="Msg_UsedFormat" xml:space="preserve"><value>المستخدم: {0} من {1}</value></data>
+  <data name="Storage_FreeFormat" xml:space="preserve"><value>المتاح: {0}</value></data>
+  <data name="Storage_DriveNameFormat" xml:space="preserve"><value>الاسم: {0}</value></data>
+  <data name="Btn_StorageUp" xml:space="preserve"><value>المجلد الأعلى</value></data>
+  <data name="Info_Storage_Hidden" xml:space="preserve"><value>يخفي Windows بعض الملفات والمجلدات التي يحتاجها لنفسه (ملفات «مخفية» وملفات «نظام»). ضع العلامة لتُحسب أيضاً. هذا للمشاهدة فقط، فلا تحذف مثل هذه الملفات.</value></data>
+  <data name="Info_Storage_Protected" xml:space="preserve"><value>يستثني المجلدات «Windows» و«Program Files» و«ProgramData». هذه تخص Windows وبرامجك، فلا يمكنك تحرير مساحة فيها يدوياً. تجاوزها يجعل الفحص أسرع أيضاً.</value></data>
+  <data name="Info_Startup_Page" xml:space="preserve"><value>بعض البرامج تطلب من Windows فتحها في كل مرة تشغّل فيها الجهاز («برامج بدء التشغيل»). إيقاف برنامج هنا لا يزيله، بل يمنعه فقط من الفتح تلقائياً، ويمكنك فتحه متى شئت. يحتفظ التطبيق بملاحظة لتتمكن من إعادة تشغيله.</value></data>
+  <data name="Info_Startup_TickSafe" xml:space="preserve"><value>يضع العلامة على البرامج غير اللازمة لعمل Windows، مثل برامج المحادثة ومشغلات الألعاب وبرامج التحديث. لا يُوقف أي شيء حتى تضغط «أوقف البرامج المحددة».</value></data>
+  <data name="Info_Startup_TurnOff" xml:space="preserve"><value>لن تُفتح البرامج المحددة تلقائياً عند بدء Windows. تبقى مثبتة ويمكنك فتحها بنفسك. آمن ويسهل التراجع عنه بزر «أعد تشغيل البرامج المحددة».</value></data>
+  <data name="Info_Startup_TurnOn" xml:space="preserve"><value>يجعل البرامج المحددة تبدأ مع Windows من جديد. يعمل مع البرامج التي أُوقفت بهذا التطبيق.</value></data>
+  <data name="Startup_State_On" xml:space="preserve"><value>مفعّل — يبدأ مع Windows</value></data>
+  <data name="Startup_State_Off" xml:space="preserve"><value>متوقف</value></data>
+  <data name="Startup_State_OffByApp" xml:space="preserve"><value>متوقف — أوقفه هذا التطبيق</value></data>
+  <data name="Startup_State_ViewOnly" xml:space="preserve"><value>للعرض فقط — لا يمكن تغييره من هنا</value></data>
+  <data name="Startup_Advice_Keep" xml:space="preserve"><value>النصيحة: الأفضل إبقاؤه مفعّلاً.</value></data>
+  <data name="Startup_Advice_Safe" xml:space="preserve"><value>النصيحة: لا بأس بإيقافه.</value></data>
+  <data name="Startup_Advice_Optional" xml:space="preserve"><value>النصيحة: حسب رغبتك.</value></data>
+  <data name="Startup_Advice_Review" xml:space="preserve"><value>النصيحة: اعرف ما هو قبل إيقافه.</value></data>
+  <data name="Startup_Reason_Unknown" xml:space="preserve"><value>التطبيق لا يتعرف على هذا البرنامج.</value></data>
+  <data name="Startup_Reason_Security" xml:space="preserve"><value>يحمي الجهاز (مضاد فيروسات أو أمان). مهم.</value></data>
+  <data name="Startup_Reason_Audio" xml:space="preserve"><value>يتبع نظام الصوت. إيقافه قد يؤثر على مزايا الصوت.</value></data>
+  <data name="Startup_Reason_Driver" xml:space="preserve"><value>يتبع بطاقة الرسوم. إيقافه قد يؤثر على أدوات العرض.</value></data>
+  <data name="Startup_Reason_Peripheral" xml:space="preserve"><value>يتبع الفأرة أو لوحة المفاتيح أو جهازاً آخر. قد تتوقف الأزرار أو المزايا الإضافية بدونه.</value></data>
+  <data name="Startup_Reason_Rgb" xml:space="preserve"><value>يتحكم في الإضاءة أو الشكل. إيقافه يغيّر المظهر فقط.</value></data>
+  <data name="Startup_Reason_Chat" xml:space="preserve"><value>برنامج محادثة أو اتصال. يمكنك فتحه بنفسك عند الحاجة.</value></data>
+  <data name="Startup_Reason_GameLauncher" xml:space="preserve"><value>مشغّل ألعاب. لا يحتاج أن يبدأ مع Windows.</value></data>
+  <data name="Startup_Reason_CloudSync" xml:space="preserve"><value>يزامن الملفات مع التخزين السحابي. عند إيقافه تتم المزامنة فقط بعد أن تفتحه.</value></data>
+  <data name="Startup_Reason_Updater" xml:space="preserve"><value>يتحقق من تحديثات برنامج. عند إيقافه قد تتأخر التحديثات.</value></data>
+  <data name="Startup_Reason_Productivity" xml:space="preserve"><value>برنامج للاستخدام اليومي. يمكنك فتحه بنفسك عند الحاجة.</value></data>
+  <data name="Startup_TechInfo_Format" xml:space="preserve"><value>تفاصيل تقنية
+مسجّل في: {0}
+ملف البرنامج: {1}</value></data>
+  <data name="Startup_EmptyList" xml:space="preserve"><value>لا توجد برامج لعرضها هنا.</value></data>
+  <data name="Startup_Confirm_Off_Title" xml:space="preserve"><value>هل تريد إيقاف برامج بدء التشغيل هذه؟</value></data>
+  <data name="Startup_Confirm_Off_Format" xml:space="preserve"><value>لن يُفتح {0} برنامج تلقائياً عند بدء Windows. تبقى مثبتة، ويمكنك إعادة تشغيلها من هنا في أي وقت.</value></data>
+  <data name="Info_Power_Page" xml:space="preserve"><value>وضع الطاقة (يسميه Windows «خطة الطاقة» Power plan) مجموعة قواعد تحدد كم من الطاقة يستخدم الجهاز: طاقة أكثر تعني سرعة أكبر، وطاقة أقل تعني جهازاً أبرد وأهدأ وبطارية تدوم أطول. «متوازن» هو أفضل اختيار لمعظم الناس.</value></data>
+  <data name="Power_Loading" xml:space="preserve"><value>جارٍ قراءة أوضاع الطاقة...</value></data>
+  <data name="Power_NoneFound" xml:space="preserve"><value>لم يُعثر على أوضاع طاقة في هذا الجهاز.</value></data>
+  <data name="Power_LoadFailed" xml:space="preserve"><value>تعذّرت قراءة أوضاع الطاقة. اضغط «تحديث القائمة».</value></data>
+  <data name="Power_CountFormat" xml:space="preserve"><value>أوضاع الطاقة في هذا الجهاز: {0}</value></data>
+  <data name="Power_ActiveFormat" xml:space="preserve"><value>المستخدم الآن: {0}</value></data>
+  <data name="Power_InUse" xml:space="preserve"><value>✓ مستخدم الآن</value></data>
+  <data name="Power_UseThis" xml:space="preserve"><value>استخدم هذا الوضع</value></data>
+  <data name="Power_Switching" xml:space="preserve"><value>جارٍ تبديل وضع الطاقة...</value></data>
+  <data name="Power_SwitchedFormat" xml:space="preserve"><value>تم. وضع الطاقة الآن «{0}».</value></data>
+  <data name="Power_SwitchFailed" xml:space="preserve"><value>تعذّر تغيير وضع الطاقة. لم يتغير شيء.</value></data>
+  <data name="Power_Confirm_Title" xml:space="preserve"><value>هل تريد تغيير وضع الطاقة؟</value></data>
+  <data name="Power_Confirm_Format" xml:space="preserve"><value>التبديل إلى «{0}»؟ يعمل فوراً ويمكنك الرجوع في أي وقت.</value></data>
+  <data name="Power_TechInfoFormat" xml:space="preserve"><value>يسمي Windows هذا «خطة طاقة» (Power plan). لكل خطة رقم تعريف (يسمى GUID) قد تذكره الشروحات التقنية.
+
+رقم تعريف هذه الخطة:
+{0}</value></data>
+  <data name="Power_Explain_Balanced" xml:space="preserve"><value>مزيج جيد بين السرعة وتوفير الطاقة. الأفضل لمعظم الناس.</value></data>
+  <data name="Power_Explain_High" xml:space="preserve"><value>سرعة أكبر. يستهلك الجهاز كهرباء أكثر وقد يصبح أسخن وأعلى صوتاً. في الحاسوب المحمول تنفد البطارية أسرع.</value></data>
+  <data name="Power_Explain_Saver" xml:space="preserve"><value>يوفر الطاقة ويطيل عمر البطارية. قد يبدو الجهاز أبطأ قليلاً.</value></data>
+  <data name="Power_Explain_Ultimate" xml:space="preserve"><value>أقصى سرعة ممكنة مع أعلى استهلاك للكهرباء. مخصص للحواسيب المكتبية القوية.</value></data>
+  <data name="Power_Explain_Custom" xml:space="preserve"><value>وضع خاص أضافته الشركة المصنّعة للجهاز أو أحد البرامج.</value></data>
+  <data name="Info_Tools_Page" xml:space="preserve"><value>هذه الأدوات ليست من صنع WinTweaker. تُنزَّل من مصادرها الرسمية (عبر مثبّت Windows المسمى «winget» عند الإمكان) وتُحفظ في مجلد WinTweaker الخاص بحسابك. الأدوات الموصوفة بأنها «للمستخدمين ذوي الخبرة» قد تغيّر Windows بعمق، فاقرأ ما تفعله الأداة قبل استخدامها.</value></data>
+  <data name="Info_Tools_Logs" xml:space="preserve"><value>كل تثبيت أو تحديث يكتب ملفاً نصياً بما حدث. تفيدك هذه الملفات إذا فشل التثبيت وطلبت المساعدة من أحد.</value></data>
+  <data name="Tool_Status_Checking" xml:space="preserve"><value>جارٍ الفحص...</value></data>
+  <data name="Info_Tools_CardButtons" xml:space="preserve"><value>تثبيت: ينزّل الأداة ويجهزها.
+فتح: يشغّل الأداة.
+تحديث الأداة: يجلب أحدث إصدار.
+زيارة الموقع: يفتح صفحة الجهة المنتجة في المتصفح.
+حدد ملف البرنامج: يظهر فقط إذا كانت الأداة مثبتة ولم يجدها التطبيق، فتدلّه بنفسك على ملف ‎.exe الخاص بها.</value></data>
+  <data name="Info_Tools_NeedsAdmin" xml:space="preserve"><value>تطلب هذه الأداة صلاحيات المسؤول عند تشغيلها (سيعرض Windows سؤال «هل تريد السماح...»).</value></data>
+  <data name="Msg_UpdateStarted" xml:space="preserve"><value>جارٍ التحديث...</value></data>
+  <data name="Msg_UpdateSucceeded" xml:space="preserve"><value>الأداة محدَّثة.</value></data>
+  <data name="Msg_UpdateFailed" xml:space="preserve"><value>لم ينجح التحديث.</value></data>
+  <data name="Tool_RemoteScript_Confirm_Title" xml:space="preserve"><value>تنزيل وتشغيل سكربت من الإنترنت؟</value></data>
+  <data name="Tool_RemoteScript_Confirm_Format" xml:space="preserve"><value>«{0}» ليس برنامجاً عادياً. في كل مرة تفتحه تُنزَّل مجموعة أوامر («سكربت») من الإنترنت وتُشغَّل على هذا الجهاز بصلاحيات كاملة. هو من صنع جهات أخرى وليس من WinTweaker، ولا يستطيع هذا التطبيق التحقق مما يفعله.
+
+تابع فقط إذا كنت تثق به وتعرف ما تريد فعله به.</value></data>
+  <data name="Tool_RemoteScript_Confirm_Button" xml:space="preserve"><value>أثق به، تابع</value></data>
+  <data name="Info_Overclock_Title" xml:space="preserve"><value>ما هو كسر السرعة (Overclocking)؟</value></data>
+  <data name="Info_Overclock_Page" xml:space="preserve"><value>«كسر السرعة» (Overclocking) يعني جعل المعالج أو بطاقة الرسوم يعملان أسرع من إعداد المصنع. قد يعطي سرعة أكبر، لكنه يزيد الحرارة والضجيج وقد يجعل الجهاز غير مستقر. هو لذوي الخبرة. إن لم تكن متأكداً فلست بحاجة إليه، فجهازك يعمل جيداً بدونه.</value></data>
+  <data name="Overclock_CpuFormat" xml:space="preserve"><value>معالجك: {0}</value></data>
+  <data name="Overclock_GpuFormat" xml:space="preserve"><value>بطاقة الرسوم لديك: {0}</value></data>
+  <data name="Info_Cpu_Page" xml:space="preserve"><value>المعالج (CPU) هو «عقل» الجهاز.
+• الاستخدام: مدى انشغاله. بقاؤه قرب 100% لفترة طويلة يعني أن الجهاز يعمل بجهد.
+• الحرارة: حتى نحو 85 درجة مئوية تحت العمل الثقيل أمر طبيعي لمعظم الأجهزة.
+• السرعة: سرعة عمله الآن بوحدة MHz، وتزيد وتنقص تلقائياً.
+• سرعة المروحة: سرعة دوران مروحة التبريد.
+بعض الأجهزة لا تعطي كل القيم، وعندها يظهر «غير متاح على هذا الجهاز».</value></data>
+  <data name="Info_Gpu_Page" xml:space="preserve"><value>بطاقة الرسوم (GPU) ترسم كل ما تراه على الشاشة وتقوم بالعمل الثقيل في الألعاب والفيديو.
+• الاستخدام: مدى انشغالها.
+• الحرارة: حتى نحو 85 درجة مئوية في الألعاب أمر طبيعي لمعظم البطاقات.
+• السرعة وسرعة المروحة: سرعة عمل البطاقة ومروحتها الآن.
+بعض الأجهزة لا تعطي كل القيم، وعندها يظهر «غير متاح على هذا الجهاز».</value></data>
+  <data name="Info_Ram_Page" xml:space="preserve"><value>الذاكرة (RAM) هي مساحة العمل المؤقتة للجهاز: كل برنامج مفتوح وكل تبويب في المتصفح يستهلك جزءاً منها. عندما تكاد تمتلئ يصبح الجهاز بطيئاً، وإغلاق البرامج التي لا تحتاجها يحررها. وهي تختلف عن مساحة التخزين التي تُحفظ فيها ملفاتك.</value></data>
+  <data name="Ram_SlotsFormat" xml:space="preserve"><value>{0} من {1}</value></data>
+  <data name="Info_Network_Page" xml:space="preserve"><value>• التنزيل: بيانات تصل إلى جهازك (فتح الصفحات، مشاهدة الفيديو).
+• الرفع: بيانات تخرج من جهازك (إرسال الملفات، مكالمات الفيديو).
+• MB/s تعني ميغابايت في الثانية، والأكبر أسرع.
+• «الأكثر استخداماً» هو البرنامج الذي ينقل أكبر قدر من البيانات الآن.
+هذه الصفحة تقيس فقط ولا تغيّر شيئاً.</value></data>
+  <data name="Net_ConnectionFormat" xml:space="preserve"><value>الاتصال: {0}</value></data>
+  <data name="Net_AdapterFormat" xml:space="preserve"><value>جهاز الشبكة: {0}</value></data>
+  <data name="Net_IpFormat" xml:space="preserve"><value>عنوان هذا الجهاز على الشبكة (IP): {0}</value></data>
+  <data name="Net_DownloadFormat" xml:space="preserve"><value>التنزيل: {0}</value></data>
+  <data name="Net_UploadFormat" xml:space="preserve"><value>الرفع: {0}</value></data>
+  <data name="Net_PeakFormat" xml:space="preserve"><value>الأسرع حتى الآن: {0}</value></data>
+  <data name="Net_TopAppFormat" xml:space="preserve"><value>الأكثر استخداماً: {0}</value></data>
+  <data name="Page_SystemInfo_Subtitle" xml:space="preserve"><value>أهم الحقائق عن جهازك. مفيدة عند طلب المساعدة أو للتأكد من أن برنامجاً ما سيعمل.</value></data>
+  <data name="Info_SysInfo_Page" xml:space="preserve"><value>هذه الصفحة تقرأ المعلومات من Windows فقط ولا تغيّر شيئاً. قد تظهر بعض القيم «غير معروف» إذا لم يعطها الجهاز.</value></data>
+  <data name="SysInfo_Section_Windows" xml:space="preserve"><value>Windows</value></data>
+  <data name="SysInfo_Section_Hardware" xml:space="preserve"><value>العتاد</value></data>
+  <data name="SysInfo_Section_Security" xml:space="preserve"><value>مزايا الأمان</value></data>
+  <data name="Info_SysInfo_Hardware" xml:space="preserve"><value>• المعالج: «عقل» الجهاز.
+• الأنوية: عدد «العمال» المستقلين داخل المعالج. كلما زادت أمكن تنفيذ مهام أكثر في الوقت نفسه.
+• الخيوط (Threads): عدد المهام التي ينفذها هؤلاء العمال معاً (غالباً اثنتان لكل نواة).
+• الذاكرة (RAM): مساحة العمل المؤقتة للبرامج المفتوحة.
+• قرص Windows: القرص المثبَّت عليه Windows، وهو غالباً C:.</value></data>
+  <data name="Info_SysInfo_Tpm" xml:space="preserve"><value>TPM شريحة أمان صغيرة تحفظ كلمات المرور ومفاتيح التشفير بأمان. يحتاج Windows 11 إلى الإصدار 2.0 منها. لا يلزمك فعل أي شيء بخصوصها.</value></data>
+  <data name="SysInfo_TpmYesFormat" xml:space="preserve"><value>نعم، الإصدار {0}</value></data>
+  <data name="Info_SysInfo_SecureBoot" xml:space="preserve"><value>الإقلاع الآمن (Secure Boot) يتحقق عند كل تشغيل للجهاز من أن البرامج الموثوقة فقط هي التي تبدأ. «مفعّل» هو الإعداد الآمن، ويتوقعه Windows 11.</value></data>
+  <data name="Info_SysInfo_Uefi" xml:space="preserve"><value>البرنامج الصغير الموجود على اللوحة الأم الذي يشغّل الجهاز قبل تحميل Windows. UEFI هو النوع الحديث، و«BIOS» هو النوع الأقدم الموجود في الأجهزة القديمة.</value></data>
+  <data name="SysInfo_Uefi" xml:space="preserve"><value>UEFI (حديث)</value></data>
+  <data name="SysInfo_LegacyBios" xml:space="preserve"><value>BIOS (النوع الأقدم)</value></data>
+  <data name="SysInfo_DriveSizeFormat" xml:space="preserve"><value>الحجم: {0} — المتاح: {1}</value></data>
+</root>

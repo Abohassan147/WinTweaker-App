@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="WinTweaker.Views.WhyExternalToolPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:markup="using:WinTweaker.Markup"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid Padding="0,24,0,24" MaxWidth="920" RowSpacing="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0" ColumnSpacing="12">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Button
+                x:Name="BackButton"
+                Grid.Column="0"
+                VerticalAlignment="Top"
+                Content="{markup:Loc Key=Btn_Back}"
+                Click="BackButton_Click" />
+            <StackPanel Grid.Column="1" Spacing="2">
+                <TextBlock
+                    Text="{markup:Loc Key=Page_WhyExternal_Title}"
+                    FontSize="24"
+                    FontWeight="SemiBold"
+                    TextWrapping="WrapWholeWords" />
+                <TextBlock
+                    Text="{markup:Loc Key=Page_WhyExternal_Subtitle}"
+                    Opacity="0.85"
+                    TextWrapping="WrapWholeWords" />
+            </StackPanel>
+        </Grid>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Padding="0,0,16,0">
+            <StackPanel Spacing="16" HorizontalAlignment="Stretch">
+                <TextBlock
+                    Text="{markup:Loc Key=Page_WhyExternal_Body1}"
+                    TextWrapping="WrapWholeWords"
+                    LineHeight="22" />
+                <TextBlock
+                    Text="{markup:Loc Key=Page_WhyExternal_Body2}"
+                    TextWrapping="WrapWholeWords"
+                    LineHeight="22" />
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="12">
+                        <TextBlock
+                            Text="{markup:Loc Key=Page_WhyExternal_Redirect_Uninstall}"
+                            TextWrapping="WrapWholeWords" />
+                        <TextBlock
+                            Text="{markup:Loc Key=Page_WhyExternal_Redirect_Cleaning}"
+                            TextWrapping="WrapWholeWords" />
+                        <TextBlock
+                            Text="{markup:Loc Key=Page_WhyExternal_Redirect_Startup}"
+                            TextWrapping="WrapWholeWords" />
+                        <TextBlock
+                            Text="{markup:Loc Key=Page_WhyExternal_Redirect_Processes}"
+                            TextWrapping="WrapWholeWords" />
+                        <TextBlock
+                            Text="{markup:Loc Key=Page_WhyExternal_Redirect_Debloat}"
+                            TextWrapping="WrapWholeWords" />
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

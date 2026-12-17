@@ -1,0 +1,898 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Nav_Dashboard" xml:space="preserve"><value>לוח בקרה</value></data>
+  <data name="Nav_SystemInfo" xml:space="preserve"><value>מידע על המערכת</value></data>
+  <data name="Nav_Compatibility" xml:space="preserve"><value>תאימות</value></data>
+  <data name="Nav_SafeTweaks" xml:space="preserve"><value>שינויים בטוחים</value></data>
+  <data name="Nav_Debloat" xml:space="preserve"><value>הסרת אפליקציות מותקנות מראש</value></data>
+  <data name="Nav_Performance" xml:space="preserve"><value>ביצועים (פרופילים)</value></data>
+  <data name="Nav_Optimize" xml:space="preserve"><value>אופטימיזציה (סריקה בטוחה)</value></data>
+  <data name="Nav_SystemControl" xml:space="preserve"><value>בקרת מערכת</value></data>
+  <data name="Nav_PerformanceCenter" xml:space="preserve"><value>מרכז ביצועים (כלים)</value></data>
+  <data name="Nav_Advanced" xml:space="preserve"><value>מתקדם</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>הגדרות</value></data>
+  <data name="Page_Settings_Title" xml:space="preserve"><value>הגדרות</value></data>
+  <data name="Page_Settings_Subtitle" xml:space="preserve"><value>מראה, התנהגות, יומן ומידע. כל ההעדפות נשמרות ב־%LocalAppData%\WinTweaker.</value></data>
+  <data name="Page_Dashboard_Title" xml:space="preserve"><value>לוח בקרה</value></data>
+  <data name="Page_Dashboard_Subtitle" xml:space="preserve"><value>סקירה מהירה של מערכת זו ותוצאות הזיהוי הנוכחיות.</value></data>
+  <data name="Page_SystemInfo_Title" xml:space="preserve"><value>מידע על המערכת</value></data>
+  <data name="Page_Compatibility_Title" xml:space="preserve"><value>תאימות</value></data>
+  <data name="Page_SafeTweaks_Title" xml:space="preserve"><value>שינויים בטוחים</value></data>
+  <data name="Page_SafeTweaks_Subtitle" xml:space="preserve"><value>שינויים בטוחים בסייר הקבצים ובממשק Windows למשתמש הנוכחי. השינויים חלים מיד ככל האפשר; חלקם דורשים הפעלה מחדש של Explorer.</value></data>
+  <data name="Page_Debloat_Title" xml:space="preserve"><value>הסרת אפליקציות מותקנות מראש</value></data>
+  <data name="Page_Debloat_Subtitle" xml:space="preserve"><value>הסרה או השבתה של חבילות Microsoft Store / UWP מותקנות מראש. השתמש בפרופילים או בחר אפליקציות ידנית. עיין בבחירות לפני היישום.</value></data>
+  <data name="Page_Performance_Title" xml:space="preserve"><value>ביצועים</value></data>
+  <data name="Page_Performance_Subtitle" xml:space="preserve"><value>מתגים מהירים ופרופילים לחשמל, הפעלה, אפקטי ממשק וניקוי. החל פרופיל או שנה אפשרויות בודדות.</value></data>
+  <data name="Page_Optimize_Title" xml:space="preserve"><value>אופטימיזציה בטוחה של Windows</value></data>
+  <data name="Page_Optimize_Subtitle" xml:space="preserve"><value>סרוק את המערכת שלך לאופטימיזציות בטוחות (ללא הסרת אפליקציות מערכת). עיין בציון ובשינויים המתוכננים, ואז החל רק את מה שתרצה. כל הפעולות נרשמות וניתן לבטל מהמתקדם.</value></data>
+  <data name="Page_SystemControl_Title" xml:space="preserve"><value>בקרת מערכת</value></data>
+  <data name="Page_SystemControl_Subtitle" xml:space="preserve"><value>מנע מ-Windows להציג הצעות, פרסומות ותוכן צרכני. רוב המתגים משתמשים ברישום המשתמש הנוכחי כשאפשר; חלק מהאפשרויות עשויות לדרוש הרשאות מנהל.</value></data>
+  <data name="Page_PerformanceCenter_Title" xml:space="preserve"><value>מרכז ביצועים</value></data>
+  <data name="Page_PerformanceCenter_Subtitle" xml:space="preserve"><value>פעולות מהירות, כלי ניתוח, בקרה מתקדמת ומסייעי כיוונון חיצוניים. כל כלי מופיע פעם אחת.</value></data>
+  <data name="Page_Advanced_Title" xml:space="preserve"><value>מתקדם</value></data>
+  <data name="Page_Advanced_Subtitle" xml:space="preserve"><value>בטיחות והשחזור, אבחון ותחזוקה. בטל שינויים, פתח גיבויים, ייצא/ייבא הגדרות והפעל כלי מערכת.</value></data>
+  <data name="Settings_Theme" xml:space="preserve"><value>ערכת נושא</value></data>
+  <data name="Settings_Theme_Description" xml:space="preserve"><value>בחר כיצד WinTweaker יופיע. ההעדפה נשמרת מקומית למשתמש זה.</value></data>
+  <data name="Settings_Theme_UseSystem" xml:space="preserve"><value>השתמש במערכת</value></data>
+  <data name="Settings_Theme_Light" xml:space="preserve"><value>בהיר</value></data>
+  <data name="Settings_Theme_Dark" xml:space="preserve"><value>כהה</value></data>
+  <data name="Settings_Theme_Note" xml:space="preserve"><value>שינויי ערכת הנושא אמורים לחול מיד, וישמשו גם בהפעלה הבאה.</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>שפה</value></data>
+  <data name="Settings_Language_Description" xml:space="preserve"><value>שפת תצוגת היישום. השינויים חלים מיד.</value></data>
+  <data name="Settings_Language_English" xml:space="preserve"><value>English</value></data>
+  <data name="Settings_Language_Arabic" xml:space="preserve"><value>العربية</value></data>
+  <data name="Settings_Language_Hebrew" xml:space="preserve"><value>עברית</value></data>
+  <data name="Settings_AppStatus" xml:space="preserve"><value>מצב היישום</value></data>
+  <data name="Status_SystemDetection" xml:space="preserve"><value>זיהוי מערכת: פעיל</value></data>
+  <data name="Status_CompatibilityChecks" xml:space="preserve"><value>בדיקות תאימות: פעילות</value></data>
+  <data name="Status_SafeTweaksPreview" xml:space="preserve"><value>שינויים בטוחים: תצוגה מקדימה רק בבנייה מארזת</value></data>
+  <data name="Settings_AppInfo" xml:space="preserve"><value>מידע על היישום</value></data>
+  <data name="Settings_AppName" xml:space="preserve"><value>שם היישום: WinTweaker</value></data>
+  <data name="Settings_BuildType" xml:space="preserve"><value>סוג בנייה: מארזת</value></data>
+  <data name="Settings_TargetPurpose" xml:space="preserve"><value>מטרה: לוח בדיקת מערכת ושירותים בטוחים</value></data>
+  <data name="Settings_Appearance" xml:space="preserve"><value>מראה</value></data>
+  <data name="Settings_Appearance_Desc" xml:space="preserve"><value>שפה, ערכת נושא וגודל גופן. שינויים חלים מיד ככל האפשר.</value></data>
+  <data name="Settings_Behavior" xml:space="preserve"><value>התנהגות</value></data>
+  <data name="Settings_Behavior_Desc" xml:space="preserve"><value>אפשרויות הפעלה ואישור.</value></data>
+  <data name="Settings_RememberLastPage" xml:space="preserve"><value>זכור דף אחרון</value></data>
+  <data name="Settings_RememberLastPage_Desc" xml:space="preserve"><value>פתח את הדף האחרון שנצפה בהפעלת WinTweaker.</value></data>
+  <data name="Settings_RequireConfirmation" xml:space="preserve"><value>דרוש אישור לפני פעולות מסוכנות</value></data>
+  <data name="Settings_RequireConfirmation_Desc" xml:space="preserve"><value>הצג דיאלוג אישור לפני הסרת Debloat, סיום תהליכים או פעולות דומות.</value></data>
+  <data name="Settings_ShowSuccessToasts" xml:space="preserve"><value>הצג הודעות הצלחה</value></data>
+  <data name="Settings_ShowSuccessToasts_Desc" xml:space="preserve"><value>הצג הודעת הצלחה קצרה לאחר השלמת פעולה.</value></data>
+  <data name="Settings_PrivacyLogging" xml:space="preserve"><value>פרטיות ויומן</value></data>
+  <data name="Settings_PrivacyLogging_Desc" xml:space="preserve"><value>יומן פעילות והחזקה. היומן ב־%LocalAppData%\WinTweaker\TweakLogs.</value></data>
+  <data name="Settings_EnableActivityLog" xml:space="preserve"><value>הפעל יומן פעילות</value></data>
+  <data name="Settings_EnableActivityLog_Desc" xml:space="preserve"><value>רישום פעולות (Debloat, ביצועים, שליטה, אופטימיזציה) לקובץ יומן.</value></data>
+  <data name="Settings_LogRetention" xml:space="preserve"><value>החזקת יומן</value></data>
+  <data name="Settings_LogRetention_7" xml:space="preserve"><value>7 ימים</value></data>
+  <data name="Settings_LogRetention_30" xml:space="preserve"><value>30 יום</value></data>
+  <data name="Settings_LogRetention_Forever" xml:space="preserve"><value>לתמיד</value></data>
+  <data name="Btn_OpenLogsFolder" xml:space="preserve"><value>פתח תיקיית יומן</value></data>
+  <data name="Settings_About" xml:space="preserve"><value>אודות</value></data>
+  <data name="Settings_About_Desc" xml:space="preserve"><value>גרסה ומידע בנייה.</value></data>
+  <data name="Settings_AppVersion_Format" xml:space="preserve"><value>גרסה: {0}</value></data>
+  <data name="Btn_CopyDiagnostics" xml:space="preserve"><value>העתק סיכום אבחון</value></data>
+  <data name="Settings_FontSize" xml:space="preserve"><value>גודל גופן</value></data>
+  <data name="Settings_FontSize_Description" xml:space="preserve"><value>גודל טקסט באזורי תוכן. משפיע על הקריאות.</value></data>
+  <data name="Settings_FontSize_Small" xml:space="preserve"><value>קטן</value></data>
+  <data name="Settings_FontSize_Normal" xml:space="preserve"><value>רגיל</value></data>
+  <data name="Settings_FontSize_Large" xml:space="preserve"><value>גדול</value></data>
+  <data name="Card_LivePerformanceMonitor" xml:space="preserve"><value>מנטר ביצועים חי</value></data>
+  <data name="Card_LivePerformanceMonitor_Desc" xml:space="preserve"><value>תצוגה חיה של שימוש ב-CPU, GPU, זיכרון, רשת ואחסון. מתעדכן כל שנייה.</value></data>
+  <data name="Card_Load" xml:space="preserve"><value>עומס</value></data>
+  <data name="Card_CPU" xml:space="preserve"><value>מעבד</value></data>
+  <data name="Card_GPU" xml:space="preserve"><value>מעבד גרפי</value></data>
+  <data name="Card_RAM" xml:space="preserve"><value>זיכרון RAM</value></data>
+  <data name="Card_Network" xml:space="preserve"><value>רשת</value></data>
+  <data name="Card_Storage" xml:space="preserve"><value>אחסון</value></data>
+  <data name="Card_Temperature" xml:space="preserve"><value>טמפרטורה</value></data>
+  <data name="Card_Clock" xml:space="preserve"><value>שעון</value></data>
+  <data name="Card_Fan" xml:space="preserve"><value>מאוורר</value></data>
+  <data name="Status_Unavailable" xml:space="preserve"><value>לא זמין</value></data>
+  <data name="Card_RamUsed" xml:space="preserve"><value>בשימוש: - / -</value></data>
+  <data name="Card_NetworkDown" xml:space="preserve"><value>↓ -</value></data>
+  <data name="Card_NetworkUp" xml:space="preserve"><value>↑ -</value></data>
+  <data name="Card_TopApp" xml:space="preserve"><value>אפליקציה מובילה: -</value></data>
+  <data name="Card_SystemSummary" xml:space="preserve"><value>סיכום מערכת</value></data>
+  <data name="Card_CompatibilitySummary" xml:space="preserve"><value>סיכום תאימות</value></data>
+  <data name="Card_FeatureState" xml:space="preserve"><value>מצב תכונה נוכחי</value></data>
+  <data name="Status_OS" xml:space="preserve"><value>מערכת הפעלה: לא ידוע</value></data>
+  <data name="Status_CPU" xml:space="preserve"><value>מעבד: לא ידוע</value></data>
+  <data name="Status_Memory" xml:space="preserve"><value>זיכרון: לא ידוע</value></data>
+  <data name="Status_Cores" xml:space="preserve"><value>ליבות: לא ידוע</value></data>
+  <data name="Status_Drives" xml:space="preserve"><value>כוננים: לא ידוע</value></data>
+  <data name="Status_TPM" xml:space="preserve"><value>TPM: לא ידוע</value></data>
+  <data name="Status_SecureBoot" xml:space="preserve"><value>הפעלה מאובטחת: לא ידוע</value></data>
+  <data name="Status_UefiBoot" xml:space="preserve"><value>הפעלת UEFI: לא ידוע</value></data>
+  <data name="Status_TotalChecks" xml:space="preserve"><value>סה״כ בדיקות: לא ידוע</value></data>
+  <data name="Status_Passed" xml:space="preserve"><value>עבר: לא ידוע</value></data>
+  <data name="Status_Warning" xml:space="preserve"><value>אזהרה: לא ידוע</value></data>
+  <data name="Status_Failed" xml:space="preserve"><value>נכשל: לא ידוע</value></data>
+  <data name="Page_SystemInfo_OSName" xml:space="preserve"><value>שם מערכת ההפעלה:</value></data>
+  <data name="Page_SystemInfo_OSVersion" xml:space="preserve"><value>גרסת מערכת ההפעלה:</value></data>
+  <data name="Page_SystemInfo_OSProductName" xml:space="preserve"><value>שם מוצר מערכת ההפעלה:</value></data>
+  <data name="Page_SystemInfo_CPUName" xml:space="preserve"><value>שם המעבד:</value></data>
+  <data name="Page_SystemInfo_CPUVendor" xml:space="preserve"><value>ספק המעבד:</value></data>
+  <data name="Page_SystemInfo_LogicalCores" xml:space="preserve"><value>ליבות לוגיות:</value></data>
+  <data name="Page_SystemInfo_PhysicalCores" xml:space="preserve"><value>ליבות פיזיות:</value></data>
+  <data name="Page_SystemInfo_TotalMemory" xml:space="preserve"><value>זיכרון כולל:</value></data>
+  <data name="Page_SystemInfo_SystemDriveTotal" xml:space="preserve"><value>סה״כ כונן מערכת:</value></data>
+  <data name="Page_SystemInfo_SystemDriveFree" xml:space="preserve"><value>מקום פנוי בכונן המערכת:</value></data>
+  <data name="Page_SystemInfo_TPMPresent" xml:space="preserve"><value>TPM קיים:</value></data>
+  <data name="Page_SystemInfo_TPMVersion" xml:space="preserve"><value>גרסת TPM:</value></data>
+  <data name="Page_SystemInfo_SecureBoot" xml:space="preserve"><value>הפעלה מאובטחת:</value></data>
+  <data name="Page_SystemInfo_UefiBoot" xml:space="preserve"><value>הפעלת UEFI:</value></data>
+  <data name="Page_SystemInfo_Drives" xml:space="preserve"><value>כוננים</value></data>
+  <data name="Msg_NoDrivesDetected" xml:space="preserve"><value>לא זוהו כוננים</value></data>
+  <data name="Msg_LimitedAccess" xml:space="preserve"><value>גישה מוגבלת</value></data>
+  <data name="Msg_LimitedAccess_Detail" xml:space="preserve"><value>לא ניתן ליישם שינויי רישום. הפעל את היישום עם הרשאות רגילות או בדוק את הסביבה שלך.</value></data>
+  <data name="Card_ExplorerVisibility" xml:space="preserve"><value>נראות סייר הקבצים</value></data>
+  <data name="Card_ExplorerVisibility_Desc" xml:space="preserve"><value>שלוט במה שסייר הקבצים מציג: סיומות קבצים, פריטים מוסתרים וקבצי מערכת מוגנים.</value></data>
+  <data name="Card_ShowFileExtensions" xml:space="preserve"><value>הצג סיומות קבצים</value></data>
+  <data name="Card_ShowFileExtensions_Desc" xml:space="preserve"><value>הצג את הסיומת (למשל .txt, .pdf) בשמות קבצים.</value></data>
+  <data name="Card_ShowHiddenFiles" xml:space="preserve"><value>הצג קבצים ותיקיות מוסתרים</value></data>
+  <data name="Card_ShowHiddenFiles_Desc" xml:space="preserve"><value>הצג קבצים ותיקיות המסומנים כמוסתרים (לא קבצי מערכת מוגנים).</value></data>
+  <data name="Card_ShowProtectedOs" xml:space="preserve"><value>הצג קבצי מערכת מוגנים</value></data>
+  <data name="Card_ShowProtectedOs_Desc" xml:space="preserve"><value>הצג קבצי מערכת קריטיים (השתמש בזהירות).</value></data>
+  <data name="Card_ExplorerBehavior" xml:space="preserve"><value>התנהגות סייר הקבצים</value></data>
+  <data name="Card_ExplorerBehavior_Desc" xml:space="preserve"><value>איך סייר הקבצים נפתח ומציג: תיקיית ברירת מחדל, שורת כותרת, תיבות סימון וגישה מהירה.</value></data>
+  <data name="Card_OpenToThisPc" xml:space="preserve"><value>פתח סייר קבצים למחשב זה</value></data>
+  <data name="Card_OpenToThisPc_Desc" xml:space="preserve"><value>התחל סייר קבצים ב"מחשב זה" במקום גישה מהירה.</value></data>
+  <data name="Card_FullPathTitleBar" xml:space="preserve"><value>הצג נתיב מלא בשורת הכותרת</value></data>
+  <data name="Card_FullPathTitleBar_Desc" xml:space="preserve"><value>הצג את נתיב התיקייה המלא בשורת הכותרת של Explorer.</value></data>
+  <data name="Card_ItemCheckBoxes" xml:space="preserve"><value>הצג תיבות סימון לפריטים</value></data>
+  <data name="Card_ItemCheckBoxes_Desc" xml:space="preserve"><value>הצג תיבות סימון ליד פריטים לבחירה מרובה.</value></data>
+  <data name="Card_CompactMode" xml:space="preserve"><value>השתמש במצב קומפקטי (Windows 11)</value></data>
+  <data name="Card_CompactMode_Desc" xml:space="preserve"><value>מציג יותר פריטים בכל שורה בסייר הקבצים עם פחות רווח. זמין רק ב-Windows 11. לא מוחק ולא מעביר קבצים. השינוי עשוי להיכנס לתוקף לאחר פתיחה מחדש של סייר הקבצים.</value></data>
+  <data name="Card_ShowRecentQuickAccess" xml:space="preserve"><value>הצג קבצים בשימוש אחרון בגישה מהירה</value></data>
+  <data name="Card_ShowRecentQuickAccess_Desc" xml:space="preserve"><value>הצג קבצים שנפתחו לאחרונה בגישה מהירה.</value></data>
+  <data name="Card_ShowFrequentQuickAccess" xml:space="preserve"><value>הצג תיקיות בשימוש תדיר בגישה מהירה</value></data>
+  <data name="Card_ShowFrequentQuickAccess_Desc" xml:space="preserve"><value>הצג תיקיות שנפתחו בתדירות גבוהה בגישה מהירה.</value></data>
+  <data name="Card_AdvancedSafe" xml:space="preserve"><value>מתקדם אך בטוח</value></data>
+  <data name="Card_AdvancedSafe_Desc" xml:space="preserve"><value>תפריט הקשר, מראה קיצורי דרך והפעלה מחדש של Explorer. חלק מהאפשרויות דורשות הפעלה מחדש של Explorer כדי להיכנס לתוקף.</value></data>
+  <data name="Card_ClassicContextMenu" xml:space="preserve"><value>תפריט הקשר קלאסי (Windows 11)</value></data>
+  <data name="Card_ClassicContextMenu_Desc" xml:space="preserve"><value>מציג את תפריט הלחיצה הימנית המלא כמו ב-Windows 10 (העתק, הדבק, שנה שם ועוד ברשימה אחת). משפיע רק על התפריט בלחיצה ימנית בסייר הקבצים או על שולחן העבודה. לא מסיר ולא מתקין אפליקציות. ייתכן שתצטרך להפעיל מחדש את סייר הקבצים כדי שהשינוי ייכנס לתוקף.</value></data>
+  <data name="Card_DisableShortcutArrow" xml:space="preserve"><value>חץ קיצור דרך (הסר או הצג)</value></data>
+  <data name="Card_DisableShortcutArrow_Desc" xml:space="preserve"><value>בחר אם אייקוני קיצורי דרך מציגים סימן חץ קטן. הסרתו גורמת לקיצורי דרך להיראות כמו אייקונים רגילים. לא משפיע על הקבצים או התיקיות שלך, רק על מראה האייקונים. הפעל מחדש את סייר הקבצים או התנתק כדי לראות את השינוי.</value></data>
+  <data name="Card_DisableShortcutSuffix" xml:space="preserve"><value>"- Shortcut" על קיצורי דרך חדשים</value></data>
+  <data name="Card_DisableShortcutSuffix_Desc" xml:space="preserve"><value>כשמופעל (ללא סיומת), קיצורי דרך חדשים שייווצרו לא יקבלו " - Shortcut" בשם. קיצורי דרך קיימים לא ישונו. משפיע רק על קיצורי דרך חדשים מעכשיו.</value></data>
+  <data name="Card_RestartExplorer" xml:space="preserve"><value>הפעל מחדש את סייר הקבצים</value></data>
+  <data name="Card_RestartExplorer_Desc" xml:space="preserve"><value>מפעיל מחדש את סייר הקבצים כדי ששינויי תפריט ההקשר, אייקוני קיצורי דרך או אפשרויות אחרות בדף זה ייכנסו לתוקף. שולחן העבודה ושורת המשימות יתרעננו לזמן קצר. קבצים ותיקיות פתוחים לא ייסגרו.</value></data>
+  <data name="Btn_Enable" xml:space="preserve"><value>הפעל</value></data>
+  <data name="Btn_Disable" xml:space="preserve"><value>השבת</value></data>
+  <data name="Btn_EnableNoSuffix" xml:space="preserve"><value>אל תוסיף " - Shortcut"</value></data>
+  <data name="Btn_DisableAddSuffix" xml:space="preserve"><value>הוסף " - Shortcut" שוב</value></data>
+  <data name="Btn_EnableRemoveArrow" xml:space="preserve"><value>הסר חץ</value></data>
+  <data name="Btn_DisableShowArrow" xml:space="preserve"><value>הצג חץ</value></data>
+  <data name="Btn_RestartExplorer" xml:space="preserve"><value>הפעל מחדש סייר קבצים</value></data>
+  <data name="Btn_RefreshStates" xml:space="preserve"><value>רענן מצבים</value></data>
+  <data name="Status_Loading" xml:space="preserve"><value>טוען...</value></data>
+  <data name="Msg_SomeChangesApply" xml:space="preserve"><value>חלק מהשינויים נכנסים לתוקף לאחר פתיחה מחדש של סייר הקבצים או שימוש בכפתור "הפעל מחדש סייר קבצים" למטה.</value></data>
+  <data name="Msg_FailedToApply" xml:space="preserve"><value>לא ניתן ליישם את השינוי.</value></data>
+  <data name="Msg_FailedRestartExplorerFormat" xml:space="preserve"><value>לא ניתן להפעיל מחדש את סייר הקבצים: {0}</value></data>
+  <data name="Status_ClassicMenuOn" xml:space="preserve"><value>התפריט הקלאסי פעיל. הפעל מחדש את סייר הקבצים כדי שייכנס לתוקף.</value></data>
+  <data name="Status_ClassicMenuOff" xml:space="preserve"><value>תפריט Windows 11 המפושט פעיל.</value></data>
+  <data name="Status_ShortcutArrowRemoved" xml:space="preserve"><value>החץ הוסר. הפעל מחדש את סייר הקבצים או התנתק כדי לראות את השינוי.</value></data>
+  <data name="Status_ShortcutArrowShown" xml:space="preserve"><value>החץ מוצג על אייקוני קיצורי דרך.</value></data>
+  <data name="Status_ShortcutSuffixOff" xml:space="preserve"><value>קיצורי דרך חדשים לא יקבלו " - Shortcut" בשם.</value></data>
+  <data name="Status_ShortcutSuffixOn" xml:space="preserve"><value>קיצורי דרך חדשים יקבלו " - Shortcut" בשם.</value></data>
+  <data name="Status_CompactModeOn" xml:space="preserve"><value>מצב קומפקטי פעיל.</value></data>
+  <data name="Status_CompactModeOff" xml:space="preserve"><value>מצב קומפקטי כבוי.</value></data>
+  <data name="Status_CompactModeNotSet" xml:space="preserve"><value>לא הוגדר (Windows 11 בלבד).</value></data>
+  <data name="Msg_ClassicMenuEnabledRestart" xml:space="preserve"><value>התפריט הקלאסי פעיל. הפעל מחדש את סייר הקבצים כדי שהשינוי ייכנס לתוקף.</value></data>
+  <data name="Msg_ClassicMenuDisabledRestart" xml:space="preserve"><value>התפריט המפושט פעיל. הפעל מחדש את סייר הקבצים כדי שהשינוי ייכנס לתוקף.</value></data>
+  <data name="Msg_ArrowRemovedRestart" xml:space="preserve"><value>החץ הוסר. הפעל מחדש את סייר הקבצים או התנתק כדי לראות את השינוי.</value></data>
+  <data name="Msg_ArrowRestoredRestart" xml:space="preserve"><value>החץ שוחזר. הפעל מחדש את סייר הקבצים או התנתק כדי לראות את השינוי.</value></data>
+  <data name="Msg_ShortcutArrowAlreadyShown" xml:space="preserve"><value>החץ כבר מוצג.</value></data>
+  <data name="Msg_ShortcutArrowRestoreFail" xml:space="preserve"><value>החץ כבר מוצג או שלא ניתן לשחזר.</value></data>
+  <data name="Msg_SuffixDisabledDone" xml:space="preserve"><value>קיצורי דרך חדשים לא יקבלו " - Shortcut" בשם.</value></data>
+  <data name="Msg_SuffixEnabledDone" xml:space="preserve"><value>קיצורי דרך חדשים יקבלו " - Shortcut" בשם שוב.</value></data>
+  <data name="Msg_SuffixAlreadyEnabled" xml:space="preserve"><value>" - Shortcut" כבר מתווסף לקיצורי דרך חדשים.</value></data>
+  <data name="Msg_SuffixRestoreFail" xml:space="preserve"><value>כבר ברירת מחדל או שלא ניתן לשחזר.</value></data>
+  <data name="Msg_RestartingExplorer" xml:space="preserve"><value>מפעיל מחדש את סייר הקבצים…</value></data>
+  <data name="Msg_ExplorerRestarted" xml:space="preserve"><value>סייר הקבצים הופעל מחדש.</value></data>
+  <data name="Card_QuickProfiles" xml:space="preserve"><value>פרופילים מהירים</value></data>
+  <data name="Card_QuickProfiles_Desc" xml:space="preserve"><value>הגדרות מוכנות בלחיצה אחת. עיין בבחירות לפני היישום.</value></data>
+  <data name="Btn_OneClickSafeDebloat" xml:space="preserve"><value>הסרה בטוחה בלחיצה אחת</value></data>
+  <data name="Btn_GamingProfile" xml:space="preserve"><value>פרופיל משחקים</value></data>
+  <data name="Btn_MinimalProfile" xml:space="preserve"><value>פרופיל מינימלי</value></data>
+  <data name="Card_AppList" xml:space="preserve"><value>רשימת אפליקציות</value></data>
+  <data name="Card_AppList_Desc" xml:space="preserve"><value>חיפוש וסינון חבילות. בחר אפליקציות להסרה או ייצוא.</value></data>
+  <data name="Btn_RefreshList" xml:space="preserve"><value>רענן רשימה</value></data>
+  <data name="Placeholder_SearchApp" xml:space="preserve"><value>חפש אפליקציה או שם חבילה...</value></data>
+  <data name="Filter_StoreAppsOnly" xml:space="preserve"><value>אפליקציות חנות בלבד</value></data>
+  <data name="Filter_SystemComponents" xml:space="preserve"><value>רכיבי מערכת</value></data>
+  <data name="Filter_HiddenPackages" xml:space="preserve"><value>חבילות מוסתרות</value></data>
+  <data name="Filter_ShowOnlySelected" xml:space="preserve"><value>הצג רק נבחרים</value></data>
+  <data name="Col_AppName" xml:space="preserve"><value>שם האפליקציה</value></data>
+  <data name="Col_PackageFamilyName" xml:space="preserve"><value>שם משפחת החבילה</value></data>
+  <data name="Col_Publisher" xml:space="preserve"><value>מפרסם</value></data>
+  <data name="Col_Size" xml:space="preserve"><value>גודל</value></data>
+  <data name="Col_Category" xml:space="preserve"><value>קטגוריה</value></data>
+  <data name="Btn_RemoveCurrentUser" xml:space="preserve"><value>הסר למשתמש הנוכחי</value></data>
+  <data name="Btn_RemoveAllUsers" xml:space="preserve"><value>הסר לכל המשתמשים</value></data>
+  <data name="Btn_PreventReinstall" xml:space="preserve"><value>מנע התקנה מחדש למשתמשים חדשים</value></data>
+  <data name="Btn_ExportSelection" xml:space="preserve"><value>ייצא רשימת בחירה (JSON)</value></data>
+  <data name="Btn_RestoreRemoved" xml:space="preserve"><value>שחזר אפליקציות שהוסרו</value></data>
+  <data name="Msg_SafetyNeverRemove" xml:space="preserve"><value>אבטחה: לעולם אל תסיר</value></data>
+  <data name="Msg_DoNotRemove" xml:space="preserve"><value>אל תסיר: </value></data>
+  <data name="Msg_DoNotRemove_Detail" xml:space="preserve"><value>Microsoft Edge, WebView2 Runtime, Microsoft Store, Windows Security / Defender. הסרתם עלולה לשבור את המערכת או למנוע עדכונים.</value></data>
+  <data name="Card_RecommendedProfiles" xml:space="preserve"><value>פרופילים מומלצים</value></data>
+  <data name="Card_RecommendedProfiles_Desc" xml:space="preserve"><value>הגדרות מוכנות בלחיצה אחת לאיזון, ביצועים מקסימליים או חיסכון בסוללה. שחזר ברירת מחדל כדי לחזור להגדרות Windows.</value></data>
+  <data name="Btn_Recommended" xml:space="preserve"><value>מומלץ</value></data>
+  <data name="Btn_MaxPerformance" xml:space="preserve"><value>ביצועים מקסימליים</value></data>
+  <data name="Btn_LaptopBatterySaver" xml:space="preserve"><value>חיסכון בסוללה למחשב נייד</value></data>
+  <data name="Btn_RestoreDefaults" xml:space="preserve"><value>שחזר ברירת מחדל</value></data>
+  <data name="Card_StartupBackground" xml:space="preserve"><value>הפעלה ורקע</value></data>
+  <data name="Card_StartupBackground_Desc" xml:space="preserve"><value>נהל אפליקציות שרצות בהפעלה והגבל פעילות ברקע.</value></data>
+  <data name="Card_StartupApps" xml:space="preserve"><value>אפליקציות הפעלה</value></data>
+  <data name="Card_StartupApps_Desc" xml:space="preserve"><value>צפה והשבת אפליקציות שרצות בכניסה.</value></data>
+  <data name="Btn_OpenStartupAppsManager" xml:space="preserve"><value>פתח מנהל אפליקציות הפעלה</value></data>
+  <data name="Card_DisableBackgroundApps" xml:space="preserve"><value>השבת אפליקציות ברקע</value></data>
+  <data name="Card_DisableBackgroundApps_Desc" xml:space="preserve"><value>הגבל אפליקציות מלרוץ ברקע (מדיניות או לכל אפליקציה).</value></data>
+  <data name="Toggle_On" xml:space="preserve"><value>פועל</value></data>
+  <data name="Toggle_Off" xml:space="preserve"><value>כבוי</value></data>
+  <data name="Card_UIPerformance" xml:space="preserve"><value>ביצועי ממשק</value></data>
+  <data name="Card_UIPerformance_Desc" xml:space="preserve"><value>הפחת שקיפות, אנימציות ואפקטים ויזואליים לתחושה מהירה יותר.</value></data>
+  <data name="Card_DisableTransparency" xml:space="preserve"><value>השבת שקיפות</value></data>
+  <data name="Card_DisableTransparency_Desc" xml:space="preserve"><value>כבה אקריליק ושקיפות בשורות כותרת ותפריטים.</value></data>
+  <data name="Card_DisableAnimations" xml:space="preserve"><value>השבת אנימציות</value></data>
+  <data name="Card_DisableAnimations_Desc" xml:space="preserve"><value>כבה אנימציות חלונות ותפריטים.</value></data>
+  <data name="Card_ReduceVisualEffects" xml:space="preserve"><value>הפחת אפקטים ויזואליים</value></data>
+  <data name="Card_ReduceVisualEffects_Desc" xml:space="preserve"><value>ביצועים מיטביים: מזער צללים, אנימציות ואפקטים אחרים.</value></data>
+  <data name="Card_SystemPerformance" xml:space="preserve"><value>ביצועי מערכת</value></data>
+  <data name="Card_SystemPerformance_Desc" xml:space="preserve"><value>אופטימיזציית משלוח, אינדוקס חיפוש, שינה והפעלה מהירה.</value></data>
+  <data name="Card_DeliveryOptimization" xml:space="preserve"><value>אופטימיזציית משלוח</value></data>
+  <data name="Card_DeliveryOptimization_Desc" xml:space="preserve"><value>אפשר ל-Windows Update להוריד ממחשבים אחרים (כבוי = מקומי בלבד).</value></data>
+  <data name="Card_SearchIndexing" xml:space="preserve"><value>אינדוקס חיפוש (מופחת)</value></data>
+  <data name="Card_SearchIndexing_Desc" xml:space="preserve"><value>השתמש באינדוקס מופחת/בסיסי להפחתת שימוש ב-CPU ובכונן.</value></data>
+  <data name="Toggle_Reduced" xml:space="preserve"><value>מופחת</value></data>
+  <data name="Toggle_Normal" xml:space="preserve"><value>רגיל</value></data>
+  <data name="Card_Hibernate" xml:space="preserve"><value>שינה</value></data>
+  <data name="Card_Hibernate_Desc" xml:space="preserve"><value>הפעל או השבת שינה (שומר RAM לדיסק במצב שינה).</value></data>
+  <data name="Card_FastStartup" xml:space="preserve"><value>הפעלה מהירה</value></data>
+  <data name="Card_FastStartup_Desc" xml:space="preserve"><value>כיבוי היברידי להפעלה מהירה יותר (שומר על הליבה בשינה).</value></data>
+  <data name="Card_Cleanup" xml:space="preserve"><value>ניקוי</value></data>
+  <data name="Card_Cleanup_Desc" xml:space="preserve"><value>נקה קבצים זמניים ומטמונים כדי לשחרר מקום בדיסק.</value></data>
+  <data name="Card_TempFiles" xml:space="preserve"><value>קבצים זמניים</value></data>
+  <data name="Card_TempFiles_Desc" xml:space="preserve"><value>מחק תיקיות temp של משתמש ומערכת (בטוח).</value></data>
+  <data name="Btn_CleanTempFiles" xml:space="preserve"><value>נקה קבצים זמניים</value></data>
+  <data name="Card_Caches" xml:space="preserve"><value>מטמונים</value></data>
+  <data name="Card_Caches_Desc" xml:space="preserve"><value>נקה מטמון תמונות ממוזערות, אופטימיזציית משלוח ומטמונים אחרים.</value></data>
+  <data name="Btn_ClearCaches" xml:space="preserve"><value>נקה מטמונים</value></data>
+  <data name="Status_SpaceFreed" xml:space="preserve"><value>מקום שוחרר: —</value></data>
+  <data name="Msg_SpaceFreedTempCachesFormat" xml:space="preserve"><value>מקום שוחרר: {0} (זמני + מטמון)</value></data>
+  <data name="Msg_SpaceFreedCachesFormat" xml:space="preserve"><value>מקום שוחרר: {0} (מטמון)</value></data>
+  <data name="Msg_SpaceFreedError" xml:space="preserve"><value>מקום שוחרר: שגיאה.</value></data>
+  <data name="Btn_ScanNow" xml:space="preserve"><value>סרוק עכשיו</value></data>
+  <data name="Card_Score" xml:space="preserve"><value>ציון</value></data>
+  <data name="Card_ScoreHint" xml:space="preserve"><value>הרץ סריקה כדי לראות עד כמה המערכת שלך מאופטמת (0–100).</value></data>
+  <data name="Card_Reasons" xml:space="preserve"><value>סיבות</value></data>
+  <data name="Msg_NoIssuesFound" xml:space="preserve"><value>לא נמצאו בעיות — המערכת שלך כבר מאופטמת היטב.</value></data>
+  <data name="Card_PlannedChanges" xml:space="preserve"><value>שינויים מתוכננים</value></data>
+  <data name="Card_PlannedChanges_Desc" xml:space="preserve"><value>בטל סימון של כל פעולה שלא תרצה. רק שינויים בטוחים למשתמש הנוכחי מופיעים. ואז לחץ על החל נבחרים.</value></data>
+  <data name="Msg_NoOptimizationsSuggested" xml:space="preserve"><value>לא הוצעו אופטימיזציות בטוחות. ההגדרות שלך כבר מאופטמות.</value></data>
+  <data name="Btn_ApplySelected" xml:space="preserve"><value>החל נבחרים</value></data>
+  <data name="Msg_ScanComplete" xml:space="preserve"><value>הסריקה הושלמה.</value></data>
+  <data name="Score_GoodShape_Message" xml:space="preserve"><value>המערכת במצב טוב. תוכל להחיל שינויים אופציונליים למטה אם תרצה.</value></data>
+  <data name="Score_SomeOptimizations_Message" xml:space="preserve"><value>יש אופטימיזציות בטוחות זמינות למטה.</value></data>
+  <data name="Score_SeveralOptimizations_Message" xml:space="preserve"><value>מומלצות מספר אופטימיזציות לביצועים ולפרטיות טובים יותר.</value></data>
+  <data name="Reason_TransparencyEnabled" xml:space="preserve"><value>אפקטי שקיפות מופעלים.</value></data>
+  <data name="Reason_AnimationsEnabled" xml:space="preserve"><value>אנימציות מופעלות.</value></data>
+  <data name="Reason_VisualEffectsNotReduced" xml:space="preserve"><value>אפקטים ויזואליים לא הופחתו.</value></data>
+  <data name="Reason_AppSuggestionsEnabled" xml:space="preserve"><value>הצעות אפליקציות / תוכן ממומן מופעלים.</value></data>
+  <data name="Reason_ConsumerExperienceEnabled" xml:space="preserve"><value>תכונות חוויית צרכן מופעלות.</value></data>
+  <data name="Reason_StartRecommendationsEnabled" xml:space="preserve"><value>המלצות תפריט התחל מופעלות.</value></data>
+  <data name="Reason_SettingsSuggestionsEnabled" xml:space="preserve"><value>הצעות הגדרות מופעלות.</value></data>
+  <data name="Reason_LockScreenTipsEnabled" xml:space="preserve"><value>טיפים במסך הנעילה מופעלים.</value></data>
+  <data name="Reason_ReopenAppsEnabled" xml:space="preserve"><value>פתיחה מחדש של אפליקציות בהתחברות מופעלת.</value></data>
+  <data name="Reason_WidgetsEnabled" xml:space="preserve"><value>ווידג'טים מופעלים.</value></data>
+  <data name="Reason_SuggestedContentEnabled" xml:space="preserve"><value>תוכן מוצע בהגדרות מופעל.</value></data>
+  <data name="Reason_CopilotEnabled" xml:space="preserve"><value>Copilot / הצעות AI מופעלות.</value></data>
+  <data name="Reason_StartupMany_Format" xml:space="preserve"><value>רשומות הפעלה רבות ({0}) — שקול לבדוק בדפי ביצועים או הפעלה.</value></data>
+  <data name="Reason_StartupSeveral_Format" xml:space="preserve"><value>מספר רשומות הפעלה ({0}) — אופציונלי לבדיקה.</value></data>
+  <data name="Planned_DisableTransparency" xml:space="preserve"><value>השבת אפקטי שקיפות</value></data>
+  <data name="Planned_DisableAnimations" xml:space="preserve"><value>השבת אנימציות</value></data>
+  <data name="Planned_ReduceVisualEffects" xml:space="preserve"><value>הפחת אפקטים ויזואליים</value></data>
+  <data name="Planned_DisableAppSuggestions" xml:space="preserve"><value>השבת הצעות אפליקציות</value></data>
+  <data name="Planned_DisableConsumerExperience" xml:space="preserve"><value>השבת חוויית צרכן</value></data>
+  <data name="Planned_DisableStartRecommendations" xml:space="preserve"><value>השבת המלצות תפריט התחל</value></data>
+  <data name="Planned_DisableSettingsSuggestions" xml:space="preserve"><value>השבת הצעות הגדרות</value></data>
+  <data name="Planned_DisableLockScreenTips" xml:space="preserve"><value>השבת טיפים במסך הנעילה</value></data>
+  <data name="Planned_DisableReopenApps" xml:space="preserve"><value>השבת פתיחה מחדש של אפליקציות בהתחברות</value></data>
+  <data name="Planned_DisableWidgets" xml:space="preserve"><value>השבת ווידג'טים</value></data>
+  <data name="Planned_DisableSuggestedContent" xml:space="preserve"><value>השבת תוכן מוצע</value></data>
+  <data name="Planned_DisableCopilot" xml:space="preserve"><value>השבת Copilot בסרגל המשימות</value></data>
+  <data name="Msg_NothingSelected" xml:space="preserve"><value>לא נבחר כלום</value></data>
+  <data name="Msg_CheckOneAction" xml:space="preserve"><value>סמן לפחות פעולה בטוחה אחת להחלה.</value></data>
+  <data name="Msg_ApplySelectedConfirm_Title" xml:space="preserve"><value>להחיל אופטימיזציות נבחרות?</value></data>
+  <data name="Msg_ApplySelectedConfirm_Content_Format" xml:space="preserve"><value>עומדים להחיל {0} שינוי(ים). יישמר גיבוי ותוכל לבטל מתקדם.</value></data>
+  <data name="Btn_Apply" xml:space="preserve"><value>החל</value></data>
+  <data name="Msg_Applied_Title" xml:space="preserve"><value>הוחל</value></data>
+  <data name="Msg_Applied_Content_Format" xml:space="preserve"><value>{0} אופטימיזציה(ות) הוחלו. ניתן לבטל מתקדם. יומן: {1}</value></data>
+  <data name="Msg_Error_Title" xml:space="preserve"><value>שגיאה</value></data>
+  <data name="Msg_ApplyError_Format" xml:space="preserve"><value>לא ניתן להחיל חלק מהשינויים: {0}</value></data>
+  <data name="Btn_OK" xml:space="preserve"><value>אישור</value></data>
+  <data name="Btn_ApplyRecommended" xml:space="preserve"><value>החל מומלץ</value></data>
+  <data name="Card_SuggestionsContent" xml:space="preserve"><value>הצעות ותוכן</value></data>
+  <data name="Card_SuggestionsContent_Desc" xml:space="preserve"><value>הפחת הצעות אפליקציות, תוכן ממומן והמלצות בתפריט התחל ובהגדרות.</value></data>
+  <data name="Card_DisableAppSuggestions" xml:space="preserve"><value>השבת הצעות אפליקציות / תוכן ממומן</value></data>
+  <data name="Card_DisableAppSuggestions_Desc" xml:space="preserve"><value>מנע מאפליקציות מוצעות וממומנות להופיע.</value></data>
+  <data name="Card_DisableConsumerExperience" xml:space="preserve"><value>השבת תכונות חוויית צרכן</value></data>
+  <data name="Card_DisableConsumerExperience_Desc" xml:space="preserve"><value>הפחת תוכן קידומי והדרכה.</value></data>
+  <data name="Card_DisableStartRecommendations" xml:space="preserve"><value>השבת המלצות תפריט התחל</value></data>
+  <data name="Card_DisableStartRecommendations_Desc" xml:space="preserve"><value>הסתר קטע המלצות והצעות בתפריט התחל.</value></data>
+  <data name="Card_DisableSettingsSuggestions" xml:space="preserve"><value>השבת הצעות הגדרות</value></data>
+  <data name="Card_DisableSettingsSuggestions_Desc" xml:space="preserve"><value>הפחת הגדרות וטיפים מוצעים בהגדרות.</value></data>
+  <data name="Card_DisableLockScreenTips" xml:space="preserve"><value>השבת טיפים/פרסומות במסך הנעילה</value></data>
+  <data name="Card_DisableLockScreenTips_Desc" xml:space="preserve"><value>כבה טיפים ותוכן קידומי במסך הנעילה.</value></data>
+  <data name="Card_DisableSuggestedContent" xml:space="preserve"><value>השבת תוכן מוצע ב-Explorer/התחל</value></data>
+  <data name="Card_DisableSuggestedContent_Desc" xml:space="preserve"><value>הסתר ספק סנכרון ותוכן מוצע ב-Explorer ובתפריט התחל.</value></data>
+  <data name="Card_Behavior" xml:space="preserve"><value>התנהגות</value></data>
+  <data name="Card_Behavior_Desc" xml:space="preserve"><value>פתיחה מחדש של אפליקציות לאחר הפעלה מחדש ווידג'טים של שורת המשימות.</value></data>
+  <data name="Card_DisableReopenApps" xml:space="preserve"><value>השבת "פתח מחדש אפליקציות לאחר הפעלה מחדש"</value></data>
+  <data name="Card_DisableReopenApps_Desc" xml:space="preserve"><value>מנע מ-Windows לפתוח מחדש אפליקציות כשאתה נכנס שוב.</value></data>
+  <data name="Card_DisableWidgets" xml:space="preserve"><value>השבת וידג'טים</value></data>
+  <data name="Card_DisableWidgets_Desc" xml:space="preserve"><value>הסתר כפתור ולוח וידג'טים (Windows 11).</value></data>
+  <data name="Card_Copilot" xml:space="preserve"><value>Copilot</value></data>
+  <data name="Card_Copilot_Note" xml:space="preserve"><value>אופציונלי. זמין ב-Windows 11 (23H2+). השבתה משתמשת במדיניות משתמש נוכחי; ייתכן שיידרשו התנתקות או הפעלה מחדש.</value></data>
+  <data name="Card_DisableCopilot" xml:space="preserve"><value>השבת Copilot</value></data>
+  <data name="Card_DisableCopilot_Desc" xml:space="preserve"><value>כבה את Windows Copilot דרך מדיניות (HKCU). עשוי לדרוש התנתקות.</value></data>
+  <data name="Card_QuickActions" xml:space="preserve"><value>פעולות מהירות</value></data>
+  <data name="Card_QuickActions_Desc" xml:space="preserve"><value>פעולות ביצועים בלחיצה אחת עם ברירות מחדל בטוחות ואישורים.</value></data>
+  <data name="Card_PerformanceActions" xml:space="preserve"><value>פעולות ביצועים</value></data>
+  <data name="Card_PerformanceActions_Desc" xml:space="preserve"><value>הגדר תוכניות חשמל, נקה קבצים זמניים, גזור רשומות הפעלה וסיים תהליכי רקע בטוחים ממקום אחד.</value></data>
+  <data name="Btn_OpenPerformanceActions" xml:space="preserve"><value>פתח פעולות ביצועים</value></data>
+  <data name="Card_AnalysisTools" xml:space="preserve"><value>כלי ניתוח</value></data>
+  <data name="Card_AnalysisTools_Desc" xml:space="preserve"><value>כלים לקריאה בלבד שעוזרים להבין לאן הולכים המשאבים.</value></data>
+  <data name="Card_TempCleanup" xml:space="preserve"><value>ניקוי קבצים זמניים</value></data>
+  <data name="Card_TempCleanup_Desc" xml:space="preserve"><value>סרוק ונקה קבצים זמניים בטוחים למשתמש הנוכחי.</value></data>
+  <data name="Btn_OpenTempCleanup" xml:space="preserve"><value>פתח ניקוי קבצים זמניים</value></data>
+  <data name="Card_StartupAppsAnalyzer" xml:space="preserve"><value>מנתח אפליקציות הפעלה</value></data>
+  <data name="Card_StartupAppsAnalyzer_Desc" xml:space="preserve"><value>סרוק ובדוק רשומות הפעלה עם קטגוריות והמלצות ברורות.</value></data>
+  <data name="Btn_OpenStartupAppsAnalyzer" xml:space="preserve"><value>פתח מנתח אפליקציות הפעלה</value></data>
+  <data name="Card_BackgroundProcessViewer" xml:space="preserve"><value>מציג תהליכי רקע</value></data>
+  <data name="Card_BackgroundProcessViewer_Desc" xml:space="preserve"><value>צפה בתהליכי רקע רצים עם קטגוריות והמלצות ידידותיות.</value></data>
+  <data name="Btn_OpenBackgroundProcessViewer" xml:space="preserve"><value>פתח מציג תהליכי רקע</value></data>
+  <data name="Card_PowerPlanManager" xml:space="preserve"><value>מנהל תוכנית חשמל</value></data>
+  <data name="Card_PowerPlanManager_Desc" xml:space="preserve"><value>בדוק תוכניות חשמל של Windows והחלף בבטחה לתוכנית הפעילה.</value></data>
+  <data name="Btn_OpenPowerPlanManager" xml:space="preserve"><value>פתח מנהל תוכנית חשמל</value></data>
+  <data name="Card_AdvancedControl" xml:space="preserve"><value>בקרה מתקדמת</value></data>
+  <data name="Card_AdvancedControl_Desc" xml:space="preserve"><value>שליטה עמוקה יותר בהתנהגות הפעלה, תהליכי רקע ואפליקציות מותקנות.</value></data>
+  <data name="Card_StartupControl" xml:space="preserve"><value>בקרת הפעלה</value></data>
+  <data name="Card_StartupControl_Desc" xml:space="preserve"><value>תצוגה מתקדמת להפעלה, השבתה ושחזור רשומות הפעלה עם הנחיות אבטחה.</value></data>
+  <data name="Btn_OpenStartupControl" xml:space="preserve"><value>פתח בקרת הפעלה</value></data>
+  <data name="Card_BackgroundProcessActions" xml:space="preserve"><value>פעולות תהליכי רקע</value></data>
+  <data name="Card_BackgroundProcessActions_Desc" xml:space="preserve"><value>בדוק וסיים בבטחה תהליכי רקע אופציונליים תוך הגנה על משימות מערכת, מנהלי התקנים ואבטחה.</value></data>
+  <data name="Btn_OpenBackgroundProcessActions" xml:space="preserve"><value>פתח פעולות תהליכי רקע</value></data>
+  <data name="Card_DebloatManager" xml:space="preserve"><value>מנהל הסרה</value></data>
+  <data name="Card_DebloatManager_Desc" xml:space="preserve"><value>נהל אפליקציות UWP/חנות ומותקנות: סרוק, סווג ופתח מסירי התקנה או תיקיות התקנה כשתחליט להסיר.</value></data>
+  <data name="Btn_OpenDebloatManager" xml:space="preserve"><value>פתח מנהל הסרה</value></data>
+  <data name="Card_ExternalTuningHelp" xml:space="preserve"><value>עזרת כיוונון חיצונית</value></data>
+  <data name="Card_ExternalTuningHelp_Desc" xml:space="preserve"><value>השתמש בכלי ספק לכיוונון CPU/GPU. WinTweaker לעולם לא מיישם אוברקלוק ישירות.</value></data>
+  <data name="Card_OverclockingHelper" xml:space="preserve"><value>מסייע אוברקלוק</value></data>
+  <data name="Card_OverclockingHelper_Desc" xml:space="preserve"><value>צפה בכלים חיצוניים מומלצים לפי המעבד, המעבד הגרפי וספק המערכת שלך.</value></data>
+  <data name="Btn_OpenOverclockingHelper" xml:space="preserve"><value>פתח מסייע אוברקלוק</value></data>
+  <data name="Card_SafetyRecovery" xml:space="preserve"><value>בטיחות והשחזור</value></data>
+  <data name="Card_SafetyRecovery_Desc" xml:space="preserve"><value>בטל שינוי אחרון, צפה בהיסטוריית שינויים ונהל גיבויים. ייצא או ייבא הגדרות כ־JSON.</value></data>
+  <data name="Card_TweakSafety" xml:space="preserve"><value>אבטחת שינויים</value></data>
+  <data name="Card_TweakSafety_Desc" xml:space="preserve"><value>בטל את השינוי האחרון מההסרה, ביצועים או בקרת מערכת. יומנים וגיבויים נשמרים תחת %LocalAppData%\WinTweaker.</value></data>
+  <data name="Btn_UndoLastChange" xml:space="preserve"><value>בטל שינוי אחרון</value></data>
+  <data name="Msg_NoUndoAvailable" xml:space="preserve"><value>אין ביטול זמין</value></data>
+  <data name="Msg_LastUndoInfo_Format" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="Msg_Undoing" xml:space="preserve"><value>מבטל…</value></data>
+  <data name="Msg_UndoCompleted" xml:space="preserve"><value>הביטול הושלם.</value></data>
+  <data name="Msg_UndoNothing" xml:space="preserve"><value>אין מה לבטל או שהביטול נכשל.</value></data>
+  <data name="Msg_UndoFailed" xml:space="preserve"><value>הביטול נכשל.</value></data>
+  <data name="Btn_ViewChangeHistory" xml:space="preserve"><value>צפה בהיסטוריית שינויים</value></data>
+  <data name="Card_ChangeHistory" xml:space="preserve"><value>היסטוריית שינויים</value></data>
+  <data name="Msg_NoChangeHistory" xml:space="preserve"><value>אין עדיין רשומות יומן.</value></data>
+  <data name="Btn_OpenBackupsFolder" xml:space="preserve"><value>פתח תיקיית גיבויים</value></data>
+  <data name="Btn_ExportSettings" xml:space="preserve"><value>ייצא הגדרות</value></data>
+  <data name="Btn_ImportSettings" xml:space="preserve"><value>ייבא הגדרות</value></data>
+  <data name="Card_Diagnostics" xml:space="preserve"><value>אבחון</value></data>
+  <data name="Card_Diagnostics_Desc" xml:space="preserve"><value>פתח כלי Windows והעתק דוח אבחון (מערכת, CPU, RAM, TPM, Secure Boot) ללוח.</value></data>
+  <data name="Btn_OpenEventViewer" xml:space="preserve"><value>פתח צופה אירועים</value></data>
+  <data name="Btn_OpenReliabilityMonitor" xml:space="preserve"><value>פתח מוניטור אמינות</value></data>
+  <data name="Btn_OpenSystemInfo" xml:space="preserve"><value>פתח מידע מערכת</value></data>
+  <data name="Btn_CopyDiagnosticReport" xml:space="preserve"><value>העתק דוח אבחון</value></data>
+  <data name="Card_Maintenance" xml:space="preserve"><value>תחזוקה</value></data>
+  <data name="Card_Maintenance_Desc" xml:space="preserve"><value>נקה מטמון יישום או אפס את כל ההגדרות לברירת מחדל.</value></data>
+  <data name="Btn_ClearAppCache" xml:space="preserve"><value>נקה מטמון יישום</value></data>
+  <data name="Btn_ResetToDefaults" xml:space="preserve"><value>אפס לברירת מחדל</value></data>
+  <data name="Msg_ClearCache_Title" xml:space="preserve"><value>נקה מטמון יישום</value></data>
+  <data name="Msg_ClearCache_Content" xml:space="preserve"><value>מחק קבצי יומן בתיקיית הנתונים של WinTweaker. גיבויים לא נמחקים.</value></data>
+  <data name="Msg_ResetDefaults_Title" xml:space="preserve"><value>אפס לברירת מחדל</value></data>
+  <data name="Msg_ResetDefaults_Content" xml:space="preserve"><value>אפס את כל ההגדרות לערכי ברירת מחדל. ערכת הנושא והשפה יוחלו מיד.</value></data>
+  <data name="Msg_ImportSettings_Title" xml:space="preserve"><value>ההגדרות יובאו</value></data>
+  <data name="Msg_ImportSettings_Content" xml:space="preserve"><value>ההגדרות נטענו. ערכת הנושא והשפה הוחלו.</value></data>
+  <data name="Btn_Reset" xml:space="preserve"><value>אפס</value></data>
+  <data name="Btn_Clear" xml:space="preserve"><value>נקה</value></data>
+  <data name="Btn_Back" xml:space="preserve"><value>חזרה</value></data>
+  <data name="Tip_Back" xml:space="preserve"><value>חזור לדף הקודם</value></data>
+  <data name="Status_Idle" xml:space="preserve"><value>סטטוס: לא פעיל.</value></data>
+  <data name="Section_Filter" xml:space="preserve"><value>סינון:</value></data>
+  <data name="Page_PerformanceActions_Title" xml:space="preserve"><value>פעולות ביצועים</value></data>
+  <data name="Page_PerformanceActions_Subtitle" xml:space="preserve"><value>הרץ مجموعة קטנה של פעולות בטוחות לשיפור התגובה בלי לגעת ברכיבי מערכת עמוקים.</value></data>
+  <data name="Page_PerformanceActions_Note" xml:space="preserve"><value>כל פעולה דורשת אישור ומשתמשת בכללים שמרניים. תהליכי Windows, אבטחה ומנהלי התקנים תמיד מוגנים.</value></data>
+  <data name="Card_SafePerformanceProfile" xml:space="preserve"><value>פרופיל ביצועים בטוח</value></data>
+  <data name="Card_SafePerformanceProfile_Desc" xml:space="preserve"><value>שמור או החל פרופיל בטוח שזוכר תוכנית חשמל, מצב הפעלה ו־Explorer.</value></data>
+  <data name="Btn_SaveCurrentSafeProfile" xml:space="preserve"><value>שמור פרופיל בטוח נוכחי</value></data>
+  <data name="Btn_ApplySavedSafeProfile" xml:space="preserve"><value>החל פרופיל בטוח שמור</value></data>
+  <data name="Card_AutoApplyProfile" xml:space="preserve"><value>החל פרופיל אוטומטית בהפעלת WinTweaker</value></data>
+  <data name="Status_ProfileNoneSaved" xml:space="preserve"><value>סטטוס פרופיל: אין פרופיל שמור.</value></data>
+  <data name="Card_QuickSystemShortcuts" xml:space="preserve"><value>קיצורי מערכת מהירים</value></data>
+  <data name="Card_QuickSystemShortcuts_Desc" xml:space="preserve"><value>פתח מיקומי Windows מובנים לניהול הפעלה ואפליקציות מותקנות.</value></data>
+  <data name="Btn_OpenStartupFolder" xml:space="preserve"><value>פתח תיקיית הפעלה</value></data>
+  <data name="Btn_OpenAppsAndFeatures" xml:space="preserve"><value>פתח אפליקציות ומאפיינים</value></data>
+  <data name="Page_TempCleanup_Title" xml:space="preserve"><value>ניקוי זמני</value></data>
+  <data name="Page_TempCleanup_Subtitle" xml:space="preserve"><value>סרוק ונקה בבטחה קבצים זמניים למשתמש הנוכחי.</value></data>
+  <data name="Page_TempCleanup_Note" xml:space="preserve"><value>רק תיקיית ה-temp של המשתמש הנוכחי נסרקת. קבצים עדכניים מאוד מדולגים.</value></data>
+  <data name="Btn_ScanTempFiles" xml:space="preserve"><value>סרוק קבצים זמניים</value></data>
+  <data name="Btn_CleanTempFilesPage" xml:space="preserve"><value>נקה קבצים זמניים</value></data>
+  <data name="Btn_OpenTempFolder" xml:space="preserve"><value>פתח תיקיית קבצים זמניים</value></data>
+  <data name="Dialog_OpenTempFolder_Title" xml:space="preserve"><value>פתח תיקיית קבצים זמניים</value></data>
+  <data name="TempFolder_UserTemp_Title" xml:space="preserve"><value>Temp משתמש</value></data>
+  <data name="TempFolder_UserTemp_Desc" xml:space="preserve"><value>%TEMP% (נוכחי)</value></data>
+  <data name="TempFolder_LocalAppTemp_Title" xml:space="preserve"><value>Temp יישומים מקומיים</value></data>
+  <data name="TempFolder_LocalAppTemp_Desc" xml:space="preserve"><value>%LOCALAPPDATA%\Temp</value></data>
+  <data name="TempFolder_SystemTemp_Title" xml:space="preserve"><value>Temp מערכת</value></data>
+  <data name="TempFolder_SystemTemp_Desc" xml:space="preserve"><value>C:\Windows\Temp</value></data>
+  <data name="TempFolder_Prefetch_Title" xml:space="preserve"><value>Prefetch</value></data>
+  <data name="TempFolder_Prefetch_Desc" xml:space="preserve"><value>C:\Windows\Prefetch</value></data>
+  <data name="TempFolder_INetCache_Title" xml:space="preserve"><value>קבצי אינטרנט זמניים</value></data>
+  <data name="TempFolder_INetCache_Desc" xml:space="preserve"><value>INetCache</value></data>
+  <data name="Msg_OpenFolderFailed" xml:space="preserve"><value>לא ניתן לפתוח את התיקייה. ייתכן שתזדקק להרשאות מנהל.</value></data>
+  <data name="Msg_OpenFolderFailed_Detail" xml:space="preserve"><value>נתיב: {0}&#xD;&#xA;&#xD;&#xA;שגיאה: {1}</value></data>
+  <data name="Msg_NoTempFoldersFound" xml:space="preserve"><value>לא נמצאו תיקיות זמניות או שאין גישה אליהן.</value></data>
+  <data name="Btn_Open" xml:space="preserve"><value>פתח</value></data>
+  <data name="Status_FilesFoldersSize" xml:space="preserve"><value>קבצים: -, תיקיות: -, גודל משוער: -</value></data>
+  <data name="Status_LastScan" xml:space="preserve"><value>סריקה אחרונה: -</value></data>
+  <data name="Status_LastClean" xml:space="preserve"><value>ניקוי אחרון: -</value></data>
+  <data name="Status_CleanDetails" xml:space="preserve"><value>פרטי ניקוי: -</value></data>
+  <data name="Page_StartupControl_Title" xml:space="preserve"><value>בקרת הפעלה</value></data>
+  <data name="Page_StartupControl_Subtitle" xml:space="preserve"><value>צפה ונהל רשומות הפעלה עם קטגוריות, המלצות ופעולות הפעלה/השבתה בטוחות.</value></data>
+  <data name="Page_StartupControl_Note" xml:space="preserve"><value>ניתן לשנות רק פריטי הפעלה של המשתמש הנוכחי (HKCU Run ותיקיית הפעלה). מיקומים אחרים לקריאה בלבד.</value></data>
+  <data name="Btn_RefreshStartupItems" xml:space="preserve"><value>רענן פריטי הפעלה</value></data>
+  <data name="Btn_DisableSelected" xml:space="preserve"><value>השבת נבחרים</value></data>
+  <data name="Btn_RestoreSelected" xml:space="preserve"><value>שחזר נבחרים</value></data>
+  <data name="Btn_SelectRecommendedOptional" xml:space="preserve"><value>בחר אופציונל/בטוח מומלץ</value></data>
+  <data name="Btn_ClearSelection" xml:space="preserve"><value>נקה בחירה</value></data>
+  <data name="Status_StartupSummary" xml:space="preserve"><value>סה״כ: -, מופעל: -, מושבת: -, ניתן לשינוי: -, קריאה בלבד: -</value></data>
+  <data name="Status_LastRefresh" xml:space="preserve"><value>רענון אחרון: -</value></data>
+  <data name="Status_LastAction" xml:space="preserve"><value>פעולה אחרונה: -</value></data>
+  <data name="Filter_All" xml:space="preserve"><value>הכל</value></data>
+  <data name="Filter_Enabled" xml:space="preserve"><value>מופעל</value></data>
+  <data name="Filter_DisabledByWinTweaker" xml:space="preserve"><value>מושבת על ידי WinTweaker</value></data>
+  <data name="Filter_CanDisable" xml:space="preserve"><value>ניתן להשבית</value></data>
+  <data name="Filter_ReadOnly" xml:space="preserve"><value>קריאה בלבד</value></data>
+  <data name="Filter_KeepEnabled" xml:space="preserve"><value>השאר מופעל</value></data>
+  <data name="Filter_Optional" xml:space="preserve"><value>אופציונלי</value></data>
+  <data name="Filter_SafeToDisable" xml:space="preserve"><value>בטוח להשבית</value></data>
+  <data name="Filter_ReviewCarefully" xml:space="preserve"><value>בדוק בעיון</value></data>
+  <data name="Page_BackgroundProcessViewer_Title" xml:space="preserve"><value>תצוגת תהליכי רקע</value></data>
+  <data name="Page_BackgroundProcessViewer_Subtitle" xml:space="preserve"><value>סרוק תהליכים פעילים עם קטגוריות, המלצות ושימוש בזיכרון.</value></data>
+  <data name="Page_BackgroundProcessViewer_Note" xml:space="preserve"><value>תצוגה זו לקריאה בלבד. לסיום תהליכים אופציונליים השתמש בכלי פעולות תהליכי רקע.</value></data>
+  <data name="Btn_ScanRunningProcesses" xml:space="preserve"><value>סרוק תהליכים פעילים</value></data>
+  <data name="Status_ProcessesSummary" xml:space="preserve"><value>תהליכים: -</value></data>
+  <data name="Status_LastProcessScan" xml:space="preserve"><value>סריקת תהליכים אחרונה: -</value></data>
+  <data name="Page_BackgroundProcessActions_Title" xml:space="preserve"><value>פעולות תהליכי רקע</value></data>
+  <data name="Page_BackgroundProcessActions_Subtitle" xml:space="preserve"><value>בדוק תהליכי רקע וסיים אופציונליים בבטחה. תהליכי Windows, אבטחה ומנהלי התקנים תמיד מוגנים.</value></data>
+  <data name="Page_BackgroundProcessActions_Note" xml:space="preserve"><value>כל פעולה משתמשת בהגנות נוספות; תהליכים מוגנים לעולם לא יסתיימו.</value></data>
+  <data name="Filter_SafeToEnd" xml:space="preserve"><value>בטוח לסיום</value></data>
+  <data name="Filter_Protected" xml:space="preserve"><value>מוגן</value></data>
+  <data name="Btn_RefreshProcesses" xml:space="preserve"><value>רענן תהליכים</value></data>
+  <data name="Btn_EndSelected" xml:space="preserve"><value>סיים נבחרים</value></data>
+  <data name="Btn_SelectSafeOptional" xml:space="preserve"><value>בחר בטוח/אופציונלי</value></data>
+  <data name="Status_BackgroundSummary" xml:space="preserve"><value>סה״כ: -, בטוח לסיום: -, מוגן: -, בדוק: -, נבחר: -</value></data>
+  <data name="Page_PowerPlanManager_Title" xml:space="preserve"><value>מנהל תוכנית חשמל</value></data>
+  <data name="Page_PowerPlanManager_Subtitle" xml:space="preserve"><value>קרא תוכניות חשמל של Windows והחלף בבטחה את התוכנית הפעילה.</value></data>
+  <data name="Page_PowerPlanManager_Note" xml:space="preserve"><value>WinTweaker משתמש בכלי powercfg המובנה ומטפל בכישלונות בעדינות.</value></data>
+  <data name="Btn_RefreshPowerPlans" xml:space="preserve"><value>רענן תוכניות חשמל</value></data>
+  <data name="Status_PowerPlans" xml:space="preserve"><value>תוכניות חשמל: -</value></data>
+  <data name="Status_LastRefreshTime" xml:space="preserve"><value>רענון אחרון: -</value></data>
+  <data name="Status_ActivePlan" xml:space="preserve"><value>תוכנית פעילה: -</value></data>
+  <data name="PowerPlan_WhatIs_Title" xml:space="preserve"><value>מהי תוכנית חשמל?</value></data>
+  <data name="PowerPlan_WhatIs_Body" xml:space="preserve"><value>תוכנית חשמל קובעת איך Windows מנהל מהירות מעבד, כיבוי מסך, שינה והגדרות חשמל אחרות. בחירת תוכנית אחרת יכולה לשפר ביצועים, להפחית חום ורעש מאוורר או להאריך סוללה.</value></data>
+  <data name="PowerPlan_HowToChoose_Title" xml:space="preserve"><value>איך בוחרים?</value></data>
+  <data name="PowerPlan_HowToChoose_Body" xml:space="preserve"><value>לרוב המחשבים והלפטופים מומלץ "מאוזן". השתמש ב"ביצועים גבוהים" למשחקים או עומס כבד כשמחובר לחשמל. השתמש ב"חוסך אנרגיה" להארכת סוללה או הפחתת חום ורעש.</value></data>
+  <data name="PowerPlan_Desc_HighPerformance" xml:space="preserve"><value>ביצועים גבוהים — תגובה מהירה יותר, צריכת חשמל וחום גבוהים יותר.</value></data>
+  <data name="PowerPlan_Desc_Balanced" xml:space="preserve"><value>מאוזן — שילוב ביצועים וחיסכון בחשמל. מומלץ לרוב המשתמשים.</value></data>
+  <data name="PowerPlan_Desc_PowerSaver" xml:space="preserve"><value>חוסך אנרגיה — צריכה וחום נמוכים יותר, עלול להפחית תגובתיות.</value></data>
+  <data name="PowerPlan_Desc_Custom" xml:space="preserve"><value>תוכנית מותאמת — מותאמת להעדפות ספציפיות.</value></data>
+  <data name="PowerPlan_Impact_HighPerformance" xml:space="preserve"><value>תוכנית זו שומרת על המעבד בתדרים גבוהים יותר לאורך זמן, משפרת תגובתיות אך מעלה צריכת חשמל, חום ורעש מאוורר.</value></data>
+  <data name="PowerPlan_Impact_Balanced" xml:space="preserve"><value>תוכנית זו מאזנת ביצועים וחשמל: המעבד יכול לעלות כשצריך ולהוריד כשמשעמם כדי לחסוך חשמל ולהפחית חום.</value></data>
+  <data name="PowerPlan_Impact_PowerSaver" xml:space="preserve"><value>תוכנית זו מגבילה מהירות מעבד ומאפיינים אגרסיביים כדי לחסוך חשמל ולהפחית חום ורעש; תגובתיות עלולה לרדת.</value></data>
+  <data name="PowerPlan_Impact_Custom" xml:space="preserve"><value>זו תוכנית מותאמת; ההשפעה תלויה בהגדרותיה.</value></data>
+  <data name="PowerPlan_Label_Performance" xml:space="preserve"><value>ביצועים</value></data>
+  <data name="PowerPlan_Label_Battery" xml:space="preserve"><value>סוללה</value></data>
+  <data name="PowerPlan_Label_Heat" xml:space="preserve"><value>חום</value></data>
+  <data name="PowerPlan_Label_Noise" xml:space="preserve"><value>רעש</value></data>
+  <data name="PowerPlan_Level_High" xml:space="preserve"><value>גבוה</value></data>
+  <data name="PowerPlan_Level_Medium" xml:space="preserve"><value>בינוני</value></data>
+  <data name="PowerPlan_Level_Low" xml:space="preserve"><value>נמוך</value></data>
+  <data name="PowerPlan_Btn_SetActive" xml:space="preserve"><value>הגדר כפעיל</value></data>
+  <data name="PowerPlan_Btn_Active" xml:space="preserve"><value>פעיל</value></data>
+  <data name="PowerPlan_Btn_Details" xml:space="preserve"><value>פרטים</value></data>
+  <data name="PowerPlan_Btn_ViewDetails" xml:space="preserve"><value>צפה בפרטים</value></data>
+  <data name="Page_PowerPlanDetails_TitleFormat" xml:space="preserve"><value>פרטי תוכנית: {0}</value></data>
+  <data name="PowerPlan_Btn_SetAsActive" xml:space="preserve"><value>הגדר כתוכנית פעילה</value></data>
+  <data name="PowerPlan_Section_QuickSummary" xml:space="preserve"><value>סיכום מהיר</value></data>
+  <data name="PowerPlan_Status_Active" xml:space="preserve"><value>פעיל</value></data>
+  <data name="PowerPlan_Status_Available" xml:space="preserve"><value>זמין</value></data>
+  <data name="PowerPlan_Label_Guid" xml:space="preserve"><value>מזהה</value></data>
+  <data name="PowerPlan_Section_ExpectedImpact" xml:space="preserve"><value>השפעה צפויה</value></data>
+  <data name="PowerPlan_Section_SystemSettings" xml:space="preserve"><value>הגדרות מערכת קשורות</value></data>
+  <data name="PowerPlan_Setting_QueryFailed" xml:space="preserve"><value>שאילתה נכשלה</value></data>
+  <data name="PowerPlan_Tip_QueryFailed" xml:space="preserve"><value>powercfg לא הצליח להחזיר פרטים לתוכנית זו.</value></data>
+  <data name="PowerPlan_Tip_ParseLimited" xml:space="preserve"><value>חלק מהערכים לא פוענחו מפלט powercfg.</value></data>
+  <data name="PowerPlan_Value_Never" xml:space="preserve"><value>אף פעם</value></data>
+  <data name="PowerPlan_Value_CoolingActive" xml:space="preserve"><value>פעיל</value></data>
+  <data name="PowerPlan_Value_CoolingPassive" xml:space="preserve"><value>פסיבי</value></data>
+  <data name="PowerPlan_Btn_ExportDetails" xml:space="preserve"><value>העתק פרטים ללוח</value></data>
+  <data name="PowerPlan_Btn_OpenPowerSettings" xml:space="preserve"><value>פתח הגדרות חשמל של Windows</value></data>
+  <data name="Msg_RefreshingPowerPlans" xml:space="preserve"><value>מרענן תוכניות חשמל...</value></data>
+  <data name="Msg_PowerPlansNone" xml:space="preserve"><value>תוכניות חשמל: לא זוהו.</value></data>
+  <data name="Msg_PowerPlansFailed" xml:space="preserve"><value>תוכניות חשמל: הסריקה נכשלה.</value></data>
+  <data name="Msg_SwitchingPlan" xml:space="preserve"><value>מחליף תוכנית חשמל פעילה...</value></data>
+  <data name="Msg_SetActiveFailed" xml:space="preserve"><value>הגדרת תוכנית חשמל פעילה נכשלה.</value></data>
+  <data name="Msg_PowerPlansCount" xml:space="preserve"><value>תוכניות חשמל: {0} זוהו.</value></data>
+  <data name="Msg_ActivePlanName" xml:space="preserve"><value>תוכנית פעילה: {0}</value></data>
+  <data name="Msg_LastRefreshFormat" xml:space="preserve"><value>רענון אחרון: {0}</value></data>
+  <data name="Page_OverclockingHelper_Title" xml:space="preserve"><value>מסייע אוברקלוק</value></data>
+  <data name="Page_OverclockingHelper_Subtitle" xml:space="preserve"><value>השתמש בכלי ספק לכיוונון CPU ו-GPU. WinTweaker לא מיישם אוברקלוק ישירות.</value></data>
+  <data name="Page_OverclockingHelper_Note" xml:space="preserve"><value>דף זה מציג כלי ספק רשמיים לניטור, כיוונון ומבחני עומס.</value></data>
+  <data name="Overclock_NoHardwareDetected" xml:space="preserve"><value>WinTweaker לא זיהה פרופיל חומרה שתומך בכלי כיוונון. אפשר להשתמש בכלי ספק מהאתרים הרשמיים.</value></data>
+  <data name="Overclock_CPU_Intel_Title" xml:space="preserve"><value>כיוונון מעבד (Intel XTU)</value></data>
+  <data name="Overclock_CPU_Intel_Desc" xml:space="preserve"><value>זוהה מעבד Intel נפתח. השתמש ב-Intel XTU לניטור, כיוונון ומבחני עומס.</value></data>
+  <data name="Overclock_CPU_Intel_DescWithModel" xml:space="preserve"><value>מעבד שזוהה: {0}. השתמש ב-Intel XTU לניטור, כיוונון ומבחני עומס.</value></data>
+  <data name="Overclock_CPU_Intel_Disclaimer" xml:space="preserve"><value>WinTweaker לעולם לא מיישם אוברקלוק מעבד. כל הכיוונון בתוך כלי Intel.</value></data>
+  <data name="Overclock_CPU_AMD_Title" xml:space="preserve"><value>כיוונון מעבד (AMD Ryzen Master)</value></data>
+  <data name="Overclock_CPU_AMD_Desc" xml:space="preserve"><value>זוהה מעבד AMD Ryzen. השתמש ב-AMD Ryzen Master לניטור, כיוונון ומבחני עומס.</value></data>
+  <data name="Overclock_CPU_AMD_DescWithModel" xml:space="preserve"><value>מעבד שזוהה: {0}. השתמש ב-AMD Ryzen Master לניטור, כיוונון ומבחני עומס.</value></data>
+  <data name="Overclock_CPU_AMD_Disclaimer" xml:space="preserve"><value>WinTweaker לעולם לא מיישם אוברקלוק. כל הכיוונון בתוך AMD Ryzen Master.</value></data>
+  <data name="Overclock_GPU_Nvidia_Title" xml:space="preserve"><value>אפליקציית NVIDIA (דרייבר + כלי GPU)</value></data>
+  <data name="Overclock_GPU_Nvidia_Desc" xml:space="preserve"><value>זוהה GPU של NVIDIA. אפליקציית NVIDIA היא חוויית NVIDIA לעדכוני דרייבר, ניטור ומאפיינים.</value></data>
+  <data name="Overclock_GPU_Nvidia_DescWithModel" xml:space="preserve"><value>GPU שזוהה: {0}. אפליקציית NVIDIA היא חוויית NVIDIA לעדכוני דרייבר, ניטור ומאפיינים.</value></data>
+  <data name="Overclock_GPU_Nvidia_Disclaimer" xml:space="preserve"><value>השתמש באפליקציית NVIDIA לעדכוני דרייבר רשמיים ומאפייני GPU. WinTweaker רק פותח את הדף הרשמי.</value></data>
+  <data name="Overclock_GPU_MSI_Title" xml:space="preserve"><value>MSI Afterburner (כיוונון GPU ידני)</value></data>
+  <data name="Overclock_GPU_MSI_Desc" xml:space="preserve"><value>כלי נפוץ לכיוונון GPU ידני: אוברקלוק, עקומות מאוורר ומגבלת הספק.</value></data>
+  <data name="Overclock_GPU_MSI_Disclaimer" xml:space="preserve"><value>השתמש ב-MSI Afterburner רק אם אתה מבין כיוונון ידני. WinTweaker רק פותח את הדף הרשמי.</value></data>
+  <data name="Overclock_GPU_ASUS_Title" xml:space="preserve"><value>ASUS GPU Tweak</value></data>
+  <data name="Overclock_GPU_ASUS_Desc" xml:space="preserve"><value>ASUS GPU Tweak (או Tweak III) לניטור וכיוונון: שעונים, מאוורר, הספק.</value></data>
+  <data name="Overclock_GPU_ASUS_Disclaimer" xml:space="preserve"><value>השתמש רק אם אתה מבין כיוונון GPU ידני. WinTweaker רק פותח את דף ההורדה הרשמי.</value></data>
+  <data name="Overclock_StressTest_Title" xml:space="preserve"><value>מבחני עומס (MemTest86+)</value></data>
+  <data name="Overclock_StressTest_Desc" xml:space="preserve"><value>MemTest86+ בודק זיכרון. הרץ מ-USB הניתן לאתחול לפני או אחרי כיוונון לאימות יציבות.</value></data>
+  <data name="Overclock_StressTest_Warning" xml:space="preserve"><value>אזהרה: מבחני עומס מעמיסים על המערכת. וודא קירור מספק והבנת הסיכונים.</value></data>
+  <data name="Overclock_Checklist_Title" xml:space="preserve"><value>לפני כיוונון: רשימת בדיקה</value></data>
+  <data name="Overclock_Checklist_MonitorTemp" xml:space="preserve"><value>• נטר טמפרטורות (כלי ספק או HWiNFO).</value></data>
+  <data name="Overclock_Checklist_StabilityTest" xml:space="preserve"><value>• הרץ מבחן יציבות אחרי שינויים.</value></data>
+  <data name="Overclock_Checklist_Undo" xml:space="preserve"><value>• דע איך לבטל (איפוס בברירת מחדל או ניקוי CMOS).</value></data>
+  <data name="Btn_OpenIntelXTU" xml:space="preserve"><value>פתח דף Intel XTU</value></data>
+  <data name="Btn_OpenNvidiaApp" xml:space="preserve"><value>פתח דף אפליקציית NVIDIA</value></data>
+  <data name="Btn_OpenMSIAfterburner" xml:space="preserve"><value>פתח דף MSI Afterburner</value></data>
+  <data name="Btn_OpenASUSGPUTweak" xml:space="preserve"><value>פתח דף ASUS GPU Tweak</value></data>
+  <data name="Btn_OpenMemTest86" xml:space="preserve"><value>פתח הורדה / מדריך MemTest86+</value></data>
+  <data name="Btn_OpenAmdRyzenMaster" xml:space="preserve"><value>פתח דף AMD Ryzen Master</value></data>
+  <data name="Page_WindowsUpdateHelper_Title" xml:space="preserve"><value>מסייע עדכוני Windows</value></data>
+  <data name="Page_WindowsUpdateHelper_Subtitle" xml:space="preserve"><value>WinTweaker פותח את דפי העדכון המובנים ולא מאלץ פריצות לא נתמכות.</value></data>
+  <data name="Page_WindowsUpdateHelper_Note" xml:space="preserve"><value>השתמש בקיצורים אלה כדי לעבור לחוויית ההגדרות הרשמית לעדכונים.</value></data>
+  <data name="Btn_OpenWindowsUpdate" xml:space="preserve"><value>פתח עדכוני Windows</value></data>
+  <data name="Btn_OpenAdvancedOptions" xml:space="preserve"><value>פתח אפשרויות מתקדמות</value></data>
+  <data name="Btn_OpenUpdateHistory" xml:space="preserve"><value>פתח היסטוריית עדכונים</value></data>
+  <data name="Btn_OpenOptionalUpdates" xml:space="preserve"><value>פתח עדכונים אופציונליים</value></data>
+  <data name="Page_StartupAppsAnalyzer_Title" xml:space="preserve"><value>מנתח אפליקציות הפעלה</value></data>
+  <data name="Page_StartupAppsAnalyzer_Subtitle" xml:space="preserve"><value>סרוק ובדוק רשומות הפעלה עם קטגוריות, המלצות וסיבות.</value></data>
+  <data name="Page_StartupAppsAnalyzer_Note" xml:space="preserve"><value>תצוגה זו קוראת פריטי הפעלה מהרישום ומתיקיית ההפעלה. שינויים מבקרת ההפעלה.</value></data>
+  <data name="Btn_ScanStartupApps" xml:space="preserve"><value>סרוק אפליקציות הפעלה</value></data>
+  <data name="Status_TotalStartupItems" xml:space="preserve"><value>סה״כ פריטי הפעלה: -</value></data>
+  <data name="Status_SafeOptional" xml:space="preserve"><value>בטוח / אופציונלי: -</value></data>
+  <data name="Status_KeepEnabled" xml:space="preserve"><value>השאר מופעל: -</value></data>
+  <data name="Status_ReadOnly" xml:space="preserve"><value>קריאה בלבד: -</value></data>
+  <data name="Status_LastStartupScan" xml:space="preserve"><value>סריקת הפעלה אחרונה: -</value></data>
+  <data name="Section_QuickFilter" xml:space="preserve"><value>סינון מהיר:</value></data>
+  <data name="Filter_SafeOptional" xml:space="preserve"><value>בטוח / אופציונלי</value></data>
+  <data name="Msg_Scanning" xml:space="preserve"><value>סורק…</value></data>
+  <data name="Msg_ScanningTemp" xml:space="preserve"><value>סורק קבצים זמניים...</value></data>
+  <data name="Msg_ScanningProcesses" xml:space="preserve"><value>סורק תהליכים פעילים...</value></data>
+  <data name="Msg_RefreshingStartup" xml:space="preserve"><value>פעולה אחרונה: מרענן פריטי הפעלה...</value></data>
+  <data name="Msg_ProcessesRefreshing" xml:space="preserve"><value>תהליכים: מרענן...</value></data>
+  <data name="Msg_LastActionCancelled" xml:space="preserve"><value>פעולה אחרונה: בוטלה על ידי המשתמש.</value></data>
+  <data name="Msg_LastCleanNothing" xml:space="preserve"><value>ניקוי אחרון: אין מה לנקות.</value></data>
+  <data name="Msg_LastCleanRunning" xml:space="preserve"><value>ניקוי אחרון: רץ...</value></data>
+  <data name="Msg_LastScanError" xml:space="preserve"><value>סריקה אחרונה: שגיאה</value></data>
+  <data name="Msg_ScanFailed" xml:space="preserve"><value>הסריקה נכשלה.</value></data>
+  <data name="Msg_ProcessesNone" xml:space="preserve"><value>תהליכים: לא זוהו.</value></data>
+  <data name="Msg_ProcessesScanFailed" xml:space="preserve"><value>תהליכים: סריקה נכשלה.</value></data>
+  <data name="Msg_LastProcessScanError" xml:space="preserve"><value>סריקת תהליכים אחרונה: שגיאה.</value></data>
+  <data name="Msg_RefreshFailed" xml:space="preserve"><value>הרענון נכשל.</value></data>
+  <data name="Msg_CleanDetailsFailed" xml:space="preserve"><value>פרטי ניקוי: הפעולה נכשלה.</value></data>
+  <data name="Msg_ProfileStatusSaved" xml:space="preserve"><value>סטטוס פרופיל: שמור. השתמש בהחל כדי להחיל שוב או שמור לדריסה.</value></data>
+  <data name="Msg_StatusOpenedStartupFolder" xml:space="preserve"><value>סטטוס: נפתחה תיקיית הפעלה Explorer.</value></data>
+  <data name="Msg_StatusOpenedAppsFeatures" xml:space="preserve"><value>סטטוס: נפתחו אפליקציות ומאפיינים.</value></data>
+  <data name="Msg_StatusCouldNotLocateStartup" xml:space="preserve"><value>סטטוס: לא ניתן לאתר את תיקיית ההפעלה.</value></data>
+  <data name="Msg_StatusFailedOpenStartup" xml:space="preserve"><value>סטטוס: פתיחת תיקיית הפעלה נכשלה.</value></data>
+  <data name="Msg_StatusFailedOpenAppsFeatures" xml:space="preserve"><value>סטטוס: פתיחת אפליקציות ומאפיינים נכשלה.</value></data>
+  <data name="Msg_ProfileStatusSaving" xml:space="preserve"><value>סטטוס פרופיל: שומר פרופיל בטוח נוכחי...</value></data>
+  <data name="Msg_ProfileStatusSavedWithPlan" xml:space="preserve"><value>סטטוס פרופיל: נשמר (כולל תוכנית חשמל מועדפת).</value></data>
+  <data name="Msg_ProfileStatusSavedNoPlan" xml:space="preserve"><value>סטטוס פרופיל: נשמר (לא זוהתה תוכנית חשמל מועדפת).</value></data>
+  <data name="Msg_ProfileStatusSaveFailed" xml:space="preserve"><value>סטטוס פרופיל: שמירת הפרופיל נכשלה.</value></data>
+  <data name="Msg_ProfileStatusApplying" xml:space="preserve"><value>סטטוס פרופיל: מחיל פרופיל שמור...</value></data>
+  <data name="Msg_ProfileStatusApplied" xml:space="preserve"><value>סטטוס פרופיל: הוחל פרופיל שמור (באפשר).</value></data>
+  <data name="Msg_ProfileStatusApplyFailed" xml:space="preserve"><value>סטטוס פרופיל: החלת הפרופיל נכשלה.</value></data>
+  <data name="Msg_LastCleanError" xml:space="preserve"><value>ניקוי אחרון: שגיאה.</value></data>
+  <data name="Msg_FilesFoldersSizeFormat" xml:space="preserve"><value>קבצים: {0}, תיקיות: {1}, גודל משוער: {2}</value></data>
+  <data name="Msg_LastScanFormat" xml:space="preserve"><value>סריקה אחרונה: {0}</value></data>
+  <data name="Msg_LastCleanCompletedFormat" xml:space="preserve"><value>ניקוי אחרון: הושלם ב-{0}</value></data>
+  <data name="Msg_CleanDetailsFormat" xml:space="preserve"><value>פרטי ניקוי: נמחקו {0} קבצים, דולגו {1}, שוחררו בערך {2}.</value></data>
+  <data name="Msg_ProcessesSummaryFormat" xml:space="preserve"><value>תהליכים: {0}, מערכת/קריטי: {1}, אפליקציות משתמש אופציונליות: {2}, דורש בדיקה: {3}</value></data>
+  <data name="Msg_LastProcessScanFormat" xml:space="preserve"><value>סריקת תהליכים אחרונה: {0}</value></data>
+  <data name="Msg_StartupRefreshing" xml:space="preserve"><value>פעולה אחרונה: מרענן פריטי הפעלה...</value></data>
+  <data name="Msg_StartupRefreshed" xml:space="preserve"><value>פעולה אחרונה: פריטי הפעלה רועננו.</value></data>
+  <data name="Msg_StartupRefreshFailed" xml:space="preserve"><value>פעולה אחרונה: רענון פריטי הפעלה נכשל.</value></data>
+  <data name="Msg_StartupClearedSelection" xml:space="preserve"><value>פעולה אחרונה: הבחירה נוקתה.</value></data>
+  <data name="Msg_StartupSelectedRecommended" xml:space="preserve"><value>פעולה אחרונה: נבחרו פריטים אופציונליים/בטוחים מומלצים.</value></data>
+  <data name="Msg_StartupNoItemsSelected" xml:space="preserve"><value>פעולה אחרונה: לא נבחרו פריטים.</value></data>
+  <data name="Msg_ProcessesRefreshFailed" xml:space="preserve"><value>תהליכים: הרענון נכשל.</value></data>
+  <data name="Msg_ProcessesClearedSelection" xml:space="preserve"><value>פעולה אחרונה: הבחירה נוקתה.</value></data>
+  <data name="Msg_ProcessesSelectedSafeOptional" xml:space="preserve"><value>פעולה אחרונה: נבחרו תהליכים בטוחים/אופציונליים.</value></data>
+  <data name="Msg_ProcessesNoSelected" xml:space="preserve"><value>פעולה אחרונה: לא נבחרו תהליכים.</value></data>
+  <data name="Msg_StartupSummaryFormat" xml:space="preserve"><value>סה״כ: {0}, מופעל: {1}, מושבת על ידי WinTweaker: {2}, ניתן לשינוי: {3}, קריאה בלבד: {4}</value></data>
+  <data name="Msg_StartupDisabledFormat" xml:space="preserve"><value>פעולה אחרונה: הושבתו {0}, דולגו {1} לא רלוונטיים, נכשלו {2}.</value></data>
+  <data name="Msg_StartupRestoredFormat" xml:space="preserve"><value>פעולה אחרונה: שוחזרו {0}, דולגו {1} לא מושבתים, נכשלו {2}.</value></data>
+  <data name="Msg_StartupRefreshFailedAfterDisable" xml:space="preserve"><value>פעולה אחרונה: רענון נכשל לאחר השבתה.</value></data>
+  <data name="Msg_StartupRefreshFailedAfterRestore" xml:space="preserve"><value>פעולה אחרונה: רענון נכשל לאחר שחזור.</value></data>
+  <data name="Msg_BackgroundLastActionRefreshedFormat" xml:space="preserve"><value>פעולה אחרונה: תהליכים רועננו ב-{0}</value></data>
+  <data name="Msg_BackgroundLastActionEndedFormat" xml:space="preserve"><value>פעולה אחרונה: הסתיימו {0}, דולגו מוגנים {1}, נכשלו {2}.</value></data>
+  <data name="Msg_BackgroundLastActionAllProtected" xml:space="preserve"><value>פעולה אחרונה: כל התהליכים הנבחרים מוגנים ולא ניתן לסיימם.</value></data>
+  <data name="Msg_ConfirmEndProcesses_Title" xml:space="preserve"><value>אישור סיום תהליכים</value></data>
+  <data name="Msg_ConfirmEndProcesses_Content" xml:space="preserve"><value>WinTweaker ינסה לסיים {0} תהליכים אופציונליים/משתמש.\n\nתהליכי Windows, אבטחה ודמויי מנהלים תמיד מוגנים וידולגו.\n\nלהמשיך?</value></data>
+  <data name="Btn_EndProcesses" xml:space="preserve"><value>סיים תהליכים</value></data>
+  <data name="Btn_Cancel" xml:space="preserve"><value>ביטול</value></data>
+  <data name="Msg_LastActionRefreshFailed" xml:space="preserve"><value>פעולה אחרונה: הרענון נכשל.</value></data>
+  <data name="Msg_BackgroundSummaryFormat" xml:space="preserve"><value>סה״כ: {0}, בטוח לסיום: {1}, מוגן: {2}, בדוק: {3}, נבחר: {4}</value></data>
+  <data name="Msg_StartupItemsScanning" xml:space="preserve"><value>סה״כ פריטי הפעלה: סורק...</value></data>
+  <data name="Msg_StartupItemsScanFailed" xml:space="preserve"><value>פריטי הפעלה: הסריקה נכשלה.</value></data>
+  <data name="Msg_StartupLastScanError" xml:space="preserve"><value>סריקת הפעלה אחרונה: שגיאה.</value></data>
+  <data name="Msg_TotalStartupItemsFormat" xml:space="preserve"><value>סה״כ פריטי הפעלה: {0}</value></data>
+  <data name="Msg_SafeOptionalCountFormat" xml:space="preserve"><value>בטוח / אופציונלי: {0}</value></data>
+  <data name="Msg_KeepEnabledCountFormat" xml:space="preserve"><value>השאר מופעל: {0}</value></data>
+  <data name="Msg_ReadOnlyCountFormat" xml:space="preserve"><value>קריאה בלבד: {0}</value></data>
+  <data name="Msg_LastStartupScanFormat" xml:space="preserve"><value>סריקת הפעלה אחרונה: {0}</value></data>
+  <data name="Gauge_Placeholder" xml:space="preserve"><value>--%</value></data>
+  <data name="Unit_Celsius" xml:space="preserve"><value>°C</value></data>
+  <data name="Unit_MHz" xml:space="preserve"><value>מגה הרץ</value></data>
+  <data name="Unit_RPM" xml:space="preserve"><value>סל"ד</value></data>
+  <data name="Unit_Percent" xml:space="preserve"><value>%</value></data>
+  <data name="Stat_Min" xml:space="preserve"><value>מינ׳</value></data>
+  <data name="Stat_Max" xml:space="preserve"><value>מקס׳</value></data>
+  <data name="Stat_Avg" xml:space="preserve"><value>ממוצע</value></data>
+  <data name="Stat_Current" xml:space="preserve"><value>נוכחי</value></data>
+  <data name="Metric_Load" xml:space="preserve"><value>עומס</value></data>
+  <data name="Metric_Temperature" xml:space="preserve"><value>טמפרטורה</value></data>
+  <data name="Metric_ClockSpeed" xml:space="preserve"><value>מהירות שעון</value></data>
+  <data name="Metric_Clock" xml:space="preserve"><value>שעון</value></data>
+  <data name="Metric_FanSpeed" xml:space="preserve"><value>מהירות מאוורר</value></data>
+  <data name="Msg_DriveUsedPercentFormat" xml:space="preserve"><value>{0}  {1}% בשימוש</value></data>
+  <data name="Msg_DriveUsedTotalFormat" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Msg_TpmPresent" xml:space="preserve"><value>קיים</value></data>
+  <data name="Msg_TpmPresentVersion" xml:space="preserve"><value>קיים (גרסה {0})</value></data>
+  <data name="Msg_TpmNotPresent" xml:space="preserve"><value>לא קיים</value></data>
+  <data name="Msg_SecureBootEnabled" xml:space="preserve"><value>מופעל</value></data>
+  <data name="Msg_SecureBootDisabled" xml:space="preserve"><value>מבוטל</value></data>
+  <data name="Msg_Uefi" xml:space="preserve"><value>UEFI</value></data>
+  <data name="Msg_LegacyBios" xml:space="preserve"><value>BIOS ישן</value></data>
+  <data name="Status_Unknown" xml:space="preserve"><value>לא ידוע</value></data>
+  <data name="Msg_CoresLogicalPhysicalFormat" xml:space="preserve"><value>{0} לוגי, {1} פיזי</value></data>
+  <data name="Msg_CoresLogicalFormat" xml:space="preserve"><value>{0} לוגי</value></data>
+  <data name="Msg_MetricValueFormat" xml:space="preserve"><value>{0}{1}</value></data>
+  <data name="Page_CPUDetails_Title" xml:space="preserve"><value>פרטי מעבד</value></data>
+  <data name="Page_CPUDetails_Subtitle" xml:space="preserve"><value>תצוגה חיה של עומס מעבד, טמפרטורה, שעון ומאוורר עם היסטוריה.</value></data>
+  <data name="Label_Model" xml:space="preserve"><value>דגם</value></data>
+  <data name="Label_CodeName" xml:space="preserve"><value>שם קוד</value></data>
+  <data name="Label_CurrentFrequency" xml:space="preserve"><value>תדירות נוכחית</value></data>
+  <data name="Label_StockFrequency" xml:space="preserve"><value>תדירות בסיס</value></data>
+  <data name="Label_Power" xml:space="preserve"><value>הספק</value></data>
+  <data name="Label_TDP" xml:space="preserve"><value>TDP</value></data>
+  <data name="Label_Socket" xml:space="preserve"><value>מתקן</value></data>
+  <data name="Msg_StatsCurrentMinMaxAvgFormat" xml:space="preserve"><value>נוכחי: {0}  מינ׳: {1}  מקס׳: {2}  ממוצע: {3}</value></data>
+  <data name="Msg_StatsPlaceholder" xml:space="preserve"><value>נוכחי: --  מינ׳: --  מקס׳: --  ממוצע: --</value></data>
+  <data name="Page_GPUDetails_Title" xml:space="preserve"><value>פרטי כרטיס מסך</value></data>
+  <data name="Page_GPUDetails_Subtitle" xml:space="preserve"><value>תצוגה חיה של עומס כרטיס, טמפרטורה, שעון ומאוורר.</value></data>
+  <data name="Label_GPU" xml:space="preserve"><value>כרטיס מסך</value></data>
+  <data name="Label_Vendor" xml:space="preserve"><value>יצרן</value></data>
+  <data name="Label_CurrentClock" xml:space="preserve"><value>שעון נוכחי</value></data>
+  <data name="Label_VramUsage" xml:space="preserve"><value>שימוש VRAM</value></data>
+  <data name="Label_GpuLoad" xml:space="preserve"><value>עומס כרטיס</value></data>
+  <data name="Label_FanSpeed" xml:space="preserve"><value>מהירות מאוורר</value></data>
+  <data name="Msg_MinFormat" xml:space="preserve"><value>מינ׳: {0}</value></data>
+  <data name="Msg_MaxFormat" xml:space="preserve"><value>מקס׳: {0}</value></data>
+  <data name="Msg_AvgFormat" xml:space="preserve"><value>ממוצע: {0}</value></data>
+  <data name="Msg_MinPlaceholder" xml:space="preserve"><value>מינ׳: -</value></data>
+  <data name="Msg_MaxPlaceholder" xml:space="preserve"><value>מקס׳: -</value></data>
+  <data name="Msg_AvgPlaceholder" xml:space="preserve"><value>ממוצע: -</value></data>
+  <data name="Page_RamDetails_Title" xml:space="preserve"><value>פרטי זיכרון</value></data>
+  <data name="Page_RamDetails_Subtitle" xml:space="preserve"><value>תצוגה חיה של עומס זיכרון וקיבולת עם היסטוריה.</value></data>
+  <data name="Label_Capacity" xml:space="preserve"><value>קיבולת</value></data>
+  <data name="Label_Type" xml:space="preserve"><value>סוג</value></data>
+  <data name="Label_DefaultClock" xml:space="preserve"><value>שעון ברירת מחדל</value></data>
+  <data name="Label_CurrentClockRam" xml:space="preserve"><value>שעון נוכחי</value></data>
+  <data name="Label_Timings" xml:space="preserve"><value>תזמונים</value></data>
+  <data name="Label_SlotsUsedTotal" xml:space="preserve"><value>משבצות בשימוש / סה״כ</value></data>
+  <data name="Label_MemoryComposition" xml:space="preserve"><value>הרכב זיכרון</value></data>
+  <data name="Label_Used" xml:space="preserve"><value>בשימוש</value></data>
+  <data name="Label_Available" xml:space="preserve"><value>זמין</value></data>
+  <data name="Status_NotAvailable" xml:space="preserve"><value>לא זמין</value></data>
+  <data name="Status_NotAvailable_Wmi" xml:space="preserve"><value>לא נחשף דרך WMI במכשיר זה</value></data>
+  <data name="Status_PermissionRequired" xml:space="preserve"><value>נדרשת הרשאת גישה</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>הקריאה נכשלה</value></data>
+  <data name="Msg_MemoryDetails_PartialData" xml:space="preserve"><value>חלק מפרטי החומרה אולי לא זמינים במכשיר זה.</value></data>
+  <data name="Msg_DataLoadFailed" xml:space="preserve"><value>טעינת הנתונים נכשלה. בדוק יומנים.</value></data>
+  <data name="Label_RamLoad" xml:space="preserve"><value>עומס זיכרון</value></data>
+  <data name="Page_NetworkDetails_Title" xml:space="preserve"><value>פרטי רשת</value></data>
+  <data name="Page_NetworkDetails_Subtitle" xml:space="preserve"><value>תצוגה חיה של תעבורת רשת, מהירויות וחיבורים.</value></data>
+  <data name="Label_Adapter" xml:space="preserve"><value>מתאם</value></data>
+  <data name="Label_IP" xml:space="preserve"><value>IP</value></data>
+  <data name="Label_Connection" xml:space="preserve"><value>חיבור</value></data>
+  <data name="Label_Download" xml:space="preserve"><value>הורדה</value></data>
+  <data name="Label_Upload" xml:space="preserve"><value>העלאה</value></data>
+  <data name="Label_Peak" xml:space="preserve"><value>שיא</value></data>
+  <data name="Label_TopApp" xml:space="preserve"><value>אפליקציה מובילה</value></data>
+  <data name="Label_NetworkTraffic" xml:space="preserve"><value>תעבורת רשת</value></data>
+  <data name="Axis_Max" xml:space="preserve"><value>מקס׳</value></data>
+  <data name="Axis_Mid" xml:space="preserve"><value>אמצע</value></data>
+  <data name="Axis_Min" xml:space="preserve"><value>0</value></data>
+  <data name="Page_StorageDetails_Title" xml:space="preserve"><value>פרטי אחסון</value></data>
+  <data name="Page_StorageDetails_Subtitle" xml:space="preserve"><value>סקירת כוננים, קיבולת ושימוש.</value></data>
+  <data name="Nav_ToolsHub" xml:space="preserve"><value>כלים מקצועיים</value></data>
+  <data name="Page_ToolsHub_Title" xml:space="preserve"><value>כלים מקצועיים</value></data>
+  <data name="Page_ToolsHub_Subtitle" xml:space="preserve"><value>התקנה והפעלה של כלים חיצוניים: System Informer, BCUninstaller, BleachBit. היומנים ב־%LocalAppData%\WinTweaker\Logs\Tools.</value></data>
+  <data name="Tool_SystemInformer_Name" xml:space="preserve"><value>System Informer</value></data>
+  <data name="Tool_SystemInformer_Desc" xml:space="preserve"><value>יורש Process Hacker: צפייה בתהליכים, ניטור מערכת ותמיכת ניפוי.</value></data>
+  <data name="Tool_SystemInformer_Tips" xml:space="preserve"><value>השתמש בטאב שירותים לניהול שירותי Windows. הרץ כמנהל לפונקציונליות מלאה.</value></data>
+  <data name="Tool_BCUninstaller_Name" xml:space="preserve"><value>Bulk Crap Uninstaller</value></data>
+  <data name="Tool_BCUninstaller_Desc" xml:space="preserve"><value>הסרת אפליקציות בהמונים, ניקוי שאריות וניהול תוכנות מותקנות.</value></data>
+  <data name="Tool_BCUninstaller_Tips" xml:space="preserve"><value>סרוק שאריות אחרי הסרה כדי לשחרר מקום. ייצא את רשימת האפליקציות לגיבוי.</value></data>
+  <data name="Tool_BleachBit_Name" xml:space="preserve"><value>BleachBit</value></data>
+  <data name="Tool_BleachBit_Desc" xml:space="preserve"><value>שחרור מקום בדיסק והגנה על פרטיות באמצעות ניקוי מטמונים, יומנים וקבצים זמניים.</value></data>
+  <data name="Tool_BleachBit_Tips" xml:space="preserve"><value>תצוגה מקדימה לפני ניקוי. השתמש בממחה למחיקה מאובטחת של קבצים.</value></data>
+  <data name="Status_Installed" xml:space="preserve"><value>מותקן</value></data>
+  <data name="Status_NotInstalled" xml:space="preserve"><value>לא מותקן</value></data>
+  <data name="Btn_Install" xml:space="preserve"><value>התקן</value></data>
+  <data name="Btn_Update" xml:space="preserve"><value>עדכן</value></data>
+  <data name="Btn_OpenLogs" xml:space="preserve"><value>פתח תיקיית יומנים</value></data>
+  <data name="Msg_NoLogsYet" xml:space="preserve"><value>אין יומנים עדיין. התקן או הפעל כלי כדי ליצור יומנים כאן.</value></data>
+  <data name="Tool_Risk_Safe" xml:space="preserve"><value>(בטוח)</value></data>
+  <data name="Tool_Risk_Advanced" xml:space="preserve"><value>(מתקדם)</value></data>
+  <data name="Tool_VersionFormat" xml:space="preserve"><value>גרסה: {0}</value></data>
+  <data name="Tool_WinUtil_Name" xml:space="preserve"><value>WinUtil</value></data>
+  <data name="Tool_WinUtil_Desc" xml:space="preserve"><value>כלי Windows מבוסס PowerShell: טוויקים, דיבלואט והתקנת אפליקציות. השתמש בזהירות.</value></data>
+  <data name="Tool_WinUtil_Tips" xml:space="preserve"><value>קרא את התיעוד לפני החלת טוויקים מסוכנים. WinTweaker מפנה לכאן לפעולות מתקדמות.</value></data>
+  <data name="Tool_Autoruns_Name" xml:space="preserve"><value>Sysinternals Autoruns</value></data>
+  <data name="Tool_Autoruns_Desc" xml:space="preserve"><value>מציג את כל מיקומי ההפעלה האוטומטית: מפתחות Run, שירותים, דרייברים, משימות מתוזמנות ועוד.</value></data>
+  <data name="Tool_Autoruns_Tips" xml:space="preserve"><value>השבת רק רשומות שאתה מבין. השתמש בהסתרת רשומות חתומות של Microsoft להתמקד בצד שלישי.</value></data>
+  <data name="Btn_WhyExternalTool" xml:space="preserve"><value>למה כלים חיצוניים?</value></data>
+  <data name="Page_WhyExternal_Title" xml:space="preserve"><value>למה להשתמש בכלים חיצוניים?</value></data>
+  <data name="Page_WhyExternal_Subtitle" xml:space="preserve"><value>WinTweaker נשאר בטוח ומונחה. לתכונות מתקדמות נפנה אותך לכלים מהימנים.</value></data>
+  <data name="Page_WhyExternal_Body1" xml:space="preserve"><value>WinTweaker מתמקד בפעולות בטוחות ומונחות בלחיצה אחת. אנחנו לא מיישמים רשימות תהליכים עמוקות, הסרה עם שאריות, או ניקוי מערכתי בתוך האפליקציה. זה שומר על האפליקציה פשוטה ופחות מסוכנת.</value></data>
+  <data name="Page_WhyExternal_Body2" xml:space="preserve"><value>למשימות מתקדמות אנו ממליצים על כלים ייעודיים שמתעדכנים לעתים קרובות. אפשר להתקין ולפתוח אותם מדף הכלים המקצועיים. להלן לאן נפנה:</value></data>
+  <data name="Page_WhyExternal_Redirect_Processes" xml:space="preserve"><value>• תהליכים/שירותים/דרייברים: WinTweaker לא מציג רשימות פנימיות עמוקות ← השתמש ב-System Informer.</value></data>
+  <data name="Page_WhyExternal_Redirect_Uninstall" xml:space="preserve"><value>• הסרה עמוקה ושאריות ← השתמש ב-BCUninstaller.</value></data>
+  <data name="Page_WhyExternal_Redirect_Cleaning" xml:space="preserve"><value>• ניקוי רב-אפליקציות (מטמון, יומנים, זמני) ← השתמש ב-BleachBit.</value></data>
+  <data name="Page_WhyExternal_Redirect_Startup" xml:space="preserve"><value>• כל מיקומי ההפעלה (Run, שירותים, דרייברים וכו') ← השתמש ב-Sysinternals Autoruns.</value></data>
+  <data name="Page_WhyExternal_Redirect_Debloat" xml:space="preserve"><value>• דיבלואט אגרסיבי או טוויקים מסוכנים ← השתמש ב-WinUtil עם אזהרה ברורה ואישור כפול.</value></data>
+  <data name="Btn_OpenWebsite" xml:space="preserve"><value>פתח אתר</value></data>
+  <data name="Btn_SelectLaunchFile" xml:space="preserve"><value>בחר קובץ הפעלה…</value></data>
+  <data name="Btn_Hide" xml:space="preserve"><value>הסתר</value></data>
+  <data name="Btn_StopTracking" xml:space="preserve"><value>הפסק מעקב</value></data>
+  <data name="Btn_ReturnToTools" xml:space="preserve"><value>חזרה לכלים</value></data>
+  <data name="Btn_Refresh" xml:space="preserve"><value>רענן</value></data>
+  <data name="Btn_Close" xml:space="preserve"><value>סגור</value></data>
+  <data name="Msg_InstallStarted" xml:space="preserve"><value>מתקין…</value></data>
+  <data name="Msg_InstallProgress" xml:space="preserve"><value>מתקין…</value></data>
+  <data name="Msg_InstallSucceeded" xml:space="preserve"><value>ההתקנה הושלמה בהצלחה.</value></data>
+  <data name="Msg_InstallFailed" xml:space="preserve"><value>ההתקנה נכשלה.</value></data>
+  <data name="Msg_ToolRunning" xml:space="preserve"><value>הכלי פועל כעת: {0}</value></data>
+  <data name="Msg_ToolExited" xml:space="preserve"><value>{0} נסגר.</value></data>
+  <data name="Msg_ToolExitedToastTitle" xml:space="preserve"><value>הכלי נסגר</value></data>
+  <data name="Msg_ToolLaunchFailed" xml:space="preserve"><value>לא ניתן להפעיל את הכלי</value></data>
+  <data name="Msg_ToolLaunchFailed_Detail" xml:space="preserve"><value>ייתכן שהכלי לא מותקן או שהקובץ ההפעלה לא נמצא.</value></data>
+  <data name="Setting_AutoReturnAfterToolExit" xml:space="preserve"><value>חזרה אוטומטית אחרי סגירת כלי</value></data>
+  <data name="Setting_AutoReturnAfterToolExit_Desc" xml:space="preserve"><value>כשכלי שהופעל מכאן נסגר, חזור לדף זה ורענן סטטוס.</value></data>
+  <data name="Card_ProcessServiceSystemInformer" xml:space="preserve"><value>תהליכים ושירותים (System Informer)</value></data>
+  <data name="Card_ProcessServiceSystemInformer_Desc" xml:space="preserve"><value>תצוגה מתקדמת של תהליכים ושירותים זמינה דרך System Informer. התקן או פתח מהכלים המקצועיים.</value></data>
+  <data name="Btn_OpenProcessServiceHelper" xml:space="preserve"><value>פתח תהליכים ושירותים</value></data>
+  <data name="Page_ProcessServiceHelper_Title" xml:space="preserve"><value>תהליכים ושירותים</value></data>
+  <data name="Page_ProcessServiceHelper_Subtitle" xml:space="preserve"><value>תצוגה מתקדמת זמינה דרך System Informer (כלים מקצועיים).</value></data>
+  <data name="Msg_ProcessServiceViaSystemInformer" xml:space="preserve"><value>WinTweaker לא משכפל ניהול תהליכים או שירותים מתקדם. השתמש ב־System Informer לעץ תהליכים, שירותים וניפוי.</value></data>
+  <data name="Btn_OpenSystemInformer" xml:space="preserve"><value>פתח System Informer</value></data>
+  <data name="Btn_OpenProfessionalTools" xml:space="preserve"><value>פתח כלים מקצועיים</value></data>
+  <data name="Msg_ProcessServiceReadyToOpen" xml:space="preserve"><value>System Informer מותקן. לחץ לפתיחה.</value></data>
+  <data name="Msg_ProcessServiceInstallFromTools" xml:space="preserve"><value>התקן את System Informer מהכלים המקצועיים ואז פתח מכאן.</value></data>
+  <data name="Card_DeepUninstallBCU" xml:space="preserve"><value>הסרה עמוקה ויתרות</value></data>
+  <data name="Card_DeepUninstallBCU_Desc" xml:space="preserve"><value>להסרה בהמונים, ניקוי יתרות וניהול אפליקציות מתקדם השתמש ב־BCUninstaller מהכלים המקצועיים.</value></data>
+  <data name="Msg_DeepCleanBleachBit" xml:space="preserve"><value>לניקוי רב־אפליקציות (מטמונים, יומנים, פרטיות) השתמש ב־BleachBit מהכלים המקצועיים.</value></data>
+  <data name="Card_StorageAnalyzer" xml:space="preserve"><value>מנתח אחסון</value></data>
+  <data name="Card_StorageAnalyzer_Desc" xml:space="preserve"><value>חפש תיקיות וקבצים לפי גודל. בחר כונן, סרוק ואז דפדף. הגדלים מתעדכנים ברקע. פתח בסייר או העתק נתיב מתפריט ההקשר.</value></data>
+  <data name="StorageAnalyzer_SelectDrive" xml:space="preserve"><value>בחר כונן</value></data>
+  <data name="Btn_Analyze" xml:space="preserve"><value>ניתוח</value></data>
+  <data name="Placeholder_SearchStorage" xml:space="preserve"><value>חיפוש תיקייה או קובץ...</value></data>
+  <data name="Btn_OpenInExplorer" xml:space="preserve"><value>פתח בסייר</value></data>
+  <data name="Btn_CopyPath" xml:space="preserve"><value>העתק נתיב</value></data>
+  <data name="Col_Name" xml:space="preserve"><value>שם</value></data>
+  <data name="Col_Type" xml:space="preserve"><value>סוג</value></data>
+  <data name="Col_PercentOfParent" xml:space="preserve"><value>% מההורה</value></data>
+  <data name="Col_Items" xml:space="preserve"><value>פריטים</value></data>
+  <data name="Col_Modified" xml:space="preserve"><value>שונה</value></data>
+  <data name="Type_Folder" xml:space="preserve"><value>תיקייה</value></data>
+  <data name="Type_File" xml:space="preserve"><value>קובץ</value></data>
+  <data name="StorageAnalyzer_TopLargest" xml:space="preserve"><value>הפריטים הגדולים ביותר</value></data>
+  <data name="Status_Calculating" xml:space="preserve"><value>מחשב…</value></data>
+  <data name="Status_AccessDenied" xml:space="preserve"><value>הגישה נדחתה</value></data>
+  <data name="Status_UnknownSize" xml:space="preserve"><value>גודל לא ידוע</value></data>
+  <data name="Status_Scanning" xml:space="preserve"><value>סורק…</value></data>
+  <data name="Option_IncludeHiddenSystem" xml:space="preserve"><value>כלול מוסתר ומערכת</value></data>
+  <data name="Option_SkipProtectedFolders" xml:space="preserve"><value>דלג על תיקיות מוגנות</value></data>
+  <data name="StorageAnalyzer_NoDriveSelected" xml:space="preserve"><value>בחר כונן ולחץ ניתוח.</value></data>
+  <data name="StorageAnalyzer_NoItems" xml:space="preserve"><value>אין פריטים בתיקייה זו.</value></data>
+  <data name="Menu_Open" xml:space="preserve"><value>פתח</value></data>
+</root>

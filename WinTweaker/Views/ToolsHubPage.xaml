@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="WinTweaker.Views.ToolsHubPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:markup="using:WinTweaker.Markup"
+    xmlns:controls="using:WinTweaker.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid Padding="0,24,0,24" MaxWidth="920" RowSpacing="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Spacing="4">
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <TextBlock
+                    Text="{markup:Loc Key=Page_ToolsHub_Title}"
+                    FontSize="28"
+                    FontWeight="SemiBold"
+                    VerticalAlignment="Center" />
+                <controls:InfoButton
+                    Title="{markup:Loc Key=Page_ToolsHub_Title}"
+                    Text="{markup:Loc Key=Info_Tools_Page}" />
+            </StackPanel>
+            <TextBlock
+                Text="{markup:Loc Key=Page_ToolsHub_Subtitle}"
+                TextWrapping="WrapWholeWords"
+                Opacity="0.85"
+                FontSize="13" />
+            <StackPanel Orientation="Horizontal" Spacing="12" Margin="0,12,0,0">
+                <Button x:Name="RefreshStatusButton" Content="{markup:Loc Key=Btn_Refresh}" Click="RefreshStatus_Click" />
+                <Button x:Name="WhyExternalButton" Content="{markup:Loc Key=Btn_WhyExternalTool}" Click="WhyExternal_Click" />
+                <ProgressRing x:Name="RefreshRing" IsActive="False" Width="20" Height="20" VerticalAlignment="Center" />
+            </StackPanel>
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Padding="0,0,16,0">
+            <StackPanel HorizontalAlignment="Stretch" Spacing="20">
+                <StackPanel x:Name="ToolsStack" Spacing="16" />
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <Button x:Name="OpenLogsButton" Content="{markup:Loc Key=Btn_OpenLogs}" Click="OpenLogs_Click" />
+                    <controls:InfoButton
+                        Title="{markup:Loc Key=Btn_OpenLogs}"
+                        Text="{markup:Loc Key=Info_Tools_Logs}" />
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

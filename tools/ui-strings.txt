@@ -1,0 +1,603 @@
+#App_Title
+WinTweaker
+WinTweaker
+#Nav_Home
+Home
+الرئيسية
+#Nav_Group_Improve
+Make it better
+حسّن جهازك
+#Nav_Speed
+Make it faster
+تسريع الجهاز
+#Nav_Privacy
+Ads and privacy
+الإعلانات والخصوصية
+#Nav_Look
+Look and files
+الشكل والملفات
+#Nav_Startup
+Apps that start with Windows
+برامج تبدأ مع التشغيل
+#Nav_Group_Clean
+Clean up
+تنظيف
+#Nav_FreeSpace
+Free up space
+تحرير مساحة
+#Nav_RemoveApps
+Remove apps
+إزالة تطبيقات
+#Nav_Group_Device
+This PC
+هذا الجهاز
+#Nav_Device
+About my PC
+معلومات جهازي
+#Nav_More
+More tools
+أدوات إضافية
+#Nav_Settings
+Settings
+الإعدادات
+#Btn_Yes
+Yes
+نعم
+#Btn_ApplyRecommended
+Turn on the recommended ones
+فعّل الموصى به
+#Help_ApplyRecommended
+Turns on only the improvements marked "Recommended". These are safe for everyone: they do not delete anything and do not break any program.\n\nBefore each change the app remembers how things were, so you can switch any of them off again and your PC goes back exactly as it was.
+يفعّل فقط التحسينات المكتوب عليها «موصى به». هذه آمنة للجميع: لا تحذف شيئاً ولا تعطّل أي برنامج.\n\nقبل كل تغيير يحفظ البرنامج الوضع السابق، فتستطيع إيقاف أي تحسين لاحقاً ويرجع جهازك تماماً كما كان.
+#Tw_State_On
+On
+مفعّل
+#Tw_State_Off
+Off
+متوقف
+#Tw_Badge_Recommended
+Recommended
+موصى به
+#Tw_Badge_Admin
+Needs administrator
+يحتاج صلاحية المسؤول
+#Tw_Help_ExplorerRestart
+You will see this change after the taskbar and folders restart (the app offers a button for that), or after you sign out and in again.
+يظهر هذا التغيير بعد إعادة تشغيل شريط المهام والمجلدات (البرنامج يعرض زراً لذلك)، أو بعد تسجيل الخروج والدخول.
+#Tw_Help_Admin
+This one changes a setting for the whole PC, so the app must be opened as administrator.
+هذا الخيار يغيّر إعداداً للجهاز كله، لذلك يجب فتح البرنامج بصلاحية المسؤول.
+#Tw_Help_TechLabel
+Technical name:
+الاسم التقني:
+#Tw_Failed_Title
+The change did not work
+لم ينجح التغيير
+#Tw_Failed_Text
+Windows did not accept this change, so nothing was changed. You can try again, or open the app as administrator.
+لم يقبل ويندوز هذا التغيير، ولم يتغيّر شيء في جهازك. حاول مرة أخرى أو افتح البرنامج بصلاحية المسؤول.
+#Admin_Needed_Title
+Administrator permission needed
+مطلوب صلاحية المسؤول
+#Admin_Needed_Text
+This option changes a setting for the whole PC. Windows only allows that when the app is opened as administrator.\n\nThe app can restart itself that way now. Windows will ask you to confirm.
+هذا الخيار يغيّر إعداداً للجهاز كله، وويندوز لا يسمح بذلك إلا إذا فُتح البرنامج بصلاحية المسؤول.\n\nيستطيع البرنامج إعادة تشغيل نفسه بهذه الصلاحية الآن، وسيطلب منك ويندوز التأكيد.
+#Admin_Restart_Button
+Restart as administrator
+إعادة التشغيل كمسؤول
+#Admin_Bar_Title
+Some options are locked
+بعض الخيارات مقفلة
+#Admin_Bar_Text
+A few options change settings for the whole PC and need administrator permission. Everything else works as is.
+بعض الخيارات تغيّر إعدادات الجهاز كله وتحتاج صلاحية المسؤول. باقي الخيارات تعمل كما هي.
+#Explorer_Bar_Title
+One more step
+خطوة أخيرة
+#Explorer_Bar_Text
+Some changes show up after the taskbar and folders restart. It takes a few seconds and your open programs stay open.
+بعض التغييرات تظهر بعد إعادة تشغيل شريط المهام والمجلدات. يستغرق ثوانٍ، وبرامجك المفتوحة تبقى كما هي.
+#Explorer_Bar_Button
+Restart them now
+أعد تشغيلها الآن
+#Page_Speed_Title
+Make it faster
+تسريع الجهاز
+#Page_Speed_Subtitle
+Switch off things that use your PC's power without helping you.
+أوقف الأشياء التي تستهلك قوة جهازك دون أن تفيدك.
+#Page_Speed_Help
+Each card is one improvement. Switch it on to apply it, switch it off to go back. Press the "?" on a card to read what it does in plain words.
+كل بطاقة هي تحسين واحد. فعّلها لتطبيقه، وأوقفها للرجوع. اضغط «؟» في أي بطاقة لتقرأ شرحها ببساطة.
+#Page_Privacy_Title
+Ads and privacy
+الإعلانات والخصوصية
+#Page_Privacy_Subtitle
+Stop the ads, tips and suggestions Windows shows you, and share less about how you use your PC.
+أوقف الإعلانات والنصائح والاقتراحات التي يعرضها ويندوز، وشارك معلومات أقل عن استخدامك.
+#Page_Privacy_Help
+Windows shows promoted apps and tips in many places and collects information about how you use it. Here you can switch those off one by one. Nothing here removes a feature you use.
+يعرض ويندوز تطبيقات دعائية ونصائح في أماكن كثيرة ويجمع معلومات عن استخدامك. هنا توقفها واحدة واحدة. لا شيء هنا يحذف ميزة تستخدمها.
+#Page_Look_Title
+Look and files
+الشكل والملفات
+#Page_Look_Subtitle
+Change how Windows, the taskbar and your folders look and behave.
+غيّر شكل ويندوز وشريط المهام والمجلدات وطريقة عملها.
+#Page_Look_Help
+These are matters of taste: nothing here is faster or slower. Try one, and switch it off again if you do not like it.
+هذه مسألة ذوق: لا شيء هنا أسرع أو أبطأ. جرّب، وإن لم يعجبك أوقفه.
+#Page_Tweaks_UndoHelp
+Changed your mind? Switch the card off and the setting goes back exactly as it was before.
+غيّرت رأيك؟ أوقف البطاقة ويرجع الإعداد تماماً كما كان.
+#Page_Tweaks_Count
+{0} of {1} switched on
+{0} من {1} مفعّلة
+#Page_Tweaks_AllRecommendedOn
+All recommended improvements here are on.
+كل التحسينات الموصى بها هنا مفعّلة.
+#Page_Tweaks_RecommendedPending
+{0} recommended improvement(s) are still off.
+{0} من التحسينات الموصى بها ما زالت متوقفة.
+#Home_Title
+Welcome
+أهلاً بك
+#Home_Subtitle
+Make your PC faster, cleaner and quieter. Every option is explained in plain words, and everything can be undone.
+اجعل جهازك أسرع وأنظف وأهدأ. كل خيار مشروح ببساطة، وكل شيء يمكن التراجع عنه.
+#Home_ApplyAll
+Improve my PC in one click
+حسّن جهازي بضغطة واحدة
+#Home_UndoAll
+Undo what I just applied
+تراجع عمّا طبّقته الآن
+#Home_Score_Done
+Your PC has all the recommended improvements
+جهازك فيه كل التحسينات الموصى بها
+#Home_Score_Good
+Your PC is in good shape
+جهازك بحالة جيدة
+#Home_Score_Low
+Your PC can be improved
+يمكن تحسين جهازك
+#Home_Score_Desc
+{0} of {1} recommended improvements are on.
+{0} من {1} تحسيناً موصى به مفعّلة.
+#Home_Score_RestNeedAdmin
+The rest need administrator permission.
+الباقي يحتاج صلاحية المسؤول.
+#Home_ApplyAll_ConfirmText
+This will switch on the following safe improvements:
+سيتم تفعيل التحسينات الآمنة التالية:
+#Home_ApplyAll_ConfirmUndo
+Nothing is deleted. You can undo all of it at any time.
+لن يُحذف شيء، ويمكنك التراجع عن كل ذلك في أي وقت.
+#Home_ApplyAll_ConfirmButton
+Apply
+طبّق
+#Home_Live_Title
+What your PC is doing now
+ماذا يفعل جهازك الآن
+#Home_Live_Help
+Three numbers that tell you how busy your PC is:\n\n• Processor: the "brain". A high number means it is working hard.\n• Memory: the space open programs use. When it is nearly full, the PC gets slow.\n• Disk: where your files live. Keep some of it free.\n\nPress a box for more detail.
+ثلاثة أرقام تخبرك كم جهازك مشغول:\n\n• المعالج: «عقل» الجهاز. الرقم العالي يعني أنه يعمل بجهد.\n• الذاكرة: المكان الذي تستخدمه البرامج المفتوحة. إذا قاربت الامتلاء يصبح الجهاز بطيئاً.\n• القرص: مكان حفظ ملفاتك. اترك جزءاً منه فارغاً.\n\nاضغط على أي مربع لتفاصيل أكثر.
+#Home_Cpu_Label
+Processor
+المعالج
+#Home_Ram_Label
+Memory
+الذاكرة
+#Home_Disk_Label
+Disk
+القرص
+#Home_Cpu_Caption
+Reading…
+جارٍ القراءة…
+#Home_Ram_Caption
+Reading…
+جارٍ القراءة…
+#Home_Disk_Caption
+Reading…
+جارٍ القراءة…
+#Home_Cpu_Calm
+Relaxed
+مرتاح
+#Home_Cpu_Busy
+Working
+يعمل
+#Home_Cpu_Max
+Working very hard
+يعمل بأقصى جهد
+#Home_Cpu_Temp
+{0}°C
+{0}° مئوية
+#Home_Ram_Detail
+{0} of {1} GB in use
+{0} من {1} غيغابايت مستخدمة
+#Home_Ram_Ok
+Enough room
+المساحة كافية
+#Home_Ram_Full
+Almost full: close programs you are not using
+شبه ممتلئة: أغلق البرامج التي لا تستخدمها
+#Home_Disk_Free
+{0} GB free
+{0} غيغا فارغة
+#Home_Disk_Detail
+Out of {0} GB
+من أصل {0} غيغابايت
+#Home_Disk_Ok
+Enough room
+المساحة كافية
+#Home_Disk_Full
+Almost full: free up some space
+شبه ممتلئ: حرّر بعض المساحة
+#Home_Actions_Title
+What would you like to do?
+ماذا تريد أن تفعل؟
+#Card_Speed_Desc
+Switch off effects and background features that slow things down.
+أوقف التأثيرات والميزات الخفية التي تبطّئ الجهاز.
+#Card_Privacy_Desc
+Stop ads, tips and suggestions, and share less with Microsoft.
+أوقف الإعلانات والنصائح والاقتراحات، وشارك أقل مع مايكروسوفت.
+#Card_Startup_Desc
+Choose which programs open by themselves when you turn the PC on.
+اختر البرامج التي تفتح لوحدها عند تشغيل الجهاز.
+#Card_FreeSpace_Desc
+Delete leftover files that are no longer needed.
+احذف الملفات المتروكة التي لم تعد لها حاجة.
+#Card_RemoveApps_Desc
+Remove apps that came with Windows and you never use.
+أزل التطبيقات التي جاءت مع ويندوز ولا تستخدمها.
+#Card_Look_Desc
+Dark mode, taskbar, folders and the right-click menu.
+الوضع الداكن، شريط المهام، المجلدات وقائمة الزر الأيمن.
+#Home_Safety_Text
+Safe by design: before any change, the app remembers how things were so you can go back.
+آمن بطبيعته: قبل أي تغيير يحفظ البرنامج الوضع السابق لتتمكن من الرجوع.
+#Home_Safety_Title
+How does the app keep my PC safe?
+كيف يحافظ البرنامج على جهازي؟
+#Home_Safety_Help
+1. Before changing a setting, the app saves its old value. Switching the option off puts the old value back.\n\n2. Before changes that affect the whole PC, the app also asks Windows to create a "restore point": a snapshot of Windows settings that Windows itself can return to (when the app runs as administrator and System Restore is switched on).\n\n3. Every change is written to a history you can read under More tools.
+١. قبل تغيير أي إعداد يحفظ البرنامج قيمته القديمة. إيقاف الخيار يعيد القيمة القديمة.\n\n٢. قبل التغييرات التي تمسّ الجهاز كله، يطلب البرنامج من ويندوز إنشاء «نقطة استعادة»: نسخة من إعدادات ويندوز يستطيع ويندوز نفسه الرجوع إليها (عندما يعمل البرنامج كمسؤول وتكون «استعادة النظام» مفعّلة).\n\n٣. كل تغيير يُسجَّل في سجلّ تستطيع قراءته من «أدوات إضافية».
+#More_Title
+More tools
+أدوات إضافية
+#More_Subtitle
+Things you need less often. Each one explains itself.
+أشياء تحتاجها أقل. كل واحدة تشرح نفسها.
+#More_Help
+The main menu holds what most people need. Here are the extra tools for when you want to go further.
+القائمة الرئيسية فيها ما يحتاجه معظم الناس. وهنا الأدوات الإضافية لمن يريد أكثر.
+#More_Power_Title
+Power mode
+وضع الطاقة
+#More_Power_Desc
+Choose between saving battery and getting the most speed.
+اختر بين توفير البطارية والحصول على أقصى سرعة.
+#More_Storage_Title
+What is filling my disk?
+ما الذي يملأ القرص؟
+#More_Storage_Desc
+See which folders take the most space.
+اعرف أي المجلدات تأخذ أكبر مساحة.
+#More_Tools_Title
+Expert tools
+أدوات الخبراء
+#More_Tools_Desc
+Well-known free programs for deeper checks. For experienced users.
+برامج مجانية معروفة لفحص أعمق. للمستخدمين ذوي الخبرة.
+#More_Overclock_Title
+Graphics card and processor tools
+أدوات كرت الشاشة والمعالج
+#More_Overclock_Desc
+Open the official tool from your hardware maker.
+افتح الأداة الرسمية من الشركة المصنّعة لقطع جهازك.
+#More_History_Title
+History and undo
+السجل والتراجع
+#More_History_Desc
+See everything the app changed, and export or reset its settings.
+شاهد كل ما غيّره البرنامج، وصدّر إعداداته أو أعدها للأصل.
+#RP_NeedsAdmin
+A restore point can only be created when the app is opened as administrator.
+لا يمكن إنشاء نقطة استعادة إلا إذا فُتح البرنامج بصلاحية المسؤول.
+#RP_Unavailable
+Windows could not create a restore point. "System Restore" is probably switched off on this PC. You can switch it on in Windows: search for "Create a restore point".
+لم يستطع ويندوز إنشاء نقطة استعادة. غالباً «استعادة النظام» متوقفة على هذا الجهاز. تستطيع تفعيلها من ويندوز: ابحث عن «إنشاء نقطة استعادة».
+#Tw_NoAnimations_Title
+Switch off moving effects
+إيقاف الحركات والتأثيرات
+#Tw_NoAnimations_Desc
+Windows and menus open instantly instead of sliding and fading.
+النوافذ والقوائم تفتح فوراً بدل أن تنزلق وتتلاشى.
+#Tw_NoAnimations_Help
+Windows normally plays a short animation whenever something opens or closes. Switching this on removes them, so everything feels snappier, especially on an older PC.\n\nSafe: it only changes how things look.
+يعرض ويندوز عادةً حركة قصيرة عند فتح أو إغلاق أي شيء. تفعيل هذا الخيار يلغيها فيصبح كل شيء أسرع استجابة، خصوصاً على الأجهزة القديمة.\n\nآمن: يغيّر الشكل فقط.
+#Tw_NoTransparency_Title
+Switch off see-through effects
+إيقاف تأثير الشفافية
+#Tw_NoTransparency_Desc
+The taskbar and menus become solid instead of glass-like.
+شريط المهام والقوائم تصبح بلون ثابت بدل الشكل الزجاجي.
+#Tw_NoTransparency_Help
+The glass effect makes the graphics card do a little extra work. Switching it off helps slower PCs and saves a bit of battery.\n\nSafe: it only changes how things look.
+التأثير الزجاجي يجعل كرت الشاشة يعمل أكثر قليلاً. إيقافه يفيد الأجهزة الضعيفة ويوفّر قليلاً من البطارية.\n\nآمن: يغيّر الشكل فقط.
+#Tw_FasterMenus_Title
+Open menus faster
+فتح القوائم أسرع
+#Tw_FasterMenus_Desc
+Menus appear right away when you point at them.
+القوائم تظهر فوراً عند الوقوف عليها بالماوس.
+#Tw_FasterMenus_Help
+Windows waits a moment before opening a submenu. This shortens the wait, so menus feel quicker.\n\nSafe. You may need to sign out and in to notice it.
+ينتظر ويندوز لحظة قبل فتح القوائم الفرعية. هذا الخيار يقصّر الانتظار فتبدو القوائم أسرع.\n\nآمن. قد تحتاج لتسجيل الخروج والدخول لتلاحظه.
+#Tw_NoGameRecording_Title
+Stop recording games in the background
+إيقاف تسجيل الألعاب في الخلفية
+#Tw_NoGameRecording_Desc
+Windows stops quietly recording your screen while you play.
+يتوقف ويندوز عن تسجيل شاشتك بصمت أثناء اللعب.
+#Tw_NoGameRecording_Help
+Windows can keep recording your game so you can save the last moments. That costs speed while playing. Switch this on if you do not use that feature.\n\nSafe: you can still take screenshots.
+يستطيع ويندوز تسجيل لعبتك باستمرار لتحفظ آخر اللحظات، وهذا يأخذ من سرعة اللعب. فعّل هذا الخيار إن كنت لا تستخدم تلك الميزة.\n\nآمن: تستطيع أخذ لقطات الشاشة كالعادة.
+#Tw_NoUpdateSharing_Title
+Do not send Windows updates to other people
+عدم إرسال تحديثات ويندوز للآخرين
+#Tw_NoUpdateSharing_Desc
+Your internet is no longer used to upload updates to strangers' PCs.
+لا يُستخدم الإنترنت عندك لرفع التحديثات لأجهزة الغرباء.
+#Tw_NoUpdateSharing_Help
+After your PC downloads an update, Windows may upload parts of it to other PCs on the internet, using your connection. This stops that. Your own updates still arrive normally from Microsoft.\n\nSafe.
+بعد أن ينزّل جهازك تحديثاً، قد يرفع ويندوز أجزاء منه لأجهزة أخرى على الإنترنت مستخدماً اتصالك. هذا الخيار يوقف ذلك. تحديثاتك أنت تصلك من مايكروسوفت كالعادة.\n\nآمن.
+#Tw_NoHibernate_Title
+Free several gigabytes by switching off hibernation
+تحرير عدة غيغابايت بإيقاف «السبات»
+#Tw_NoHibernate_Desc
+Removes a large hidden file. Not a good idea on a laptop.
+يحذف ملفاً مخفياً كبيراً. غير مناسب للحاسوب المحمول.
+#Tw_NoHibernate_Help
+Hibernation saves everything that is open to a big hidden file so the PC can switch off fully and continue later. That file is as large as much of your memory.\n\nSwitching this on deletes the file and frees the space. The price: "Hibernate" disappears from the power menu and the PC starts a little slower. Sleep still works.\n\nOn a laptop, leave this off.
+«السبات» يحفظ كل ما هو مفتوح في ملف مخفي كبير ليُطفأ الجهاز تماماً ثم يكمل لاحقاً. حجم الملف يقارب جزءاً كبيراً من الذاكرة.\n\nتفعيل هذا الخيار يحذف الملف ويحرّر المساحة. الثمن: يختفي خيار «السبات» من قائمة الطاقة ويصبح بدء التشغيل أبطأ قليلاً. وضع «السكون» يبقى يعمل.\n\nعلى الحاسوب المحمول اتركه متوقفاً.
+#Tw_NoStartAds_Title
+No ads in the Start menu
+بدون إعلانات في قائمة «ابدأ»
+#Tw_NoStartAds_Desc
+Hides suggested and promoted apps in Start.
+يخفي التطبيقات المقترحة والدعائية في قائمة «ابدأ».
+#Tw_NoStartAds_Help
+Windows shows apps it wants you to install in the Start menu. This hides them. Your own apps and files stay where they are.\n\nSafe.
+يعرض ويندوز في قائمة «ابدأ» تطبيقات يريدك أن تثبّتها. هذا الخيار يخفيها. تطبيقاتك وملفاتك تبقى في مكانها.\n\nآمن.
+#Tw_NoSilentApps_Title
+Do not install apps without asking me
+عدم تثبيت تطبيقات بدون إذني
+#Tw_NoSilentApps_Desc
+Stops Windows from adding promoted apps and games by itself.
+يمنع ويندوز من إضافة تطبيقات وألعاب دعائية لوحده.
+#Tw_NoSilentApps_Help
+Windows sometimes installs sponsored apps and games on its own. This stops it. Apps you choose to install yourself are not affected.\n\nSafe.
+يثبّت ويندوز أحياناً تطبيقات وألعاباً دعائية من تلقاء نفسه. هذا الخيار يوقف ذلك. التطبيقات التي تثبّتها أنت لا تتأثر.\n\nآمن.
+#Tw_NoTips_Title
+No pop-up tips from Windows
+بدون نصائح منبثقة من ويندوز
+#Tw_NoTips_Desc
+Stops the "did you know" tips and suggestions.
+يوقف نصائح «هل تعلم» والاقتراحات.
+#Tw_NoTips_Help
+Windows pops up tips and suggestions, often to promote Microsoft services. This stops them. Real warnings, like security alerts, still appear.\n\nSafe.
+يعرض ويندوز نصائح واقتراحات منبثقة، غالباً للترويج لخدمات مايكروسوفت. هذا الخيار يوقفها. التنبيهات المهمة، مثل تنبيهات الأمان، تبقى تظهر.\n\nآمن.
+#Tw_NoSettingsAds_Title
+No suggestions in Settings
+بدون اقتراحات في «الإعدادات»
+#Tw_NoSettingsAds_Desc
+Removes promoted content from the Windows Settings app.
+يزيل المحتوى الدعائي من تطبيق إعدادات ويندوز.
+#Tw_NoSettingsAds_Help
+The Settings app shows suggestions for Microsoft products. This hides them. All real settings stay.\n\nSafe.
+يعرض تطبيق «الإعدادات» اقتراحات لمنتجات مايكروسوفت. هذا الخيار يخفيها. كل الإعدادات الحقيقية تبقى.\n\nآمن.
+#Tw_NoLockScreenTips_Title
+No tips on the lock screen
+بدون نصائح على شاشة القفل
+#Tw_NoLockScreenTips_Desc
+Keeps the picture, removes the text and ads over it.
+يبقي الصورة ويزيل النصوص والإعلانات فوقها.
+#Tw_NoLockScreenTips_Help
+The screen you see before signing in can show tips, facts and ads. This removes them and keeps your background picture.\n\nSafe.
+الشاشة التي تراها قبل تسجيل الدخول قد تعرض نصائح ومعلومات وإعلانات. هذا الخيار يزيلها ويبقي صورة الخلفية.\n\nآمن.
+#Tw_NoFinishSetup_Title
+No "finish setting up your PC" screens
+بدون شاشات «لنُكمل إعداد جهازك»
+#Tw_NoFinishSetup_Desc
+Stops the full-screen offers that appear after updates.
+يوقف العروض التي تملأ الشاشة بعد التحديثات.
+#Tw_NoFinishSetup_Help
+After some updates Windows shows a full-screen page asking you to try Microsoft services. This stops those pages.\n\nSafe.
+بعد بعض التحديثات يعرض ويندوز صفحة تملأ الشاشة تطلب منك تجربة خدمات مايكروسوفت. هذا الخيار يوقف تلك الصفحات.\n\nآمن.
+#Tw_NoExplorerAds_Title
+No ads inside folders
+بدون إعلانات داخل المجلدات
+#Tw_NoExplorerAds_Desc
+Removes the banners that promote cloud storage in your folders.
+يزيل اللافتات التي تروّج للتخزين السحابي في مجلداتك.
+#Tw_NoExplorerAds_Help
+Windows sometimes shows a banner at the top of a folder promoting OneDrive or Microsoft 365. This hides it.\n\nSafe: file syncing keeps working if you use it.
+يعرض ويندوز أحياناً لافتة أعلى المجلد تروّج لـ OneDrive أو Microsoft 365. هذا الخيار يخفيها.\n\nآمن: مزامنة الملفات تبقى تعمل إن كنت تستخدمها.
+#Tw_NoAdId_Title
+Do not let apps track me for ads
+عدم السماح للتطبيقات بتتبّعي للإعلانات
+#Tw_NoAdId_Desc
+Apps can no longer use your personal ad number.
+لا تستطيع التطبيقات استخدام رقمك الإعلاني الشخصي.
+#Tw_NoAdId_Help
+Windows gives you a hidden number that apps use to show ads based on what you do. This switches the number off. You may still see ads, but they are not based on you.\n\nSafe.
+يعطيك ويندوز رقماً مخفياً تستخدمه التطبيقات لعرض إعلانات مبنية على ما تفعله. هذا الخيار يوقف الرقم. قد ترى إعلانات، لكنها ليست مبنية عليك.\n\nآمن.
+#Tw_NoTailored_Title
+Do not use my data to personalise offers
+عدم استخدام بياناتي لتخصيص العروض
+#Tw_NoTailored_Desc
+Microsoft stops tailoring tips and ads to how you use the PC.
+تتوقف مايكروسوفت عن تخصيص النصائح والإعلانات حسب استخدامك.
+#Tw_NoTailored_Help
+Microsoft can use information about how you use your PC to choose which tips and offers to show you. This switches that off.\n\nSafe.
+تستطيع مايكروسوفت استخدام معلومات عن طريقة استخدامك للجهاز لتختار النصائح والعروض التي تعرضها عليك. هذا الخيار يوقف ذلك.\n\nآمن.
+#Tw_NoSearchHighlights_Title
+A clean search box
+مربع بحث نظيف
+#Tw_NoSearchHighlights_Desc
+Removes the pictures and news of the day from the search box.
+يزيل الصور وأخبار اليوم من مربع البحث.
+#Tw_NoSearchHighlights_Help
+The search box shows a daily picture and trending items from the internet. This removes them so search only shows what you type.\n\nSafe.
+يعرض مربع البحث صورة يومية ومواضيع رائجة من الإنترنت. هذا الخيار يزيلها ليعرض البحث ما تكتبه فقط.\n\nآمن.
+#Tw_NoWebSearch_Title
+Search my PC only, not the internet
+ابحث في جهازي فقط، لا في الإنترنت
+#Tw_NoWebSearch_Desc
+Start menu search stops showing results from the web.
+بحث قائمة «ابدأ» يتوقف عن عرض نتائج من الإنترنت.
+#Tw_NoWebSearch_Help
+When you type in the Start menu, Windows also sends what you type to the internet and shows web results. This keeps the search on your own apps and files, which is faster and more private.\n\nSafe. To search the web, use your browser as usual.
+عندما تكتب في قائمة «ابدأ» يرسل ويندوز ما تكتبه إلى الإنترنت ويعرض نتائج منه. هذا الخيار يجعل البحث في تطبيقاتك وملفاتك فقط، وهذا أسرع وأكثر خصوصية.\n\nآمن. للبحث في الإنترنت استخدم المتصفح كالعادة.
+#Tw_NoWidgets_Title
+Remove the news and weather panel
+إزالة لوحة الأخبار والطقس
+#Tw_NoWidgets_Desc
+Hides the weather button on the taskbar and the panel behind it.
+يخفي زر الطقس في شريط المهام واللوحة التي خلفه.
+#Tw_NoWidgets_Help
+The weather button on the taskbar opens a panel full of news and ads, and it runs in the background all the time. This removes it.\n\nSafe. Switch it off again to bring the panel back.
+زر الطقس في شريط المهام يفتح لوحة مليئة بالأخبار والإعلانات، وتعمل في الخلفية طوال الوقت. هذا الخيار يزيلها.\n\nآمن. أوقف الخيار لتعود اللوحة.
+#Tw_LessDiagnostics_Title
+Send Microsoft only the required information
+إرسال المعلومات الضرورية فقط لمايكروسوفت
+#Tw_LessDiagnostics_Desc
+Stops the optional reports about how you use Windows.
+يوقف التقارير الاختيارية عن طريقة استخدامك لويندوز.
+#Tw_LessDiagnostics_Help
+Windows sends Microsoft reports about your PC. Some are required to keep Windows updated and secure; the rest are optional and include how you use apps. This keeps only the required part.\n\nSafe: updates keep working.
+يرسل ويندوز إلى مايكروسوفت تقارير عن جهازك. بعضها ضروري لتحديث ويندوز وحمايته، والباقي اختياري ويتضمن طريقة استخدامك للتطبيقات. هذا الخيار يبقي الضروري فقط.\n\nآمن: التحديثات تبقى تعمل.
+#Tw_DarkMode_Title
+Dark mode
+الوضع الداكن
+#Tw_DarkMode_Desc
+Dark backgrounds with light text. Easier on the eyes at night.
+خلفيات داكنة ونص فاتح. أريح للعين في الليل.
+#Tw_DarkMode_Help
+Makes Windows and most apps use dark colours. Many people find it more comfortable in a dark room, and it can save battery on some screens.\n\nSafe: it only changes colours.
+يجعل ويندوز ومعظم التطبيقات تستخدم ألواناً داكنة. كثيرون يجدونه أريح في الغرفة المظلمة، وقد يوفّر البطارية على بعض الشاشات.\n\nآمن: يغيّر الألوان فقط.
+#Tw_ShowExtensions_Title
+Show the file type in file names
+إظهار نوع الملف في اسمه
+#Tw_ShowExtensions_Desc
+See the ending of each name, like photo.jpg or letter.pdf.
+ترى نهاية كل اسم، مثل photo.jpg أو letter.pdf.
+#Tw_ShowExtensions_Help
+The last letters of a file name tell you what kind of file it is. Windows hides them by default.\n\nShowing them protects you: a file called "invoice.pdf.exe" is a program pretending to be a document, and now you can see that.\n\nSafe.
+الحروف الأخيرة من اسم الملف تخبرك ما نوعه. ويندوز يخفيها افتراضياً.\n\nإظهارها يحميك: ملف اسمه «invoice.pdf.exe» هو برنامج يتظاهر بأنه مستند، والآن تستطيع رؤية ذلك.\n\nآمن.
+#Tw_ShowHidden_Title
+Show hidden files and folders
+إظهار الملفات والمجلدات المخفية
+#Tw_ShowHidden_Desc
+Hidden items appear, slightly faded.
+العناصر المخفية تظهر بلون باهت قليلاً.
+#Tw_ShowHidden_Help
+Windows hides some folders so you do not change them by accident. Showing them helps when a guide tells you to open a hidden folder such as AppData.\n\nSafe to see. Just do not delete things you do not recognise.
+يخفي ويندوز بعض المجلدات حتى لا تغيّرها بالخطأ. إظهارها يفيد عندما يطلب منك شرحٌ فتح مجلد مخفي مثل AppData.\n\nرؤيتها آمنة. فقط لا تحذف ما لا تعرفه.
+#Tw_OpenThisPC_Title
+Open folders on "This PC"
+فتح المجلدات على «هذا الكمبيوتر»
+#Tw_OpenThisPC_Desc
+The folder window starts with your disks instead of recent files.
+نافذة المجلدات تبدأ بأقراصك بدل الملفات الأخيرة.
+#Tw_OpenThisPC_Help
+When you open the folder window, Windows shows recent files first. With this on, it shows your disks and main folders first, like older versions of Windows.\n\nSafe: a matter of taste.
+عند فتح نافذة المجلدات يعرض ويندوز الملفات الأخيرة أولاً. مع هذا الخيار يعرض أقراصك ومجلداتك الرئيسية أولاً، كما في نسخ ويندوز القديمة.\n\nآمن: مسألة ذوق.
+#Tw_ClassicMenu_Title
+Full right-click menu right away
+قائمة الزر الأيمن الكاملة مباشرة
+#Tw_ClassicMenu_Desc
+No more pressing "Show more options" every time.
+بدون الضغط على «إظهار خيارات إضافية» كل مرة.
+#Tw_ClassicMenu_Help
+Windows 11 shows a short menu when you right-click, and hides the rest behind "Show more options". This brings back the full menu in one click.\n\nSafe: a matter of taste.
+ويندوز 11 يعرض قائمة قصيرة عند الضغط بالزر الأيمن ويخفي الباقي خلف «إظهار خيارات إضافية». هذا الخيار يعيد القائمة الكاملة بضغطة واحدة.\n\nآمن: مسألة ذوق.
+#Tw_TaskbarLeft_Title
+Start button at the side, not the middle
+زر «ابدأ» على الجانب بدل الوسط
+#Tw_TaskbarLeft_Desc
+Taskbar icons line up at the edge, like Windows 10.
+أيقونات شريط المهام تصطف عند الحافة، مثل ويندوز 10.
+#Tw_TaskbarLeft_Help
+Windows 11 puts the Start button and icons in the middle of the taskbar. This moves them back to the edge where they were in older versions.\n\nSafe: a matter of taste.
+ويندوز 11 يضع زر «ابدأ» والأيقونات في وسط شريط المهام. هذا الخيار يعيدها إلى الحافة كما كانت في النسخ القديمة.\n\nآمن: مسألة ذوق.
+#Tw_EndTask_Title
+Add "End task" for frozen programs
+إضافة «إنهاء المهمة» للبرامج المتجمّدة
+#Tw_EndTask_Desc
+Right-click a stuck program on the taskbar to close it.
+اضغط بالزر الأيمن على البرنامج العالق في شريط المهام لإغلاقه.
+#Tw_EndTask_Help
+When a program stops responding, closing it normally can be hard. This adds "End task" to the menu you get by right-clicking its icon on the taskbar, so you can force it to close.\n\nSafe. Anything unsaved in that program is lost, as with any forced close.
+عندما يتوقف برنامج عن الاستجابة يصعب إغلاقه بالطريقة العادية. هذا الخيار يضيف «إنهاء المهمة» إلى قائمة الزر الأيمن على أيقونته في شريط المهام لتجبره على الإغلاق.\n\nآمن. ما لم تحفظه في ذلك البرنامج يضيع، كأي إغلاق إجباري.
+#Tw_ClockSeconds_Title
+Show seconds on the clock
+إظهار الثواني في الساعة
+#Tw_ClockSeconds_Desc
+The taskbar clock shows hours, minutes and seconds.
+ساعة شريط المهام تعرض الساعات والدقائق والثواني.
+#Tw_ClockSeconds_Help
+Adds seconds to the clock in the corner of the screen.\n\nSafe. It uses a tiny bit more battery on a laptop.
+يضيف الثواني إلى الساعة في زاوية الشاشة.\n\nآمن. يستهلك قليلاً جداً من البطارية على الحاسوب المحمول.
+#Tw_HideTaskView_Title
+Hide the "Task view" button
+إخفاء زر «عرض المهام»
+#Tw_HideTaskView_Desc
+Removes the two-squares button next to Start.
+يزيل زر المربّعين بجانب «ابدأ».
+#Tw_HideTaskView_Help
+The button with two squares shows all open windows and virtual desktops. If you never press it, hide it for a cleaner taskbar. The keyboard shortcut Windows + Tab still works.\n\nSafe.
+الزر ذو المربّعين يعرض كل النوافذ المفتوحة وأسطح المكتب الافتراضية. إن كنت لا تضغطه أبداً فأخفِه ليصبح شريط المهام أنظف. اختصار لوحة المفاتيح Windows + Tab يبقى يعمل.\n\nآمن.
+#Tw_NoShortcutText_Title
+No "- Shortcut" in new shortcut names
+بدون كلمة «اختصار» في أسماء الاختصارات الجديدة
+#Tw_NoShortcutText_Desc
+New shortcuts keep the plain name of the program.
+الاختصارات الجديدة تحمل اسم البرنامج فقط.
+#Tw_NoShortcutText_Help
+When you create a shortcut, Windows adds "- Shortcut" to its name. This stops that for shortcuts you create from now on.\n\nSafe.
+عند إنشاء اختصار يضيف ويندوز كلمة «اختصار» إلى اسمه. هذا الخيار يوقف ذلك للاختصارات التي تنشئها من الآن.\n\nآمن.
+#Page_SystemInfo_OSName
+Windows
+ويندوز
+#Page_SystemInfo_OSProductName
+Version
+الإصدار
+#Page_SystemInfo_OSVersion
+Build number
+رقم البناء
+#More_Gpu_Title
+Graphics card right now
+كرت الشاشة الآن
+#More_Gpu_Desc
+How busy and how warm the graphics card is.
+كم كرت الشاشة مشغول وكم حرارته.
+#More_Network_Title
+Internet right now
+الإنترنت الآن
+#More_Network_Desc
+Download and upload speed at this moment.
+سرعة التنزيل والرفع في هذه اللحظة.
+#Tw_Blocked_Title
+Windows protects this setting
+ويندوز يحمي هذا الإعداد
+#Tw_Blocked_Text
+On this version of Windows, this setting can only be changed from Windows itself, not by other programs. Nothing was changed on your PC.
+في هذه النسخة من ويندوز لا يمكن تغيير هذا الإعداد إلا من ويندوز نفسه، وليس من برامج أخرى. لم يتغيّر شيء في جهازك.
+#Tw_Blocked_Manual
+You can do it yourself in a few seconds: the app can open the right page of Windows Settings for you.
+تستطيع فعلها بنفسك في ثوانٍ: يستطيع البرنامج فتح الصفحة المناسبة من إعدادات ويندوز لك.
+#Tw_Blocked_OpenSettings
+Open Windows Settings
+افتح إعدادات ويندوز

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="WinTweaker.Views.AdvancedPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:markup="using:WinTweaker.Markup"
+    xmlns:controls="using:WinTweaker.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid Padding="0,24,0,24" MaxWidth="920">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Spacing="4" Margin="0,0,0,16">
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <TextBlock
+                    Text="{markup:Loc Key=Page_Advanced_Title}"
+                    FontSize="28"
+                    FontWeight="SemiBold"
+                    VerticalAlignment="Center" />
+                <controls:InfoButton
+                    Title="{markup:Loc Key=Page_Advanced_Title}"
+                    Text="{markup:Loc Key=Info_Advanced_Page}" />
+            </StackPanel>
+            <TextBlock
+                Text="{markup:Loc Key=Page_Advanced_Subtitle}"
+                TextWrapping="WrapWholeWords"
+                Opacity="0.85"
+                FontSize="13" />
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Padding="0,0,16,0">
+            <StackPanel HorizontalAlignment="Stretch" Spacing="20">
+                <!-- 1) Undo and backup -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="12">
+                        <TextBlock Text="{markup:Loc Key=Card_SafetyRecovery}" FontSize="17" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                        <TextBlock Text="{markup:Loc Key=Card_SafetyRecovery_Desc}" TextWrapping="WrapWholeWords" Opacity="0.85" FontSize="13" />
+
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <Button x:Name="UndoLastButton" Content="{markup:Loc Key=Btn_UndoLastChange}" Click="UndoLast_Click" IsEnabled="False" />
+                            <controls:InfoButton
+                                Title="{markup:Loc Key=Btn_UndoLastChange}"
+                                Text="{markup:Loc Key=Info_Advanced_Undo}" />
+                        </StackPanel>
+                        <TextBlock x:Name="UndoLastInfoText" Text="{markup:Loc Key=Msg_NoUndoAvailable}" Opacity="0.85" FontSize="13" TextWrapping="WrapWholeWords" />
+                        <TextBlock x:Name="UndoResultText" Opacity="0.85" FontSize="13" TextWrapping="WrapWholeWords" />
+
+                        <Button Content="{markup:Loc Key=Btn_ViewChangeHistory}" Click="ViewChangeHistory_Click" HorizontalAlignment="Left" />
+
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <Button Content="{markup:Loc Key=Btn_OpenBackupsFolder}" Click="OpenBackupsFolder_Click" />
+                            <controls:InfoButton
+                                Title="{markup:Loc Key=Btn_OpenBackupsFolder}"
+                                Text="{markup:Loc Key=Info_Advanced_Backups}" />
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <Button Content="{markup:Loc Key=Btn_ExportSettings}" Click="ExportSettings_Click" />
+                            <controls:InfoButton
+                                Title="{markup:Loc Key=Btn_ExportSettings}"
+                                Text="{markup:Loc Key=Info_Advanced_ExportImport}" />
+                        </StackPanel>
+                        <Button Content="{markup:Loc Key=Btn_ImportSettings}" Click="ImportSettings_Click" HorizontalAlignment="Left" />
+                    </StackPanel>
+                </Border>
+
+                <!-- 2) Windows help tools -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="12">
+                        <TextBlock Text="{markup:Loc Key=Card_Diagnostics}" FontSize="17" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                        <TextBlock Text="{markup:Loc Key=Card_Diagnostics_Desc}" TextWrapping="WrapWholeWords" Opacity="0.85" FontSize="13" />
+
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <Button Content="{markup:Loc Key=Btn_OpenEventViewer}" Click="OpenEventViewer_Click" />
+                            <controls:InfoButton
+                                Title="{markup:Loc Key=Btn_OpenEventViewer}"
+                                Text="{markup:Loc Key=Info_Advanced_EventViewer}" />
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <Button Content="{markup:Loc Key=Btn_OpenReliabilityMonitor}" Click="OpenReliabilityMonitor_Click" />
+                            <controls:InfoButton
+                                Title="{markup:Loc Key=Btn_OpenReliabilityMonitor}"
+                                Text="{markup:Loc Key=Info_Advanced_Reliability}" />
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <Button Content="{markup:Loc Key=Btn_OpenSystemInfo}" Click="OpenSystemInfo_Click" />
+                            <controls:InfoButton
+                                Title="{markup:Loc Key=Btn_OpenSystemInfo}"
+                                Text="{markup:Loc Key=Info_Advanced_SystemInfo}" />
+                        </StackPanel>
+
+                        <Button Content="{markup:Loc Key=Btn_CopyDiagnosticReport}" Click="CopyDiagnosticReport_Click" HorizontalAlignment="Left" />
+                        <TextBlock x:Name="CopyReportStatus" Opacity="0.85" FontSize="12" TextWrapping="WrapWholeWords" />
+                    </StackPanel>
+                </Border>
+
+                <!-- 3) Clean up and reset -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="12">
+                        <TextBlock Text="{markup:Loc Key=Card_Maintenance}" FontSize="17" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                        <TextBlock Text="{markup:Loc Key=Card_Maintenance_Desc}" TextWrapping="WrapWholeWords" Opacity="0.85" FontSize="13" />
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <Button Content="{markup:Loc Key=Btn_ClearAppCache}" Click="ClearAppCache_Click" />
+                            <controls:InfoButton
+                                Title="{markup:Loc Key=Btn_ClearAppCache}"
+                                Text="{markup:Loc Key=Msg_ClearCache_Content}" />
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <Button Content="{markup:Loc Key=Btn_ResetToDefaults}" Click="ResetToDefaults_Click" />
+                            <controls:InfoButton
+                                Title="{markup:Loc Key=Btn_ResetToDefaults}"
+                                Text="{markup:Loc Key=Msg_ResetDefaults_Content}" />
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

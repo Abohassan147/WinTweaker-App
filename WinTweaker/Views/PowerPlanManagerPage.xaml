@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="WinTweaker.Views.PowerPlanManagerPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:markup="using:WinTweaker.Markup"
+    xmlns:controls="using:WinTweaker.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid Padding="0,24,0,24" MaxWidth="920" RowSpacing="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Spacing="8">
+            <Grid ColumnSpacing="12">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Button
+                    x:Name="BackButton"
+                    Grid.Column="0"
+                    VerticalAlignment="Top"
+                    Content="{markup:Loc Key=Btn_Back}"
+                    Click="BackButton_Click" />
+                <StackPanel Grid.Column="1" Spacing="2">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <TextBlock
+                            Text="{markup:Loc Key=Page_PowerPlanManager_Title}"
+                            FontSize="24"
+                            FontWeight="SemiBold"
+                            VerticalAlignment="Center" />
+                        <controls:InfoButton
+                            Title="{markup:Loc Key=Page_PowerPlanManager_Title}"
+                            Text="{markup:Loc Key=Info_Power_Page}" />
+                    </StackPanel>
+                    <TextBlock
+                        Text="{markup:Loc Key=Page_PowerPlanManager_Subtitle}"
+                        Opacity="0.85"
+                        TextWrapping="WrapWholeWords" />
+                </StackPanel>
+            </Grid>
+            <TextBlock
+                Text="{markup:Loc Key=Page_PowerPlanManager_Note}"
+                Opacity="0.75"
+                FontSize="13"
+                TextWrapping="WrapWholeWords" />
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Padding="0,0,16,0">
+            <StackPanel Spacing="16" HorizontalAlignment="Stretch">
+                <StackPanel Orientation="Horizontal" Spacing="12">
+                    <Button
+                        x:Name="RefreshPowerPlansButton"
+                        Content="{markup:Loc Key=Btn_RefreshPowerPlans}"
+                        Click="RefreshPowerPlansButton_Click" />
+                    <ProgressRing x:Name="BusyRing" IsActive="False" Width="20" Height="20" VerticalAlignment="Center" />
+                </StackPanel>
+
+                <StackPanel Spacing="4">
+                    <TextBlock
+                        x:Name="PowerPlansSummaryText"
+                        TextWrapping="WrapWholeWords" />
+                    <TextBlock
+                        x:Name="PowerPlansActivePlanText"
+                        FontWeight="SemiBold"
+                        TextWrapping="WrapWholeWords" />
+                    <TextBlock
+                        x:Name="PowerPlansActiveExplanationText"
+                        Opacity="0.8"
+                        TextWrapping="WrapWholeWords" />
+                </StackPanel>
+
+                <ListView
+                    x:Name="PowerPlansListView"
+                    SelectionMode="None">
+                    <ListView.ItemContainerStyle>
+                        <Style TargetType="ListViewItem">
+                            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                            <Setter Property="Padding" Value="0" />
+                            <Setter Property="Margin" Value="0,0,0,12" />
+                        </Style>
+                    </ListView.ItemContainerStyle>
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                                BorderThickness="1"
+                                CornerRadius="8"
+                                Padding="16">
+                                <StackPanel Spacing="8">
+                                    <StackPanel Orientation="Horizontal" Spacing="8">
+                                        <TextBlock
+                                            Text="{Binding Name}"
+                                            FontSize="16"
+                                            FontWeight="SemiBold"
+                                            VerticalAlignment="Center" />
+                                        <controls:InfoButton
+                                            Title="{Binding Name}"
+                                            Text="{Binding TechnicalInfo}" />
+                                    </StackPanel>
+                                    <TextBlock
+                                        Text="{Binding Explanation}"
+                                        Opacity="0.85"
+                                        TextWrapping="WrapWholeWords" />
+                                    <TextBlock
+                                        Text="{Binding ActiveText}"
+                                        Visibility="{Binding ActiveBadgeVisibility}"
+                                        FontWeight="SemiBold"
+                                        Foreground="{ThemeResource SystemFillColorSuccessBrush}" />
+                                    <Button
+                                        Content="{Binding ButtonText}"
+                                        IsEnabled="{Binding CanSetActive}"
+                                        Visibility="{Binding UseButtonVisibility}"
+                                        Tag="{Binding Guid}"
+                                        Click="SetActivePlanButton_Click"
+                                        HorizontalAlignment="Left" />
+                                </StackPanel>
+                            </Border>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

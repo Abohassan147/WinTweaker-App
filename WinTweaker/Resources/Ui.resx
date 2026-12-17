@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="App_Title" xml:space="preserve"><value>WinTweaker</value></data>
+  <data name="Nav_Home" xml:space="preserve"><value>Home</value></data>
+  <data name="Nav_Group_Improve" xml:space="preserve"><value>Make it better</value></data>
+  <data name="Nav_Speed" xml:space="preserve"><value>Make it faster</value></data>
+  <data name="Nav_Privacy" xml:space="preserve"><value>Ads and privacy</value></data>
+  <data name="Nav_Look" xml:space="preserve"><value>Look and files</value></data>
+  <data name="Nav_Startup" xml:space="preserve"><value>Apps that start with Windows</value></data>
+  <data name="Nav_Group_Clean" xml:space="preserve"><value>Clean up</value></data>
+  <data name="Nav_FreeSpace" xml:space="preserve"><value>Free up space</value></data>
+  <data name="Nav_RemoveApps" xml:space="preserve"><value>Remove apps</value></data>
+  <data name="Nav_Group_Device" xml:space="preserve"><value>This PC</value></data>
+  <data name="Nav_Device" xml:space="preserve"><value>About my PC</value></data>
+  <data name="Nav_More" xml:space="preserve"><value>More tools</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>Settings</value></data>
+  <data name="Btn_Yes" xml:space="preserve"><value>Yes</value></data>
+  <data name="Btn_ApplyRecommended" xml:space="preserve"><value>Turn on the recommended ones</value></data>
+  <data name="Help_ApplyRecommended" xml:space="preserve"><value>Turns on only the improvements marked &quot;Recommended&quot;. These are safe for everyone: they do not delete anything and do not break any program.
+
+Before each change the app remembers how things were, so you can switch any of them off again and your PC goes back exactly as it was.</value></data>
+  <data name="Tw_State_On" xml:space="preserve"><value>On</value></data>
+  <data name="Tw_State_Off" xml:space="preserve"><value>Off</value></data>
+  <data name="Tw_Badge_Recommended" xml:space="preserve"><value>Recommended</value></data>
+  <data name="Tw_Badge_Admin" xml:space="preserve"><value>Needs administrator</value></data>
+  <data name="Tw_Help_ExplorerRestart" xml:space="preserve"><value>You will see this change after the taskbar and folders restart (the app offers a button for that), or after you sign out and in again.</value></data>
+  <data name="Tw_Help_Admin" xml:space="preserve"><value>This one changes a setting for the whole PC, so the app must be opened as administrator.</value></data>
+  <data name="Tw_Help_TechLabel" xml:space="preserve"><value>Technical name:</value></data>
+  <data name="Tw_Failed_Title" xml:space="preserve"><value>The change did not work</value></data>
+  <data name="Tw_Failed_Text" xml:space="preserve"><value>Windows did not accept this change, so nothing was changed. You can try again, or open the app as administrator.</value></data>
+  <data name="Admin_Needed_Title" xml:space="preserve"><value>Administrator permission needed</value></data>
+  <data name="Admin_Needed_Text" xml:space="preserve"><value>This option changes a setting for the whole PC. Windows only allows that when the app is opened as administrator.
+
+The app can restart itself that way now. Windows will ask you to confirm.</value></data>
+  <data name="Admin_Restart_Button" xml:space="preserve"><value>Restart as administrator</value></data>
+  <data name="Admin_Bar_Title" xml:space="preserve"><value>Some options are locked</value></data>
+  <data name="Admin_Bar_Text" xml:space="preserve"><value>A few options change settings for the whole PC and need administrator permission. Everything else works as is.</value></data>
+  <data name="Explorer_Bar_Title" xml:space="preserve"><value>One more step</value></data>
+  <data name="Explorer_Bar_Text" xml:space="preserve"><value>Some changes show up after the taskbar and folders restart. It takes a few seconds and your open programs stay open.</value></data>
+  <data name="Explorer_Bar_Button" xml:space="preserve"><value>Restart them now</value></data>
+  <data name="Page_Speed_Title" xml:space="preserve"><value>Make it faster</value></data>
+  <data name="Page_Speed_Subtitle" xml:space="preserve"><value>Switch off things that use your PC&apos;s power without helping you.</value></data>
+  <data name="Page_Speed_Help" xml:space="preserve"><value>Each card is one improvement. Switch it on to apply it, switch it off to go back. Press the &quot;?&quot; on a card to read what it does in plain words.</value></data>
+  <data name="Page_Privacy_Title" xml:space="preserve"><value>Ads and privacy</value></data>
+  <data name="Page_Privacy_Subtitle" xml:space="preserve"><value>Stop the ads, tips and suggestions Windows shows you, and share less about how you use your PC.</value></data>
+  <data name="Page_Privacy_Help" xml:space="preserve"><value>Windows shows promoted apps and tips in many places and collects information about how you use it. Here you can switch those off one by one. Nothing here removes a feature you use.</value></data>
+  <data name="Page_Look_Title" xml:space="preserve"><value>Look and files</value></data>
+  <data name="Page_Look_Subtitle" xml:space="preserve"><value>Change how Windows, the taskbar and your folders look and behave.</value></data>
+  <data name="Page_Look_Help" xml:space="preserve"><value>These are matters of taste: nothing here is faster or slower. Try one, and switch it off again if you do not like it.</value></data>
+  <data name="Page_Tweaks_UndoHelp" xml:space="preserve"><value>Changed your mind? Switch the card off and the setting goes back exactly as it was before.</value></data>
+  <data name="Page_Tweaks_Count" xml:space="preserve"><value>{0} of {1} switched on</value></data>
+  <data name="Page_Tweaks_AllRecommendedOn" xml:space="preserve"><value>All recommended improvements here are on.</value></data>
+  <data name="Page_Tweaks_RecommendedPending" xml:space="preserve"><value>{0} recommended improvement(s) are still off.</value></data>
+  <data name="Home_Title" xml:space="preserve"><value>Welcome</value></data>
+  <data name="Home_Subtitle" xml:space="preserve"><value>Make your PC faster, cleaner and quieter. Every option is explained in plain words, and everything can be undone.</value></data>
+  <data name="Home_ApplyAll" xml:space="preserve"><value>Improve my PC in one click</value></data>
+  <data name="Home_UndoAll" xml:space="preserve"><value>Undo what I just applied</value></data>
+  <data name="Home_Score_Done" xml:space="preserve"><value>Your PC has all the recommended improvements</value></data>
+  <data name="Home_Score_Good" xml:space="preserve"><value>Your PC is in good shape</value></data>
+  <data name="Home_Score_Low" xml:space="preserve"><value>Your PC can be improved</value></data>
+  <data name="Home_Score_Desc" xml:space="preserve"><value>{0} of {1} recommended improvements are on.</value></data>
+  <data name="Home_Score_RestNeedAdmin" xml:space="preserve"><value>The rest need administrator permission.</value></data>
+  <data name="Home_ApplyAll_ConfirmText" xml:space="preserve"><value>This will switch on the following safe improvements:</value></data>
+  <data name="Home_ApplyAll_ConfirmUndo" xml:space="preserve"><value>Nothing is deleted. You can undo all of it at any time.</value></data>
+  <data name="Home_ApplyAll_ConfirmButton" xml:space="preserve"><value>Apply</value></data>
+  <data name="Home_Live_Title" xml:space="preserve"><value>What your PC is doing now</value></data>
+  <data name="Home_Live_Help" xml:space="preserve"><value>Three numbers that tell you how busy your PC is:
+
+• Processor: the &quot;brain&quot;. A high number means it is working hard.
+• Memory: the space open programs use. When it is nearly full, the PC gets slow.
+• Disk: where your files live. Keep some of it free.
+
+Press a box for more detail.</value></data>
+  <data name="Home_Cpu_Label" xml:space="preserve"><value>Processor</value></data>
+  <data name="Home_Ram_Label" xml:space="preserve"><value>Memory</value></data>
+  <data name="Home_Disk_Label" xml:space="preserve"><value>Disk</value></data>
+  <data name="Home_Cpu_Caption" xml:space="preserve"><value>Reading…</value></data>
+  <data name="Home_Ram_Caption" xml:space="preserve"><value>Reading…</value></data>
+  <data name="Home_Disk_Caption" xml:space="preserve"><value>Reading…</value></data>
+  <data name="Home_Cpu_Calm" xml:space="preserve"><value>Relaxed</value></data>
+  <data name="Home_Cpu_Busy" xml:space="preserve"><value>Working</value></data>
+  <data name="Home_Cpu_Max" xml:space="preserve"><value>Working very hard</value></data>
+  <data name="Home_Cpu_Temp" xml:space="preserve"><value>{0}°C</value></data>
+  <data name="Home_Ram_Detail" xml:space="preserve"><value>{0} of {1} GB in use</value></data>
+  <data name="Home_Ram_Ok" xml:space="preserve"><value>Enough room</value></data>
+  <data name="Home_Ram_Full" xml:space="preserve"><value>Almost full: close programs you are not using</value></data>
+  <data name="Home_Disk_Free" xml:space="preserve"><value>{0} GB free</value></data>
+  <data name="Home_Disk_Detail" xml:space="preserve"><value>Out of {0} GB</value></data>
+  <data name="Home_Disk_Ok" xml:space="preserve"><value>Enough room</value></data>
+  <data name="Home_Disk_Full" xml:space="preserve"><value>Almost full: free up some space</value></data>
+  <data name="Home_Actions_Title" xml:space="preserve"><value>What would you like to do?</value></data>
+  <data name="Card_Speed_Desc" xml:space="preserve"><value>Switch off effects and background features that slow things down.</value></data>
+  <data name="Card_Privacy_Desc" xml:space="preserve"><value>Stop ads, tips and suggestions, and share less with Microsoft.</value></data>
+  <data name="Card_Startup_Desc" xml:space="preserve"><value>Choose which programs open by themselves when you turn the PC on.</value></data>
+  <data name="Card_FreeSpace_Desc" xml:space="preserve"><value>Delete leftover files that are no longer needed.</value></data>
+  <data name="Card_RemoveApps_Desc" xml:space="preserve"><value>Remove apps that came with Windows and you never use.</value></data>
+  <data name="Card_Look_Desc" xml:space="preserve"><value>Dark mode, taskbar, folders and the right-click menu.</value></data>
+  <data name="Home_Safety_Text" xml:space="preserve"><value>Safe by design: before any change, the app remembers how things were so you can go back.</value></data>
+  <data name="Home_Safety_Title" xml:space="preserve"><value>How does the app keep my PC safe?</value></data>
+  <data name="Home_Safety_Help" xml:space="preserve"><value>1. Before changing a setting, the app saves its old value. Switching the option off puts the old value back.
+
+2. Before changes that affect the whole PC, the app also asks Windows to create a &quot;restore point&quot;: a snapshot of Windows settings that Windows itself can return to (when the app runs as administrator and System Restore is switched on).
+
+3. Every change is written to a history you can read under More tools.</value></data>
+  <data name="More_Title" xml:space="preserve"><value>More tools</value></data>
+  <data name="More_Subtitle" xml:space="preserve"><value>Things you need less often. Each one explains itself.</value></data>
+  <data name="More_Help" xml:space="preserve"><value>The main menu holds what most people need. Here are the extra tools for when you want to go further.</value></data>
+  <data name="More_Power_Title" xml:space="preserve"><value>Power mode</value></data>
+  <data name="More_Power_Desc" xml:space="preserve"><value>Choose between saving battery and getting the most speed.</value></data>
+  <data name="More_Storage_Title" xml:space="preserve"><value>What is filling my disk?</value></data>
+  <data name="More_Storage_Desc" xml:space="preserve"><value>See which folders take the most space.</value></data>
+  <data name="More_Tools_Title" xml:space="preserve"><value>Expert tools</value></data>
+  <data name="More_Tools_Desc" xml:space="preserve"><value>Well-known free programs for deeper checks. For experienced users.</value></data>
+  <data name="More_Overclock_Title" xml:space="preserve"><value>Graphics card and processor tools</value></data>
+  <data name="More_Overclock_Desc" xml:space="preserve"><value>Open the official tool from your hardware maker.</value></data>
+  <data name="More_History_Title" xml:space="preserve"><value>History and undo</value></data>
+  <data name="More_History_Desc" xml:space="preserve"><value>See everything the app changed, and export or reset its settings.</value></data>
+  <data name="RP_NeedsAdmin" xml:space="preserve"><value>A restore point can only be created when the app is opened as administrator.</value></data>
+  <data name="RP_Unavailable" xml:space="preserve"><value>Windows could not create a restore point. &quot;System Restore&quot; is probably switched off on this PC. You can switch it on in Windows: search for &quot;Create a restore point&quot;.</value></data>
+  <data name="Tw_NoAnimations_Title" xml:space="preserve"><value>Switch off moving effects</value></data>
+  <data name="Tw_NoAnimations_Desc" xml:space="preserve"><value>Windows and menus open instantly instead of sliding and fading.</value></data>
+  <data name="Tw_NoAnimations_Help" xml:space="preserve"><value>Windows normally plays a short animation whenever something opens or closes. Switching this on removes them, so everything feels snappier, especially on an older PC.
+
+Safe: it only changes how things look.</value></data>
+  <data name="Tw_NoTransparency_Title" xml:space="preserve"><value>Switch off see-through effects</value></data>
+  <data name="Tw_NoTransparency_Desc" xml:space="preserve"><value>The taskbar and menus become solid instead of glass-like.</value></data>
+  <data name="Tw_NoTransparency_Help" xml:space="preserve"><value>The glass effect makes the graphics card do a little extra work. Switching it off helps slower PCs and saves a bit of battery.
+
+Safe: it only changes how things look.</value></data>
+  <data name="Tw_FasterMenus_Title" xml:space="preserve"><value>Open menus faster</value></data>
+  <data name="Tw_FasterMenus_Desc" xml:space="preserve"><value>Menus appear right away when you point at them.</value></data>
+  <data name="Tw_FasterMenus_Help" xml:space="preserve"><value>Windows waits a moment before opening a submenu. This shortens the wait, so menus feel quicker.
+
+Safe. You may need to sign out and in to notice it.</value></data>
+  <data name="Tw_NoGameRecording_Title" xml:space="preserve"><value>Stop recording games in the background</value></data>
+  <data name="Tw_NoGameRecording_Desc" xml:space="preserve"><value>Windows stops quietly recording your screen while you play.</value></data>
+  <data name="Tw_NoGameRecording_Help" xml:space="preserve"><value>Windows can keep recording your game so you can save the last moments. That costs speed while playing. Switch this on if you do not use that feature.
+
+Safe: you can still take screenshots.</value></data>
+  <data name="Tw_NoUpdateSharing_Title" xml:space="preserve"><value>Do not send Windows updates to other people</value></data>
+  <data name="Tw_NoUpdateSharing_Desc" xml:space="preserve"><value>Your internet is no longer used to upload updates to strangers&apos; PCs.</value></data>
+  <data name="Tw_NoUpdateSharing_Help" xml:space="preserve"><value>After your PC downloads an update, Windows may upload parts of it to other PCs on the internet, using your connection. This stops that. Your own updates still arrive normally from Microsoft.
+
+Safe.</value></data>
+  <data name="Tw_NoHibernate_Title" xml:space="preserve"><value>Free several gigabytes by switching off hibernation</value></data>
+  <data name="Tw_NoHibernate_Desc" xml:space="preserve"><value>Removes a large hidden file. Not a good idea on a laptop.</value></data>
+  <data name="Tw_NoHibernate_Help" xml:space="preserve"><value>Hibernation saves everything that is open to a big hidden file so the PC can switch off fully and continue later. That file is as large as much of your memory.
+
+Switching this on deletes the file and frees the space. The price: &quot;Hibernate&quot; disappears from the power menu and the PC starts a little slower. Sleep still works.
+
+On a laptop, leave this off.</value></data>
+  <data name="Tw_NoStartAds_Title" xml:space="preserve"><value>No ads in the Start menu</value></data>
+  <data name="Tw_NoStartAds_Desc" xml:space="preserve"><value>Hides suggested and promoted apps in Start.</value></data>
+  <data name="Tw_NoStartAds_Help" xml:space="preserve"><value>Windows shows apps it wants you to install in the Start menu. This hides them. Your own apps and files stay where they are.
+
+Safe.</value></data>
+  <data name="Tw_NoSilentApps_Title" xml:space="preserve"><value>Do not install apps without asking me</value></data>
+  <data name="Tw_NoSilentApps_Desc" xml:space="preserve"><value>Stops Windows from adding promoted apps and games by itself.</value></data>
+  <data name="Tw_NoSilentApps_Help" xml:space="preserve"><value>Windows sometimes installs sponsored apps and games on its own. This stops it. Apps you choose to install yourself are not affected.
+
+Safe.</value></data>
+  <data name="Tw_NoTips_Title" xml:space="preserve"><value>No pop-up tips from Windows</value></data>
+  <data name="Tw_NoTips_Desc" xml:space="preserve"><value>Stops the &quot;did you know&quot; tips and suggestions.</value></data>
+  <data name="Tw_NoTips_Help" xml:space="preserve"><value>Windows pops up tips and suggestions, often to promote Microsoft services. This stops them. Real warnings, like security alerts, still appear.
+
+Safe.</value></data>
+  <data name="Tw_NoSettingsAds_Title" xml:space="preserve"><value>No suggestions in Settings</value></data>
+  <data name="Tw_NoSettingsAds_Desc" xml:space="preserve"><value>Removes promoted content from the Windows Settings app.</value></data>
+  <data name="Tw_NoSettingsAds_Help" xml:space="preserve"><value>The Settings app shows suggestions for Microsoft products. This hides them. All real settings stay.
+
+Safe.</value></data>
+  <data name="Tw_NoLockScreenTips_Title" xml:space="preserve"><value>No tips on the lock screen</value></data>
+  <data name="Tw_NoLockScreenTips_Desc" xml:space="preserve"><value>Keeps the picture, removes the text and ads over it.</value></data>
+  <data name="Tw_NoLockScreenTips_Help" xml:space="preserve"><value>The screen you see before signing in can show tips, facts and ads. This removes them and keeps your background picture.
+
+Safe.</value></data>
+  <data name="Tw_NoFinishSetup_Title" xml:space="preserve"><value>No &quot;finish setting up your PC&quot; screens</value></data>
+  <data name="Tw_NoFinishSetup_Desc" xml:space="preserve"><value>Stops the full-screen offers that appear after updates.</value></data>
+  <data name="Tw_NoFinishSetup_Help" xml:space="preserve"><value>After some updates Windows shows a full-screen page asking you to try Microsoft services. This stops those pages.
+
+Safe.</value></data>
+  <data name="Tw_NoExplorerAds_Title" xml:space="preserve"><value>No ads inside folders</value></data>
+  <data name="Tw_NoExplorerAds_Desc" xml:space="preserve"><value>Removes the banners that promote cloud storage in your folders.</value></data>
+  <data name="Tw_NoExplorerAds_Help" xml:space="preserve"><value>Windows sometimes shows a banner at the top of a folder promoting OneDrive or Microsoft 365. This hides it.
+
+Safe: file syncing keeps working if you use it.</value></data>
+  <data name="Tw_NoAdId_Title" xml:space="preserve"><value>Do not let apps track me for ads</value></data>
+  <data name="Tw_NoAdId_Desc" xml:space="preserve"><value>Apps can no longer use your personal ad number.</value></data>
+  <data name="Tw_NoAdId_Help" xml:space="preserve"><value>Windows gives you a hidden number that apps use to show ads based on what you do. This switches the number off. You may still see ads, but they are not based on you.
+
+Safe.</value></data>
+  <data name="Tw_NoTailored_Title" xml:space="preserve"><value>Do not use my data to personalise offers</value></data>
+  <data name="Tw_NoTailored_Desc" xml:space="preserve"><value>Microsoft stops tailoring tips and ads to how you use the PC.</value></data>
+  <data name="Tw_NoTailored_Help" xml:space="preserve"><value>Microsoft can use information about how you use your PC to choose which tips and offers to show you. This switches that off.
+
+Safe.</value></data>
+  <data name="Tw_NoSearchHighlights_Title" xml:space="preserve"><value>A clean search box</value></data>
+  <data name="Tw_NoSearchHighlights_Desc" xml:space="preserve"><value>Removes the pictures and news of the day from the search box.</value></data>
+  <data name="Tw_NoSearchHighlights_Help" xml:space="preserve"><value>The search box shows a daily picture and trending items from the internet. This removes them so search only shows what you type.
+
+Safe.</value></data>
+  <data name="Tw_NoWebSearch_Title" xml:space="preserve"><value>Search my PC only, not the internet</value></data>
+  <data name="Tw_NoWebSearch_Desc" xml:space="preserve"><value>Start menu search stops showing results from the web.</value></data>
+  <data name="Tw_NoWebSearch_Help" xml:space="preserve"><value>When you type in the Start menu, Windows also sends what you type to the internet and shows web results. This keeps the search on your own apps and files, which is faster and more private.
+
+Safe. To search the web, use your browser as usual.</value></data>
+  <data name="Tw_NoWidgets_Title" xml:space="preserve"><value>Remove the news and weather panel</value></data>
+  <data name="Tw_NoWidgets_Desc" xml:space="preserve"><value>Hides the weather button on the taskbar and the panel behind it.</value></data>
+  <data name="Tw_NoWidgets_Help" xml:space="preserve"><value>The weather button on the taskbar opens a panel full of news and ads, and it runs in the background all the time. This removes it.
+
+Safe. Switch it off again to bring the panel back.</value></data>
+  <data name="Tw_LessDiagnostics_Title" xml:space="preserve"><value>Send Microsoft only the required information</value></data>
+  <data name="Tw_LessDiagnostics_Desc" xml:space="preserve"><value>Stops the optional reports about how you use Windows.</value></data>
+  <data name="Tw_LessDiagnostics_Help" xml:space="preserve"><value>Windows sends Microsoft reports about your PC. Some are required to keep Windows updated and secure; the rest are optional and include how you use apps. This keeps only the required part.
+
+Safe: updates keep working.</value></data>
+  <data name="Tw_DarkMode_Title" xml:space="preserve"><value>Dark mode</value></data>
+  <data name="Tw_DarkMode_Desc" xml:space="preserve"><value>Dark backgrounds with light text. Easier on the eyes at night.</value></data>
+  <data name="Tw_DarkMode_Help" xml:space="preserve"><value>Makes Windows and most apps use dark colours. Many people find it more comfortable in a dark room, and it can save battery on some screens.
+
+Safe: it only changes colours.</value></data>
+  <data name="Tw_ShowExtensions_Title" xml:space="preserve"><value>Show the file type in file names</value></data>
+  <data name="Tw_ShowExtensions_Desc" xml:space="preserve"><value>See the ending of each name, like photo.jpg or letter.pdf.</value></data>
+  <data name="Tw_ShowExtensions_Help" xml:space="preserve"><value>The last letters of a file name tell you what kind of file it is. Windows hides them by default.
+
+Showing them protects you: a file called &quot;invoice.pdf.exe&quot; is a program pretending to be a document, and now you can see that.
+
+Safe.</value></data>
+  <data name="Tw_ShowHidden_Title" xml:space="preserve"><value>Show hidden files and folders</value></data>
+  <data name="Tw_ShowHidden_Desc" xml:space="preserve"><value>Hidden items appear, slightly faded.</value></data>
+  <data name="Tw_ShowHidden_Help" xml:space="preserve"><value>Windows hides some folders so you do not change them by accident. Showing them helps when a guide tells you to open a hidden folder such as AppData.
+
+Safe to see. Just do not delete things you do not recognise.</value></data>
+  <data name="Tw_OpenThisPC_Title" xml:space="preserve"><value>Open folders on &quot;This PC&quot;</value></data>
+  <data name="Tw_OpenThisPC_Desc" xml:space="preserve"><value>The folder window starts with your disks instead of recent files.</value></data>
+  <data name="Tw_OpenThisPC_Help" xml:space="preserve"><value>When you open the folder window, Windows shows recent files first. With this on, it shows your disks and main folders first, like older versions of Windows.
+
+Safe: a matter of taste.</value></data>
+  <data name="Tw_ClassicMenu_Title" xml:space="preserve"><value>Full right-click menu right away</value></data>
+  <data name="Tw_ClassicMenu_Desc" xml:space="preserve"><value>No more pressing &quot;Show more options&quot; every time.</value></data>
+  <data name="Tw_ClassicMenu_Help" xml:space="preserve"><value>Windows 11 shows a short menu when you right-click, and hides the rest behind &quot;Show more options&quot;. This brings back the full menu in one click.
+
+Safe: a matter of taste.</value></data>
+  <data name="Tw_TaskbarLeft_Title" xml:space="preserve"><value>Start button at the side, not the middle</value></data>
+  <data name="Tw_TaskbarLeft_Desc" xml:space="preserve"><value>Taskbar icons line up at the edge, like Windows 10.</value></data>
+  <data name="Tw_TaskbarLeft_Help" xml:space="preserve"><value>Windows 11 puts the Start button and icons in the middle of the taskbar. This moves them back to the edge where they were in older versions.
+
+Safe: a matter of taste.</value></data>
+  <data name="Tw_EndTask_Title" xml:space="preserve"><value>Add &quot;End task&quot; for frozen programs</value></data>
+  <data name="Tw_EndTask_Desc" xml:space="preserve"><value>Right-click a stuck program on the taskbar to close it.</value></data>
+  <data name="Tw_EndTask_Help" xml:space="preserve"><value>When a program stops responding, closing it normally can be hard. This adds &quot;End task&quot; to the menu you get by right-clicking its icon on the taskbar, so you can force it to close.
+
+Safe. Anything unsaved in that program is lost, as with any forced close.</value></data>
+  <data name="Tw_ClockSeconds_Title" xml:space="preserve"><value>Show seconds on the clock</value></data>
+  <data name="Tw_ClockSeconds_Desc" xml:space="preserve"><value>The taskbar clock shows hours, minutes and seconds.</value></data>
+  <data name="Tw_ClockSeconds_Help" xml:space="preserve"><value>Adds seconds to the clock in the corner of the screen.
+
+Safe. It uses a tiny bit more battery on a laptop.</value></data>
+  <data name="Tw_HideTaskView_Title" xml:space="preserve"><value>Hide the &quot;Task view&quot; button</value></data>
+  <data name="Tw_HideTaskView_Desc" xml:space="preserve"><value>Removes the two-squares button next to Start.</value></data>
+  <data name="Tw_HideTaskView_Help" xml:space="preserve"><value>The button with two squares shows all open windows and virtual desktops. If you never press it, hide it for a cleaner taskbar. The keyboard shortcut Windows + Tab still works.
+
+Safe.</value></data>
+  <data name="Tw_NoShortcutText_Title" xml:space="preserve"><value>No &quot;- Shortcut&quot; in new shortcut names</value></data>
+  <data name="Tw_NoShortcutText_Desc" xml:space="preserve"><value>New shortcuts keep the plain name of the program.</value></data>
+  <data name="Tw_NoShortcutText_Help" xml:space="preserve"><value>When you create a shortcut, Windows adds &quot;- Shortcut&quot; to its name. This stops that for shortcuts you create from now on.
+
+Safe.</value></data>
+  <data name="Page_SystemInfo_OSName" xml:space="preserve"><value>Windows</value></data>
+  <data name="Page_SystemInfo_OSProductName" xml:space="preserve"><value>Version</value></data>
+  <data name="Page_SystemInfo_OSVersion" xml:space="preserve"><value>Build number</value></data>
+  <data name="More_Gpu_Title" xml:space="preserve"><value>Graphics card right now</value></data>
+  <data name="More_Gpu_Desc" xml:space="preserve"><value>How busy and how warm the graphics card is.</value></data>
+  <data name="More_Network_Title" xml:space="preserve"><value>Internet right now</value></data>
+  <data name="More_Network_Desc" xml:space="preserve"><value>Download and upload speed at this moment.</value></data>
+  <data name="Tw_Blocked_Title" xml:space="preserve"><value>Windows protects this setting</value></data>
+  <data name="Tw_Blocked_Text" xml:space="preserve"><value>On this version of Windows, this setting can only be changed from Windows itself, not by other programs. Nothing was changed on your PC.</value></data>
+  <data name="Tw_Blocked_Manual" xml:space="preserve"><value>You can do it yourself in a few seconds: the app can open the right page of Windows Settings for you.</value></data>
+  <data name="Tw_Blocked_OpenSettings" xml:space="preserve"><value>Open Windows Settings</value></data>
+</root>

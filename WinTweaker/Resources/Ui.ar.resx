@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="App_Title" xml:space="preserve"><value>WinTweaker</value></data>
+  <data name="Nav_Home" xml:space="preserve"><value>الرئيسية</value></data>
+  <data name="Nav_Group_Improve" xml:space="preserve"><value>حسّن جهازك</value></data>
+  <data name="Nav_Speed" xml:space="preserve"><value>تسريع الجهاز</value></data>
+  <data name="Nav_Privacy" xml:space="preserve"><value>الإعلانات والخصوصية</value></data>
+  <data name="Nav_Look" xml:space="preserve"><value>الشكل والملفات</value></data>
+  <data name="Nav_Startup" xml:space="preserve"><value>برامج تبدأ مع التشغيل</value></data>
+  <data name="Nav_Group_Clean" xml:space="preserve"><value>تنظيف</value></data>
+  <data name="Nav_FreeSpace" xml:space="preserve"><value>تحرير مساحة</value></data>
+  <data name="Nav_RemoveApps" xml:space="preserve"><value>إزالة تطبيقات</value></data>
+  <data name="Nav_Group_Device" xml:space="preserve"><value>هذا الجهاز</value></data>
+  <data name="Nav_Device" xml:space="preserve"><value>معلومات جهازي</value></data>
+  <data name="Nav_More" xml:space="preserve"><value>أدوات إضافية</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>الإعدادات</value></data>
+  <data name="Btn_Yes" xml:space="preserve"><value>نعم</value></data>
+  <data name="Btn_ApplyRecommended" xml:space="preserve"><value>فعّل الموصى به</value></data>
+  <data name="Help_ApplyRecommended" xml:space="preserve"><value>يفعّل فقط التحسينات المكتوب عليها «موصى به». هذه آمنة للجميع: لا تحذف شيئاً ولا تعطّل أي برنامج.
+
+قبل كل تغيير يحفظ البرنامج الوضع السابق، فتستطيع إيقاف أي تحسين لاحقاً ويرجع جهازك تماماً كما كان.</value></data>
+  <data name="Tw_State_On" xml:space="preserve"><value>مفعّل</value></data>
+  <data name="Tw_State_Off" xml:space="preserve"><value>متوقف</value></data>
+  <data name="Tw_Badge_Recommended" xml:space="preserve"><value>موصى به</value></data>
+  <data name="Tw_Badge_Admin" xml:space="preserve"><value>يحتاج صلاحية المسؤول</value></data>
+  <data name="Tw_Help_ExplorerRestart" xml:space="preserve"><value>يظهر هذا التغيير بعد إعادة تشغيل شريط المهام والمجلدات (البرنامج يعرض زراً لذلك)، أو بعد تسجيل الخروج والدخول.</value></data>
+  <data name="Tw_Help_Admin" xml:space="preserve"><value>هذا الخيار يغيّر إعداداً للجهاز كله، لذلك يجب فتح البرنامج بصلاحية المسؤول.</value></data>
+  <data name="Tw_Help_TechLabel" xml:space="preserve"><value>الاسم التقني:</value></data>
+  <data name="Tw_Failed_Title" xml:space="preserve"><value>لم ينجح التغيير</value></data>
+  <data name="Tw_Failed_Text" xml:space="preserve"><value>لم يقبل ويندوز هذا التغيير، ولم يتغيّر شيء في جهازك. حاول مرة أخرى أو افتح البرنامج بصلاحية المسؤول.</value></data>
+  <data name="Admin_Needed_Title" xml:space="preserve"><value>مطلوب صلاحية المسؤول</value></data>
+  <data name="Admin_Needed_Text" xml:space="preserve"><value>هذا الخيار يغيّر إعداداً للجهاز كله، وويندوز لا يسمح بذلك إلا إذا فُتح البرنامج بصلاحية المسؤول.
+
+يستطيع البرنامج إعادة تشغيل نفسه بهذه الصلاحية الآن، وسيطلب منك ويندوز التأكيد.</value></data>
+  <data name="Admin_Restart_Button" xml:space="preserve"><value>إعادة التشغيل كمسؤول</value></data>
+  <data name="Admin_Bar_Title" xml:space="preserve"><value>بعض الخيارات مقفلة</value></data>
+  <data name="Admin_Bar_Text" xml:space="preserve"><value>بعض الخيارات تغيّر إعدادات الجهاز كله وتحتاج صلاحية المسؤول. باقي الخيارات تعمل كما هي.</value></data>
+  <data name="Explorer_Bar_Title" xml:space="preserve"><value>خطوة أخيرة</value></data>
+  <data name="Explorer_Bar_Text" xml:space="preserve"><value>بعض التغييرات تظهر بعد إعادة تشغيل شريط المهام والمجلدات. يستغرق ثوانٍ، وبرامجك المفتوحة تبقى كما هي.</value></data>
+  <data name="Explorer_Bar_Button" xml:space="preserve"><value>أعد تشغيلها الآن</value></data>
+  <data name="Page_Speed_Title" xml:space="preserve"><value>تسريع الجهاز</value></data>
+  <data name="Page_Speed_Subtitle" xml:space="preserve"><value>أوقف الأشياء التي تستهلك قوة جهازك دون أن تفيدك.</value></data>
+  <data name="Page_Speed_Help" xml:space="preserve"><value>كل بطاقة هي تحسين واحد. فعّلها لتطبيقه، وأوقفها للرجوع. اضغط «؟» في أي بطاقة لتقرأ شرحها ببساطة.</value></data>
+  <data name="Page_Privacy_Title" xml:space="preserve"><value>الإعلانات والخصوصية</value></data>
+  <data name="Page_Privacy_Subtitle" xml:space="preserve"><value>أوقف الإعلانات والنصائح والاقتراحات التي يعرضها ويندوز، وشارك معلومات أقل عن استخدامك.</value></data>
+  <data name="Page_Privacy_Help" xml:space="preserve"><value>يعرض ويندوز تطبيقات دعائية ونصائح في أماكن كثيرة ويجمع معلومات عن استخدامك. هنا توقفها واحدة واحدة. لا شيء هنا يحذف ميزة تستخدمها.</value></data>
+  <data name="Page_Look_Title" xml:space="preserve"><value>الشكل والملفات</value></data>
+  <data name="Page_Look_Subtitle" xml:space="preserve"><value>غيّر شكل ويندوز وشريط المهام والمجلدات وطريقة عملها.</value></data>
+  <data name="Page_Look_Help" xml:space="preserve"><value>هذه مسألة ذوق: لا شيء هنا أسرع أو أبطأ. جرّب، وإن لم يعجبك أوقفه.</value></data>
+  <data name="Page_Tweaks_UndoHelp" xml:space="preserve"><value>غيّرت رأيك؟ أوقف البطاقة ويرجع الإعداد تماماً كما كان.</value></data>
+  <data name="Page_Tweaks_Count" xml:space="preserve"><value>{0} من {1} مفعّلة</value></data>
+  <data name="Page_Tweaks_AllRecommendedOn" xml:space="preserve"><value>كل التحسينات الموصى بها هنا مفعّلة.</value></data>
+  <data name="Page_Tweaks_RecommendedPending" xml:space="preserve"><value>{0} من التحسينات الموصى بها ما زالت متوقفة.</value></data>
+  <data name="Home_Title" xml:space="preserve"><value>أهلاً بك</value></data>
+  <data name="Home_Subtitle" xml:space="preserve"><value>اجعل جهازك أسرع وأنظف وأهدأ. كل خيار مشروح ببساطة، وكل شيء يمكن التراجع عنه.</value></data>
+  <data name="Home_ApplyAll" xml:space="preserve"><value>حسّن جهازي بضغطة واحدة</value></data>
+  <data name="Home_UndoAll" xml:space="preserve"><value>تراجع عمّا طبّقته الآن</value></data>
+  <data name="Home_Score_Done" xml:space="preserve"><value>جهازك فيه كل التحسينات الموصى بها</value></data>
+  <data name="Home_Score_Good" xml:space="preserve"><value>جهازك بحالة جيدة</value></data>
+  <data name="Home_Score_Low" xml:space="preserve"><value>يمكن تحسين جهازك</value></data>
+  <data name="Home_Score_Desc" xml:space="preserve"><value>{0} من {1} تحسيناً موصى به مفعّلة.</value></data>
+  <data name="Home_Score_RestNeedAdmin" xml:space="preserve"><value>الباقي يحتاج صلاحية المسؤول.</value></data>
+  <data name="Home_ApplyAll_ConfirmText" xml:space="preserve"><value>سيتم تفعيل التحسينات الآمنة التالية:</value></data>
+  <data name="Home_ApplyAll_ConfirmUndo" xml:space="preserve"><value>لن يُحذف شيء، ويمكنك التراجع عن كل ذلك في أي وقت.</value></data>
+  <data name="Home_ApplyAll_ConfirmButton" xml:space="preserve"><value>طبّق</value></data>
+  <data name="Home_Live_Title" xml:space="preserve"><value>ماذا يفعل جهازك الآن</value></data>
+  <data name="Home_Live_Help" xml:space="preserve"><value>ثلاثة أرقام تخبرك كم جهازك مشغول:
+
+• المعالج: «عقل» الجهاز. الرقم العالي يعني أنه يعمل بجهد.
+• الذاكرة: المكان الذي تستخدمه البرامج المفتوحة. إذا قاربت الامتلاء يصبح الجهاز بطيئاً.
+• القرص: مكان حفظ ملفاتك. اترك جزءاً منه فارغاً.
+
+اضغط على أي مربع لتفاصيل أكثر.</value></data>
+  <data name="Home_Cpu_Label" xml:space="preserve"><value>المعالج</value></data>
+  <data name="Home_Ram_Label" xml:space="preserve"><value>الذاكرة</value></data>
+  <data name="Home_Disk_Label" xml:space="preserve"><value>القرص</value></data>
+  <data name="Home_Cpu_Caption" xml:space="preserve"><value>جارٍ القراءة…</value></data>
+  <data name="Home_Ram_Caption" xml:space="preserve"><value>جارٍ القراءة…</value></data>
+  <data name="Home_Disk_Caption" xml:space="preserve"><value>جارٍ القراءة…</value></data>
+  <data name="Home_Cpu_Calm" xml:space="preserve"><value>مرتاح</value></data>
+  <data name="Home_Cpu_Busy" xml:space="preserve"><value>يعمل</value></data>
+  <data name="Home_Cpu_Max" xml:space="preserve"><value>يعمل بأقصى جهد</value></data>
+  <data name="Home_Cpu_Temp" xml:space="preserve"><value>{0}° مئوية</value></data>
+  <data name="Home_Ram_Detail" xml:space="preserve"><value>{0} من {1} غيغابايت مستخدمة</value></data>
+  <data name="Home_Ram_Ok" xml:space="preserve"><value>المساحة كافية</value></data>
+  <data name="Home_Ram_Full" xml:space="preserve"><value>شبه ممتلئة: أغلق البرامج التي لا تستخدمها</value></data>
+  <data name="Home_Disk_Free" xml:space="preserve"><value>{0} غيغا فارغة</value></data>
+  <data name="Home_Disk_Detail" xml:space="preserve"><value>من أصل {0} غيغابايت</value></data>
+  <data name="Home_Disk_Ok" xml:space="preserve"><value>المساحة كافية</value></data>
+  <data name="Home_Disk_Full" xml:space="preserve"><value>شبه ممتلئ: حرّر بعض المساحة</value></data>
+  <data name="Home_Actions_Title" xml:space="preserve"><value>ماذا تريد أن تفعل؟</value></data>
+  <data name="Card_Speed_Desc" xml:space="preserve"><value>أوقف التأثيرات والميزات الخفية التي تبطّئ الجهاز.</value></data>
+  <data name="Card_Privacy_Desc" xml:space="preserve"><value>أوقف الإعلانات والنصائح والاقتراحات، وشارك أقل مع مايكروسوفت.</value></data>
+  <data name="Card_Startup_Desc" xml:space="preserve"><value>اختر البرامج التي تفتح لوحدها عند تشغيل الجهاز.</value></data>
+  <data name="Card_FreeSpace_Desc" xml:space="preserve"><value>احذف الملفات المتروكة التي لم تعد لها حاجة.</value></data>
+  <data name="Card_RemoveApps_Desc" xml:space="preserve"><value>أزل التطبيقات التي جاءت مع ويندوز ولا تستخدمها.</value></data>
+  <data name="Card_Look_Desc" xml:space="preserve"><value>الوضع الداكن، شريط المهام، المجلدات وقائمة الزر الأيمن.</value></data>
+  <data name="Home_Safety_Text" xml:space="preserve"><value>آمن بطبيعته: قبل أي تغيير يحفظ البرنامج الوضع السابق لتتمكن من الرجوع.</value></data>
+  <data name="Home_Safety_Title" xml:space="preserve"><value>كيف يحافظ البرنامج على جهازي؟</value></data>
+  <data name="Home_Safety_Help" xml:space="preserve"><value>١. قبل تغيير أي إعداد يحفظ البرنامج قيمته القديمة. إيقاف الخيار يعيد القيمة القديمة.
+
+٢. قبل التغييرات التي تمسّ الجهاز كله، يطلب البرنامج من ويندوز إنشاء «نقطة استعادة»: نسخة من إعدادات ويندوز يستطيع ويندوز نفسه الرجوع إليها (عندما يعمل البرنامج كمسؤول وتكون «استعادة النظام» مفعّلة).
+
+٣. كل تغيير يُسجَّل في سجلّ تستطيع قراءته من «أدوات إضافية».</value></data>
+  <data name="More_Title" xml:space="preserve"><value>أدوات إضافية</value></data>
+  <data name="More_Subtitle" xml:space="preserve"><value>أشياء تحتاجها أقل. كل واحدة تشرح نفسها.</value></data>
+  <data name="More_Help" xml:space="preserve"><value>القائمة الرئيسية فيها ما يحتاجه معظم الناس. وهنا الأدوات الإضافية لمن يريد أكثر.</value></data>
+  <data name="More_Power_Title" xml:space="preserve"><value>وضع الطاقة</value></data>
+  <data name="More_Power_Desc" xml:space="preserve"><value>اختر بين توفير البطارية والحصول على أقصى سرعة.</value></data>
+  <data name="More_Storage_Title" xml:space="preserve"><value>ما الذي يملأ القرص؟</value></data>
+  <data name="More_Storage_Desc" xml:space="preserve"><value>اعرف أي المجلدات تأخذ أكبر مساحة.</value></data>
+  <data name="More_Tools_Title" xml:space="preserve"><value>أدوات الخبراء</value></data>
+  <data name="More_Tools_Desc" xml:space="preserve"><value>برامج مجانية معروفة لفحص أعمق. للمستخدمين ذوي الخبرة.</value></data>
+  <data name="More_Overclock_Title" xml:space="preserve"><value>أدوات كرت الشاشة والمعالج</value></data>
+  <data name="More_Overclock_Desc" xml:space="preserve"><value>افتح الأداة الرسمية من الشركة المصنّعة لقطع جهازك.</value></data>
+  <data name="More_History_Title" xml:space="preserve"><value>السجل والتراجع</value></data>
+  <data name="More_History_Desc" xml:space="preserve"><value>شاهد كل ما غيّره البرنامج، وصدّر إعداداته أو أعدها للأصل.</value></data>
+  <data name="RP_NeedsAdmin" xml:space="preserve"><value>لا يمكن إنشاء نقطة استعادة إلا إذا فُتح البرنامج بصلاحية المسؤول.</value></data>
+  <data name="RP_Unavailable" xml:space="preserve"><value>لم يستطع ويندوز إنشاء نقطة استعادة. غالباً «استعادة النظام» متوقفة على هذا الجهاز. تستطيع تفعيلها من ويندوز: ابحث عن «إنشاء نقطة استعادة».</value></data>
+  <data name="Tw_NoAnimations_Title" xml:space="preserve"><value>إيقاف الحركات والتأثيرات</value></data>
+  <data name="Tw_NoAnimations_Desc" xml:space="preserve"><value>النوافذ والقوائم تفتح فوراً بدل أن تنزلق وتتلاشى.</value></data>
+  <data name="Tw_NoAnimations_Help" xml:space="preserve"><value>يعرض ويندوز عادةً حركة قصيرة عند فتح أو إغلاق أي شيء. تفعيل هذا الخيار يلغيها فيصبح كل شيء أسرع استجابة، خصوصاً على الأجهزة القديمة.
+
+آمن: يغيّر الشكل فقط.</value></data>
+  <data name="Tw_NoTransparency_Title" xml:space="preserve"><value>إيقاف تأثير الشفافية</value></data>
+  <data name="Tw_NoTransparency_Desc" xml:space="preserve"><value>شريط المهام والقوائم تصبح بلون ثابت بدل الشكل الزجاجي.</value></data>
+  <data name="Tw_NoTransparency_Help" xml:space="preserve"><value>التأثير الزجاجي يجعل كرت الشاشة يعمل أكثر قليلاً. إيقافه يفيد الأجهزة الضعيفة ويوفّر قليلاً من البطارية.
+
+آمن: يغيّر الشكل فقط.</value></data>
+  <data name="Tw_FasterMenus_Title" xml:space="preserve"><value>فتح القوائم أسرع</value></data>
+  <data name="Tw_FasterMenus_Desc" xml:space="preserve"><value>القوائم تظهر فوراً عند الوقوف عليها بالماوس.</value></data>
+  <data name="Tw_FasterMenus_Help" xml:space="preserve"><value>ينتظر ويندوز لحظة قبل فتح القوائم الفرعية. هذا الخيار يقصّر الانتظار فتبدو القوائم أسرع.
+
+آمن. قد تحتاج لتسجيل الخروج والدخول لتلاحظه.</value></data>
+  <data name="Tw_NoGameRecording_Title" xml:space="preserve"><value>إيقاف تسجيل الألعاب في الخلفية</value></data>
+  <data name="Tw_NoGameRecording_Desc" xml:space="preserve"><value>يتوقف ويندوز عن تسجيل شاشتك بصمت أثناء اللعب.</value></data>
+  <data name="Tw_NoGameRecording_Help" xml:space="preserve"><value>يستطيع ويندوز تسجيل لعبتك باستمرار لتحفظ آخر اللحظات، وهذا يأخذ من سرعة اللعب. فعّل هذا الخيار إن كنت لا تستخدم تلك الميزة.
+
+آمن: تستطيع أخذ لقطات الشاشة كالعادة.</value></data>
+  <data name="Tw_NoUpdateSharing_Title" xml:space="preserve"><value>عدم إرسال تحديثات ويندوز للآخرين</value></data>
+  <data name="Tw_NoUpdateSharing_Desc" xml:space="preserve"><value>لا يُستخدم الإنترنت عندك لرفع التحديثات لأجهزة الغرباء.</value></data>
+  <data name="Tw_NoUpdateSharing_Help" xml:space="preserve"><value>بعد أن ينزّل جهازك تحديثاً، قد يرفع ويندوز أجزاء منه لأجهزة أخرى على الإنترنت مستخدماً اتصالك. هذا الخيار يوقف ذلك. تحديثاتك أنت تصلك من مايكروسوفت كالعادة.
+
+آمن.</value></data>
+  <data name="Tw_NoHibernate_Title" xml:space="preserve"><value>تحرير عدة غيغابايت بإيقاف «السبات»</value></data>
+  <data name="Tw_NoHibernate_Desc" xml:space="preserve"><value>يحذف ملفاً مخفياً كبيراً. غير مناسب للحاسوب المحمول.</value></data>
+  <data name="Tw_NoHibernate_Help" xml:space="preserve"><value>«السبات» يحفظ كل ما هو مفتوح في ملف مخفي كبير ليُطفأ الجهاز تماماً ثم يكمل لاحقاً. حجم الملف يقارب جزءاً كبيراً من الذاكرة.
+
+تفعيل هذا الخيار يحذف الملف ويحرّر المساحة. الثمن: يختفي خيار «السبات» من قائمة الطاقة ويصبح بدء التشغيل أبطأ قليلاً. وضع «السكون» يبقى يعمل.
+
+على الحاسوب المحمول اتركه متوقفاً.</value></data>
+  <data name="Tw_NoStartAds_Title" xml:space="preserve"><value>بدون إعلانات في قائمة «ابدأ»</value></data>
+  <data name="Tw_NoStartAds_Desc" xml:space="preserve"><value>يخفي التطبيقات المقترحة والدعائية في قائمة «ابدأ».</value></data>
+  <data name="Tw_NoStartAds_Help" xml:space="preserve"><value>يعرض ويندوز في قائمة «ابدأ» تطبيقات يريدك أن تثبّتها. هذا الخيار يخفيها. تطبيقاتك وملفاتك تبقى في مكانها.
+
+آمن.</value></data>
+  <data name="Tw_NoSilentApps_Title" xml:space="preserve"><value>عدم تثبيت تطبيقات بدون إذني</value></data>
+  <data name="Tw_NoSilentApps_Desc" xml:space="preserve"><value>يمنع ويندوز من إضافة تطبيقات وألعاب دعائية لوحده.</value></data>
+  <data name="Tw_NoSilentApps_Help" xml:space="preserve"><value>يثبّت ويندوز أحياناً تطبيقات وألعاباً دعائية من تلقاء نفسه. هذا الخيار يوقف ذلك. التطبيقات التي تثبّتها أنت لا تتأثر.
+
+آمن.</value></data>
+  <data name="Tw_NoTips_Title" xml:space="preserve"><value>بدون نصائح منبثقة من ويندوز</value></data>
+  <data name="Tw_NoTips_Desc" xml:space="preserve"><value>يوقف نصائح «هل تعلم» والاقتراحات.</value></data>
+  <data name="Tw_NoTips_Help" xml:space="preserve"><value>يعرض ويندوز نصائح واقتراحات منبثقة، غالباً للترويج لخدمات مايكروسوفت. هذا الخيار يوقفها. التنبيهات المهمة، مثل تنبيهات الأمان، تبقى تظهر.
+
+آمن.</value></data>
+  <data name="Tw_NoSettingsAds_Title" xml:space="preserve"><value>بدون اقتراحات في «الإعدادات»</value></data>
+  <data name="Tw_NoSettingsAds_Desc" xml:space="preserve"><value>يزيل المحتوى الدعائي من تطبيق إعدادات ويندوز.</value></data>
+  <data name="Tw_NoSettingsAds_Help" xml:space="preserve"><value>يعرض تطبيق «الإعدادات» اقتراحات لمنتجات مايكروسوفت. هذا الخيار يخفيها. كل الإعدادات الحقيقية تبقى.
+
+آمن.</value></data>
+  <data name="Tw_NoLockScreenTips_Title" xml:space="preserve"><value>بدون نصائح على شاشة القفل</value></data>
+  <data name="Tw_NoLockScreenTips_Desc" xml:space="preserve"><value>يبقي الصورة ويزيل النصوص والإعلانات فوقها.</value></data>
+  <data name="Tw_NoLockScreenTips_Help" xml:space="preserve"><value>الشاشة التي تراها قبل تسجيل الدخول قد تعرض نصائح ومعلومات وإعلانات. هذا الخيار يزيلها ويبقي صورة الخلفية.
+
+آمن.</value></data>
+  <data name="Tw_NoFinishSetup_Title" xml:space="preserve"><value>بدون شاشات «لنُكمل إعداد جهازك»</value></data>
+  <data name="Tw_NoFinishSetup_Desc" xml:space="preserve"><value>يوقف العروض التي تملأ الشاشة بعد التحديثات.</value></data>
+  <data name="Tw_NoFinishSetup_Help" xml:space="preserve"><value>بعد بعض التحديثات يعرض ويندوز صفحة تملأ الشاشة تطلب منك تجربة خدمات مايكروسوفت. هذا الخيار يوقف تلك الصفحات.
+
+آمن.</value></data>
+  <data name="Tw_NoExplorerAds_Title" xml:space="preserve"><value>بدون إعلانات داخل المجلدات</value></data>
+  <data name="Tw_NoExplorerAds_Desc" xml:space="preserve"><value>يزيل اللافتات التي تروّج للتخزين السحابي في مجلداتك.</value></data>
+  <data name="Tw_NoExplorerAds_Help" xml:space="preserve"><value>يعرض ويندوز أحياناً لافتة أعلى المجلد تروّج لـ OneDrive أو Microsoft 365. هذا الخيار يخفيها.
+
+آمن: مزامنة الملفات تبقى تعمل إن كنت تستخدمها.</value></data>
+  <data name="Tw_NoAdId_Title" xml:space="preserve"><value>عدم السماح للتطبيقات بتتبّعي للإعلانات</value></data>
+  <data name="Tw_NoAdId_Desc" xml:space="preserve"><value>لا تستطيع التطبيقات استخدام رقمك الإعلاني الشخصي.</value></data>
+  <data name="Tw_NoAdId_Help" xml:space="preserve"><value>يعطيك ويندوز رقماً مخفياً تستخدمه التطبيقات لعرض إعلانات مبنية على ما تفعله. هذا الخيار يوقف الرقم. قد ترى إعلانات، لكنها ليست مبنية عليك.
+
+آمن.</value></data>
+  <data name="Tw_NoTailored_Title" xml:space="preserve"><value>عدم استخدام بياناتي لتخصيص العروض</value></data>
+  <data name="Tw_NoTailored_Desc" xml:space="preserve"><value>تتوقف مايكروسوفت عن تخصيص النصائح والإعلانات حسب استخدامك.</value></data>
+  <data name="Tw_NoTailored_Help" xml:space="preserve"><value>تستطيع مايكروسوفت استخدام معلومات عن طريقة استخدامك للجهاز لتختار النصائح والعروض التي تعرضها عليك. هذا الخيار يوقف ذلك.
+
+آمن.</value></data>
+  <data name="Tw_NoSearchHighlights_Title" xml:space="preserve"><value>مربع بحث نظيف</value></data>
+  <data name="Tw_NoSearchHighlights_Desc" xml:space="preserve"><value>يزيل الصور وأخبار اليوم من مربع البحث.</value></data>
+  <data name="Tw_NoSearchHighlights_Help" xml:space="preserve"><value>يعرض مربع البحث صورة يومية ومواضيع رائجة من الإنترنت. هذا الخيار يزيلها ليعرض البحث ما تكتبه فقط.
+
+آمن.</value></data>
+  <data name="Tw_NoWebSearch_Title" xml:space="preserve"><value>ابحث في جهازي فقط، لا في الإنترنت</value></data>
+  <data name="Tw_NoWebSearch_Desc" xml:space="preserve"><value>بحث قائمة «ابدأ» يتوقف عن عرض نتائج من الإنترنت.</value></data>
+  <data name="Tw_NoWebSearch_Help" xml:space="preserve"><value>عندما تكتب في قائمة «ابدأ» يرسل ويندوز ما تكتبه إلى الإنترنت ويعرض نتائج منه. هذا الخيار يجعل البحث في تطبيقاتك وملفاتك فقط، وهذا أسرع وأكثر خصوصية.
+
+آمن. للبحث في الإنترنت استخدم المتصفح كالعادة.</value></data>
+  <data name="Tw_NoWidgets_Title" xml:space="preserve"><value>إزالة لوحة الأخبار والطقس</value></data>
+  <data name="Tw_NoWidgets_Desc" xml:space="preserve"><value>يخفي زر الطقس في شريط المهام واللوحة التي خلفه.</value></data>
+  <data name="Tw_NoWidgets_Help" xml:space="preserve"><value>زر الطقس في شريط المهام يفتح لوحة مليئة بالأخبار والإعلانات، وتعمل في الخلفية طوال الوقت. هذا الخيار يزيلها.
+
+آمن. أوقف الخيار لتعود اللوحة.</value></data>
+  <data name="Tw_LessDiagnostics_Title" xml:space="preserve"><value>إرسال المعلومات الضرورية فقط لمايكروسوفت</value></data>
+  <data name="Tw_LessDiagnostics_Desc" xml:space="preserve"><value>يوقف التقارير الاختيارية عن طريقة استخدامك لويندوز.</value></data>
+  <data name="Tw_LessDiagnostics_Help" xml:space="preserve"><value>يرسل ويندوز إلى مايكروسوفت تقارير عن جهازك. بعضها ضروري لتحديث ويندوز وحمايته، والباقي اختياري ويتضمن طريقة استخدامك للتطبيقات. هذا الخيار يبقي الضروري فقط.
+
+آمن: التحديثات تبقى تعمل.</value></data>
+  <data name="Tw_DarkMode_Title" xml:space="preserve"><value>الوضع الداكن</value></data>
+  <data name="Tw_DarkMode_Desc" xml:space="preserve"><value>خلفيات داكنة ونص فاتح. أريح للعين في الليل.</value></data>
+  <data name="Tw_DarkMode_Help" xml:space="preserve"><value>يجعل ويندوز ومعظم التطبيقات تستخدم ألواناً داكنة. كثيرون يجدونه أريح في الغرفة المظلمة، وقد يوفّر البطارية على بعض الشاشات.
+
+آمن: يغيّر الألوان فقط.</value></data>
+  <data name="Tw_ShowExtensions_Title" xml:space="preserve"><value>إظهار نوع الملف في اسمه</value></data>
+  <data name="Tw_ShowExtensions_Desc" xml:space="preserve"><value>ترى نهاية كل اسم، مثل photo.jpg أو letter.pdf.</value></data>
+  <data name="Tw_ShowExtensions_Help" xml:space="preserve"><value>الحروف الأخيرة من اسم الملف تخبرك ما نوعه. ويندوز يخفيها افتراضياً.
+
+إظهارها يحميك: ملف اسمه «invoice.pdf.exe» هو برنامج يتظاهر بأنه مستند، والآن تستطيع رؤية ذلك.
+
+آمن.</value></data>
+  <data name="Tw_ShowHidden_Title" xml:space="preserve"><value>إظهار الملفات والمجلدات المخفية</value></data>
+  <data name="Tw_ShowHidden_Desc" xml:space="preserve"><value>العناصر المخفية تظهر بلون باهت قليلاً.</value></data>
+  <data name="Tw_ShowHidden_Help" xml:space="preserve"><value>يخفي ويندوز بعض المجلدات حتى لا تغيّرها بالخطأ. إظهارها يفيد عندما يطلب منك شرحٌ فتح مجلد مخفي مثل AppData.
+
+رؤيتها آمنة. فقط لا تحذف ما لا تعرفه.</value></data>
+  <data name="Tw_OpenThisPC_Title" xml:space="preserve"><value>فتح المجلدات على «هذا الكمبيوتر»</value></data>
+  <data name="Tw_OpenThisPC_Desc" xml:space="preserve"><value>نافذة المجلدات تبدأ بأقراصك بدل الملفات الأخيرة.</value></data>
+  <data name="Tw_OpenThisPC_Help" xml:space="preserve"><value>عند فتح نافذة المجلدات يعرض ويندوز الملفات الأخيرة أولاً. مع هذا الخيار يعرض أقراصك ومجلداتك الرئيسية أولاً، كما في نسخ ويندوز القديمة.
+
+آمن: مسألة ذوق.</value></data>
+  <data name="Tw_ClassicMenu_Title" xml:space="preserve"><value>قائمة الزر الأيمن الكاملة مباشرة</value></data>
+  <data name="Tw_ClassicMenu_Desc" xml:space="preserve"><value>بدون الضغط على «إظهار خيارات إضافية» كل مرة.</value></data>
+  <data name="Tw_ClassicMenu_Help" xml:space="preserve"><value>ويندوز 11 يعرض قائمة قصيرة عند الضغط بالزر الأيمن ويخفي الباقي خلف «إظهار خيارات إضافية». هذا الخيار يعيد القائمة الكاملة بضغطة واحدة.
+
+آمن: مسألة ذوق.</value></data>
+  <data name="Tw_TaskbarLeft_Title" xml:space="preserve"><value>زر «ابدأ» على الجانب بدل الوسط</value></data>
+  <data name="Tw_TaskbarLeft_Desc" xml:space="preserve"><value>أيقونات شريط المهام تصطف عند الحافة، مثل ويندوز 10.</value></data>
+  <data name="Tw_TaskbarLeft_Help" xml:space="preserve"><value>ويندوز 11 يضع زر «ابدأ» والأيقونات في وسط شريط المهام. هذا الخيار يعيدها إلى الحافة كما كانت في النسخ القديمة.
+
+آمن: مسألة ذوق.</value></data>
+  <data name="Tw_EndTask_Title" xml:space="preserve"><value>إضافة «إنهاء المهمة» للبرامج المتجمّدة</value></data>
+  <data name="Tw_EndTask_Desc" xml:space="preserve"><value>اضغط بالزر الأيمن على البرنامج العالق في شريط المهام لإغلاقه.</value></data>
+  <data name="Tw_EndTask_Help" xml:space="preserve"><value>عندما يتوقف برنامج عن الاستجابة يصعب إغلاقه بالطريقة العادية. هذا الخيار يضيف «إنهاء المهمة» إلى قائمة الزر الأيمن على أيقونته في شريط المهام لتجبره على الإغلاق.
+
+آمن. ما لم تحفظه في ذلك البرنامج يضيع، كأي إغلاق إجباري.</value></data>
+  <data name="Tw_ClockSeconds_Title" xml:space="preserve"><value>إظهار الثواني في الساعة</value></data>
+  <data name="Tw_ClockSeconds_Desc" xml:space="preserve"><value>ساعة شريط المهام تعرض الساعات والدقائق والثواني.</value></data>
+  <data name="Tw_ClockSeconds_Help" xml:space="preserve"><value>يضيف الثواني إلى الساعة في زاوية الشاشة.
+
+آمن. يستهلك قليلاً جداً من البطارية على الحاسوب المحمول.</value></data>
+  <data name="Tw_HideTaskView_Title" xml:space="preserve"><value>إخفاء زر «عرض المهام»</value></data>
+  <data name="Tw_HideTaskView_Desc" xml:space="preserve"><value>يزيل زر المربّعين بجانب «ابدأ».</value></data>
+  <data name="Tw_HideTaskView_Help" xml:space="preserve"><value>الزر ذو المربّعين يعرض كل النوافذ المفتوحة وأسطح المكتب الافتراضية. إن كنت لا تضغطه أبداً فأخفِه ليصبح شريط المهام أنظف. اختصار لوحة المفاتيح Windows + Tab يبقى يعمل.
+
+آمن.</value></data>
+  <data name="Tw_NoShortcutText_Title" xml:space="preserve"><value>بدون كلمة «اختصار» في أسماء الاختصارات الجديدة</value></data>
+  <data name="Tw_NoShortcutText_Desc" xml:space="preserve"><value>الاختصارات الجديدة تحمل اسم البرنامج فقط.</value></data>
+  <data name="Tw_NoShortcutText_Help" xml:space="preserve"><value>عند إنشاء اختصار يضيف ويندوز كلمة «اختصار» إلى اسمه. هذا الخيار يوقف ذلك للاختصارات التي تنشئها من الآن.
+
+آمن.</value></data>
+  <data name="Page_SystemInfo_OSName" xml:space="preserve"><value>ويندوز</value></data>
+  <data name="Page_SystemInfo_OSProductName" xml:space="preserve"><value>الإصدار</value></data>
+  <data name="Page_SystemInfo_OSVersion" xml:space="preserve"><value>رقم البناء</value></data>
+  <data name="More_Gpu_Title" xml:space="preserve"><value>كرت الشاشة الآن</value></data>
+  <data name="More_Gpu_Desc" xml:space="preserve"><value>كم كرت الشاشة مشغول وكم حرارته.</value></data>
+  <data name="More_Network_Title" xml:space="preserve"><value>الإنترنت الآن</value></data>
+  <data name="More_Network_Desc" xml:space="preserve"><value>سرعة التنزيل والرفع في هذه اللحظة.</value></data>
+  <data name="Tw_Blocked_Title" xml:space="preserve"><value>ويندوز يحمي هذا الإعداد</value></data>
+  <data name="Tw_Blocked_Text" xml:space="preserve"><value>في هذه النسخة من ويندوز لا يمكن تغيير هذا الإعداد إلا من ويندوز نفسه، وليس من برامج أخرى. لم يتغيّر شيء في جهازك.</value></data>
+  <data name="Tw_Blocked_Manual" xml:space="preserve"><value>تستطيع فعلها بنفسك في ثوانٍ: يستطيع البرنامج فتح الصفحة المناسبة من إعدادات ويندوز لك.</value></data>
+  <data name="Tw_Blocked_OpenSettings" xml:space="preserve"><value>افتح إعدادات ويندوز</value></data>
+</root>
