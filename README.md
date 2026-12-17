@@ -9,6 +9,8 @@
   Plain words instead of jargon, a "?" next to every option, and everything can be undone.
 </p>
 
+## Demo
+
 <p align="center">
   <img src="docs/media/demo.gif" width="760" alt="A short tour of WinTweaker" />
 </p>
@@ -108,6 +110,44 @@ without a clear message when the full path is very long.
   and Arabic; [`tools/gen-ui-resx.ps1`](tools/gen-ui-resx.ps1) turns it into resource files.
 - **Hardware readings** come from Windows itself (WMI, performance counters) and from
   [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) for sensors.
+
+```mermaid
+flowchart LR
+    subgraph UI["Pages (WinUI 3)"]
+        Home["Home: score + one-click improve"]
+        Tweaks["Speed / Privacy / Look"]
+        Other["Startup, Free up space, Remove apps, About my PC"]
+    end
+    Catalog["TweakCatalog<br/>29 switches as data"]
+    Engine["TweakEngine<br/>read · apply · restore"]
+    State[("tweak-state.json<br/>original values")]
+    Services["Services<br/>cleanup, apps, startup, hardware"]
+    Windows[["Windows<br/>registry, WMI, sensors, winget"]]
+
+    Home --> Engine
+    Tweaks --> Engine
+    Catalog --> Engine
+    Engine <--> State
+    Engine --> Windows
+    Other --> Services --> Windows
+```
+
+## How it was tested
+
+There is no automated test suite yet. The app was checked on one Windows 11 PC by scripts that press the
+app's real buttons (Windows UI Automation) and then compare the result with what Windows itself reports.
+
+| What was checked | Result |
+|---|---|
+| All 29 switches turned on and back off | 28 behaved as expected and the registry was identical afterwards. 1 (hide Widgets) is blocked by Windows on that build; the app says so and opens the Windows settings page instead |
+| "Improve my PC in one click", then undo | Score went to 100% (16 of 16) and back to where it started; registry identical afterwards |
+| Readings against Windows (WMI, registry) | Windows version, processor, memory size/type/speed/slots, drives, graphics card, security features and startup apps all matched |
+| Deleting leftover files, on 30 fake files in an isolated folder | The 27 old files were removed. A file newer than 10 minutes, a file open in another program and a file reached through a link out of the folder were left alone |
+| Remove a built-in app, then restore it | Removed, then back with one click |
+| Install a tool from the Tools page | Installed; publisher signature valid |
+| Switching language, theme and text size on every page | No crash, no unhandled errors logged |
+
+Not tested: Windows 10, ARM64, "remove for all users", and running without administrator rights.
 
 ## Languages
 
