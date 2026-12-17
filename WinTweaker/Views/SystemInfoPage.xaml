@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="WinTweaker.Views.SystemInfoPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:markup="using:WinTweaker.Markup"
+    xmlns:controls="using:WinTweaker.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid Padding="0,24,0,24" MaxWidth="920" RowSpacing="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Spacing="4">
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <TextBlock
+                    Text="{markup:Loc Key=Page_SystemInfo_Title}"
+                    FontSize="28"
+                    FontWeight="SemiBold"
+                    VerticalAlignment="Center" />
+                <controls:InfoButton
+                    Title="{markup:Loc Key=Page_SystemInfo_Title}"
+                    Text="{markup:Loc Key=Info_SysInfo_Page}" />
+                <ProgressRing x:Name="LoadingRing" IsActive="False" Visibility="Collapsed" Width="20" Height="20" VerticalAlignment="Center" />
+            </StackPanel>
+            <TextBlock
+                Text="{markup:Loc Key=Page_SystemInfo_Subtitle}"
+                TextWrapping="WrapWholeWords"
+                Opacity="0.85"
+                FontSize="13" />
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Padding="0,0,16,0">
+            <StackPanel Spacing="20" HorizontalAlignment="Stretch">
+                <!-- Windows -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="12">
+                        <TextBlock Text="{markup:Loc Key=SysInfo_Section_Windows}" FontSize="17" FontWeight="SemiBold" />
+                        <Grid ColumnSpacing="16" RowSpacing="8">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" MaxWidth="260" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <TextBlock Grid.Row="0" Grid.Column="0" Text="{markup:Loc Key=Page_SystemInfo_OSName}" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                            <TextBlock Grid.Row="0" Grid.Column="1" x:Name="OsNameText" Text="…" TextWrapping="Wrap" />
+                            <TextBlock Grid.Row="1" Grid.Column="0" Text="{markup:Loc Key=Page_SystemInfo_OSProductName}" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                            <TextBlock Grid.Row="1" Grid.Column="1" x:Name="OsProductNameText" Text="…" TextWrapping="Wrap" />
+                            <TextBlock Grid.Row="2" Grid.Column="0" Text="{markup:Loc Key=Page_SystemInfo_OSVersion}" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                            <TextBlock Grid.Row="2" Grid.Column="1" x:Name="OsVersionText" Text="…" TextWrapping="Wrap" />
+                        </Grid>
+                    </StackPanel>
+                </Border>
+
+                <!-- Hardware -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="12">
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <TextBlock Text="{markup:Loc Key=SysInfo_Section_Hardware}" FontSize="17" FontWeight="SemiBold" VerticalAlignment="Center" />
+                            <controls:InfoButton
+                                Title="{markup:Loc Key=SysInfo_Section_Hardware}"
+                                Text="{markup:Loc Key=Info_SysInfo_Hardware}" />
+                        </StackPanel>
+                        <Grid ColumnSpacing="16" RowSpacing="8">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" MaxWidth="260" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <TextBlock Grid.Row="0" Grid.Column="0" Text="{markup:Loc Key=Page_SystemInfo_CPUName}" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                            <TextBlock Grid.Row="0" Grid.Column="1" x:Name="CpuNameText" Text="…" TextWrapping="Wrap" />
+                            <TextBlock Grid.Row="1" Grid.Column="0" Text="{markup:Loc Key=Page_SystemInfo_CPUVendor}" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                            <TextBlock Grid.Row="1" Grid.Column="1" x:Name="CpuVendorText" Text="…" TextWrapping="Wrap" />
+                            <TextBlock Grid.Row="2" Grid.Column="0" Text="{markup:Loc Key=Page_SystemInfo_PhysicalCores}" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                            <TextBlock Grid.Row="2" Grid.Column="1" x:Name="PhysicalCoresText" Text="…" TextWrapping="Wrap" />
+                            <TextBlock Grid.Row="3" Grid.Column="0" Text="{markup:Loc Key=Page_SystemInfo_LogicalCores}" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                            <TextBlock Grid.Row="3" Grid.Column="1" x:Name="LogicalCoresText" Text="…" TextWrapping="Wrap" />
+                            <TextBlock Grid.Row="4" Grid.Column="0" Text="{markup:Loc Key=Page_SystemInfo_TotalMemory}" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                            <TextBlock Grid.Row="4" Grid.Column="1" x:Name="TotalMemoryText" Text="…" TextWrapping="Wrap" />
+                            <TextBlock Grid.Row="5" Grid.Column="0" Text="{markup:Loc Key=Page_SystemInfo_SystemDriveTotal}" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                            <TextBlock Grid.Row="5" Grid.Column="1" x:Name="SystemDriveTotalText" Text="…" TextWrapping="Wrap" />
+                            <TextBlock Grid.Row="6" Grid.Column="0" Text="{markup:Loc Key=Page_SystemInfo_SystemDriveFree}" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                            <TextBlock Grid.Row="6" Grid.Column="1" x:Name="SystemDriveFreeText" Text="…" TextWrapping="Wrap" />
+                        </Grid>
+                    </StackPanel>
+                </Border>
+
+                <!-- Security features -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="12">
+                        <TextBlock Text="{markup:Loc Key=SysInfo_Section_Security}" FontSize="17" FontWeight="SemiBold" />
+                        <Grid ColumnSpacing="12" RowSpacing="8">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" MaxWidth="260" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <TextBlock Grid.Row="0" Grid.Column="0" Text="{markup:Loc Key=Page_SystemInfo_TPMPresent}" FontWeight="SemiBold" TextWrapping="WrapWholeWords" VerticalAlignment="Center" />
+                            <controls:InfoButton Grid.Row="0" Grid.Column="1" Title="{markup:Loc Key=Page_SystemInfo_TPMPresent}" Text="{markup:Loc Key=Info_SysInfo_Tpm}" />
+                            <TextBlock Grid.Row="0" Grid.Column="2" x:Name="TpmPresentText" Text="…" TextWrapping="Wrap" VerticalAlignment="Center" />
+
+                            <TextBlock Grid.Row="1" Grid.Column="0" Text="{markup:Loc Key=Page_SystemInfo_SecureBoot}" FontWeight="SemiBold" TextWrapping="WrapWholeWords" VerticalAlignment="Center" />
+                            <controls:InfoButton Grid.Row="1" Grid.Column="1" Title="{markup:Loc Key=Page_SystemInfo_SecureBoot}" Text="{markup:Loc Key=Info_SysInfo_SecureBoot}" />
+                            <TextBlock Grid.Row="1" Grid.Column="2" x:Name="SecureBootText" Text="…" TextWrapping="Wrap" VerticalAlignment="Center" />
+
+                            <TextBlock Grid.Row="2" Grid.Column="0" Text="{markup:Loc Key=Page_SystemInfo_UefiBoot}" FontWeight="SemiBold" TextWrapping="WrapWholeWords" VerticalAlignment="Center" />
+                            <controls:InfoButton Grid.Row="2" Grid.Column="1" Title="{markup:Loc Key=Page_SystemInfo_UefiBoot}" Text="{markup:Loc Key=Info_SysInfo_Uefi}" />
+                            <TextBlock Grid.Row="2" Grid.Column="2" x:Name="UefiBootText" Text="…" TextWrapping="Wrap" VerticalAlignment="Center" />
+                        </Grid>
+                    </StackPanel>
+                </Border>
+
+                <!-- Drives -->
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="12">
+                        <TextBlock Text="{markup:Loc Key=Page_SystemInfo_Drives}" FontSize="17" FontWeight="SemiBold" />
+                        <TextBlock
+                            x:Name="NoDrivesText"
+                            Text="{markup:Loc Key=Msg_NoDrivesDetected}"
+                            Visibility="Collapsed"
+                            Opacity="0.7" />
+                        <ItemsControl x:Name="DrivesItemsControl">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <StackPanel Margin="0,0,0,8">
+                                        <TextBlock Text="{Binding Name}" FontWeight="SemiBold" FlowDirection="LeftToRight" HorizontalAlignment="Left" />
+                                        <TextBlock Text="{Binding SizeLine}" Opacity="0.85" TextWrapping="WrapWholeWords" />
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

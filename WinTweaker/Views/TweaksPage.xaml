@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="WinTweaker.Views.TweaksPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="using:WinTweaker.Controls">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel MaxWidth="920" Spacing="16" Padding="0,28,16,40">
+
+            <Grid ColumnSpacing="14">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <FontIcon x:Name="HeaderIcon" FontSize="34" VerticalAlignment="Top" Margin="0,6,0,0"
+                          Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" />
+                <StackPanel Grid.Column="1" Spacing="4">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <TextBlock x:Name="TitleText" Style="{StaticResource PageTitleStyle}" />
+                        <controls:InfoButton x:Name="PageInfo" />
+                    </StackPanel>
+                    <TextBlock x:Name="SubtitleText" Style="{StaticResource PageSubtitleStyle}" />
+                </StackPanel>
+            </Grid>
+
+            <InfoBar x:Name="AdminBar" IsOpen="False" IsClosable="False" Severity="Warning">
+                <InfoBar.ActionButton>
+                    <Button x:Name="AdminButton" Click="AdminButton_Click" />
+                </InfoBar.ActionButton>
+            </InfoBar>
+
+            <InfoBar x:Name="ExplorerBar" IsOpen="False" IsClosable="True" Severity="Informational">
+                <InfoBar.ActionButton>
+                    <Button x:Name="ExplorerButton" Click="ExplorerButton_Click" />
+                </InfoBar.ActionButton>
+            </InfoBar>
+
+            <Border Style="{StaticResource SoftPanelStyle}">
+                <Grid ColumnSpacing="12">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel VerticalAlignment="Center" Spacing="2">
+                        <TextBlock x:Name="CountText" FontWeight="SemiBold" TextWrapping="WrapWholeWords" />
+                        <TextBlock x:Name="CountHint" FontSize="12" TextWrapping="WrapWholeWords"
+                                   Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                    </StackPanel>
+                    <controls:InfoButton x:Name="RecommendedInfo" Grid.Column="1" />
+                    <Button x:Name="ApplyRecommendedButton" Grid.Column="2" Style="{StaticResource AccentButtonStyle}"
+                            Click="ApplyRecommendedButton_Click" />
+                </Grid>
+            </Border>
+
+            <StackPanel x:Name="CardsPanel" Spacing="8" />
+        </StackPanel>
+    </ScrollViewer>
+</Page>

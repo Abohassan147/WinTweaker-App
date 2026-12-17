@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="WinTweaker.Views.TempCleanupPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:markup="using:WinTweaker.Markup"
+    xmlns:controls="using:WinTweaker.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid Padding="0,24,0,24" MaxWidth="920" RowSpacing="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Spacing="8">
+            <Grid ColumnSpacing="12">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Button
+                    x:Name="BackButton"
+                    Grid.Column="0"
+                    VerticalAlignment="Top"
+                    Content="{markup:Loc Key=Btn_Back}"
+                    Click="BackButton_Click" />
+                <StackPanel Grid.Column="1" Spacing="2">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <TextBlock
+                            Text="{markup:Loc Key=Page_TempCleanup_Title}"
+                            FontSize="24"
+                            FontWeight="SemiBold"
+                            VerticalAlignment="Center" />
+                        <controls:InfoButton
+                            Title="{markup:Loc Key=Info_TempClean_Title}"
+                            Text="{markup:Loc Key=Info_TempClean_Page}" />
+                    </StackPanel>
+                    <TextBlock
+                        Text="{markup:Loc Key=Page_TempCleanup_Subtitle}"
+                        Opacity="0.85"
+                        TextWrapping="WrapWholeWords" />
+                </StackPanel>
+            </Grid>
+            <TextBlock
+                Text="{markup:Loc Key=Page_TempCleanup_Note}"
+                Opacity="0.75"
+                FontSize="13"
+                TextWrapping="WrapWholeWords" />
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Padding="0,0,16,0">
+            <StackPanel Spacing="20" HorizontalAlignment="Stretch">
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="12">
+                        <!-- Step 1 -->
+                        <TextBlock Text="{markup:Loc Key=TempClean_Step1}" FontWeight="SemiBold" FontSize="15" TextWrapping="WrapWholeWords" />
+                        <StackPanel Orientation="Horizontal" Spacing="12">
+                            <Button
+                                x:Name="ScanButton"
+                                Style="{ThemeResource AccentButtonStyle}"
+                                Content="{markup:Loc Key=Btn_ScanTempFiles}"
+                                Click="ScanButton_Click" />
+                            <ProgressRing x:Name="BusyRing" IsActive="False" Width="20" Height="20" VerticalAlignment="Center" />
+                        </StackPanel>
+                        <TextBlock x:Name="ScanSummaryText" Text="{markup:Loc Key=Status_FilesFoldersSize}" TextWrapping="WrapWholeWords" />
+                        <TextBlock x:Name="LastScanText" Opacity="0.75" FontSize="12" TextWrapping="WrapWholeWords" />
+
+                        <!-- Step 2 -->
+                        <TextBlock Text="{markup:Loc Key=TempClean_Step2}" FontWeight="SemiBold" FontSize="15" TextWrapping="WrapWholeWords" Margin="0,8,0,0" />
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <Button
+                                x:Name="CleanButton"
+                                Content="{markup:Loc Key=Btn_CleanTempFilesPage}"
+                                Click="CleanButton_Click"
+                                IsEnabled="False" />
+                            <controls:InfoButton
+                                Title="{markup:Loc Key=Btn_CleanTempFilesPage}"
+                                Text="{markup:Loc Key=Info_TempClean_Delete}" />
+                        </StackPanel>
+                        <TextBlock x:Name="LastCleanText" TextWrapping="WrapWholeWords" />
+                        <TextBlock x:Name="LastCleanDetailsText" Opacity="0.85" TextWrapping="WrapWholeWords" />
+                    </StackPanel>
+                </Border>
+
+                <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="16">
+                    <StackPanel Spacing="12">
+                        <TextBlock Text="{markup:Loc Key=TempClean_More_Title}" FontWeight="SemiBold" FontSize="15" TextWrapping="WrapWholeWords" />
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <Button
+                                x:Name="OpenTempFolderButton"
+                                Content="{markup:Loc Key=Btn_OpenTempFolder}"
+                                Click="OpenTempFolderButton_Click" />
+                            <controls:InfoButton
+                                Title="{markup:Loc Key=Btn_OpenTempFolder}"
+                                Text="{markup:Loc Key=Info_TempClean_OpenFolder}" />
+                        </StackPanel>
+                        <TextBlock
+                            Text="{markup:Loc Key=Msg_DeepCleanBleachBit}"
+                            Opacity="0.75"
+                            TextWrapping="WrapWholeWords"
+                            FontSize="13" />
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

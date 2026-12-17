@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "WinTweaker (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "WinTweaker (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
