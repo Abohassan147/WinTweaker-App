@@ -124,3 +124,7 @@ PC, but it comes with no warranty. Read what a switch does before turning it on.
 - [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL-2.0)
 - The optional tools the app can install belong to their own authors: System Informer, Bulk Crap
   Uninstaller, BleachBit, WinUtil and Sysinternals Autoruns.
+
+## License
+
+[MIT](LICENSE). The tools and libraries listed under Credits keep their own licenses.
